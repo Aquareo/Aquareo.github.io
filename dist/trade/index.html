@@ -4,7 +4,7 @@
 </style></head><body><header><div class="wrap"><div class="top"><div><div class="brand">Stocks <span class="muted">/ A 股量化研究</span></div><small>固定策略 · 组合验证 · 前瞻模拟</small></div><div class="links"><a href="/">主页</a><a href="/bonds/">可转债</a><a href="signals.html">原盘中买卖点看板 ↗</a></div></div><nav class="tabs" aria-label="研究模块"><button data-tab="overview" class="active">01 总览</button><button data-tab="screen">02 每日选股</button><button data-tab="backtest">03 历史回测</button><button data-tab="paper">04 模拟实盘</button></nav></div></header>
 <main class="wrap content"><h1>股票策略工作台</h1><div class="muted" id="status" role="status">正在读取最新研究快照…</div><div id="warning" class="notice hide" role="status"></div>
 <div class="toolbar"><label>策略 <select id="strategy"><option value="donchian">唐奇安 20/10 · 趋势突破</option><option value="rsi">RSI 14 · 超卖修复</option></select></label><button id="refresh">刷新快照 ↻</button></div>
-<section id="overview"><div id="summary" class="cards"></div><div class="panel"><h2>策略对照</h2><div id="compare" class="table"></div></div><div class="panel"><h2>研究规则</h2><p><b>唐奇安 20/10：</b>收盘突破前 20 日最高价且高于 MA60，按突破幅度排序；跌破前 10 日最低价退出。</p><p><b>RSI 14：</b>Wilder RSI 从 ≤30 回升到 30 以上，按回升幅度排序；达到 55 或跌破 20 退出。</p><p>每种策略独立 10 万元、最多 5 股，每只目标约 20% 账户净值。日线确认，下一交易日开盘模拟；100 股整数手，佣金 0.03%（最低 5 元）、卖出印花税 0.05%、单边滑点 0.1%。</p><p class="muted">使用现有自选池，不是全 A 股；历史存在事后选池偏差。不复权价格未计现金分红及送转，极端开盘跳空保守跳过；未建模真实排队成交或冲击成本，结果仅供研究。</p></div></section>
+<section id="overview"><div id="summary" class="cards"></div><div class="panel"><h2>策略对照</h2><div id="compare" class="table"></div></div><div class="panel"><h2>研究规则</h2><p><b>唐奇安 20/10：</b>收盘突破前 20 日最高价且高于 MA60，按突破幅度排序；跌破前 10 日最低价退出。</p><p><b>RSI 14：</b>Wilder RSI 从 ≤30 回升到 30 以上，按回升幅度排序；达到 55 或跌破 20 退出。</p><p>每种策略独立 10 万元、最多 5 股，每只目标约 20% 账户净值。日线确认，下一交易日开盘模拟；100 股整数手，佣金 0.03%（最低 5 元）、卖出印花税 0.05%、单边滑点 0.1%。</p><p class="muted">使用现有自选池，不是全 A 股；历史存在事后选池偏差。正式快照使用不复权价格，初始缓存回测使用前复权价格；未独立模拟现金分红及送转，极端开盘跳空保守跳过；未建模真实排队成交或冲击成本，结果仅供研究。</p></div></section>
 <section id="screen" class="hide"><div class="panel"><h2>今日收盘信号</h2><p class="muted">显示最新已收盘日线的信号；无满足条件的股票时保持现金，不强行凑满 5 只。</p><div id="screenInfo"></div><div class="table" id="ranking"></div></div></section>
 <section id="backtest" class="hide"><div id="backMetrics" class="cards"></div><div class="panel"><h2>累计净值对比</h2><div class="legend"><span class="blue">━ 策略组合</span><span>━ 沪深 300 价格指数</span></div><div id="backChart"></div><small id="backRange"></small></div><div class="panel"><div class="toolbar"><h2>历史成交</h2><button id="exportBack">导出 CSV</button></div><div class="table" id="backTrades"></div></div></section>
 <section id="paper" class="hide"><div class="panel"><h2>独立前瞻模拟账户</h2><p class="muted">从首次确认收盘信号开始，冻结委托，下一交易日开盘价模拟，收盘后结算发布。不会将回测成交写进实盘账本。错过执行日的委托作废，不追溯补单。不连接券商、不下单。</p><div id="paperInfo"></div></div><div id="paperMetrics" class="cards"></div><div class="panel"><h2>前瞻净值</h2><div id="paperChart"></div></div><div class="panel"><h2>持仓与下一交易日计划</h2><div id="holdings" class="table"></div><div id="pending"></div></div><div class="panel"><div class="toolbar"><h2>模拟成交账本</h2><button id="exportPaper">导出 CSV</button></div><div id="paperTrades" class="table"></div><details><summary>异常与跳过记录</summary><div id="events"></div></details></div></section>
@@ -26,11 +26,82 @@ $('compare').innerHTML=table(['策略','历史收益','最大回撤','平仓胜�
 $('screenInfo').textContent='信号日 '+s.screen.date+' · 有效股票 '+s.screen.rows.length+' 只';
 $('ranking').innerHTML=table(['排名','股票','代码','收盘价','信号','规则数值'],s.screen.rows.map((r,i)=>[i+1,r.name,r.code,num(r.price),r.buy&&!r.sell?'买入候选':r.sell?'退出条件':'观察',r.reason]));
 $('backMetrics').innerHTML=stats(b);$('backChart').innerHTML=chart(b);$('backRange').textContent='回测日期：'+(b.curve[0]?.date||'—')+' 至 '+(b.last||'—')+' · 固定自选池回顾性研究';$('backTrades').innerHTML=trades(b);
-$('paperInfo').textContent='建立日期 '+p.start+' · 最新结算 '+(p.last||'尚未启动')+' · '+p.curve.length+' 个有效记录日';$('paperMetrics').innerHTML=stats(p,true);$('paperChart').innerHTML=chart(p,false);$('holdings').innerHTML=table(['股票','数量','买入日','成本总额','最新标记价','标记日期','浮动盈亏'],Object.entries(p.positions).map(([code,v])=>[stockName(code)+' '+code,v.qty,v.date,num(v.cost),num(v.mark),v.markDate,num(v.qty*v.mark-v.cost)]));
+$('paperInfo').textContent='建立日期 '+(p.start||'尚未启动')+' · 最新结算 '+(p.last||'尚未启动')+' · '+p.curve.length+' 个有效记录日';$('paperMetrics').innerHTML=stats(p,true);$('paperChart').innerHTML=chart(p,false);$('holdings').innerHTML=table(['股票','数量','买入日','成本总额','最新标记价','标记日期','浮动盈亏'],Object.entries(p.positions).map(([code,v])=>[stockName(code)+' '+code,v.qty,v.date,num(v.cost),num(v.mark),v.markDate,num(v.qty*v.mark-v.cost)]));
 $('pending').textContent=p.orders?'冻结信号 '+p.orders.date+'；拟买 '+(p.orders.buy.map(stockName).join('、')||'无')+'；拟卖 '+(p.orders.sell.map(stockName).join('、')||'无')+'。最终成交以资金、仓位和开盘条件为准。':'尚无冻结委托。';
 $('paperTrades').innerHTML=trades(p);$('events').innerHTML=table(['日期','代码','原因'],p.events.slice().reverse().slice(0,100).map(v=>[v.date,v.code||'—',v.reason]));
 }
-async function load(){try{let r=await fetch('portfolio.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);let v=await r.json();if(v.version!=='stock-portfolio-v1'||!v.strategies?.donchian||!v.strategies?.rsi)throw Error('数据版本异常');snapshot=v;$('status').textContent='数据交易日 '+v.date+' · 生成 '+new Date(v.updatedAt).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai'})+'（北京时间） · '+v.source;let stale=(Date.now()-Date.parse(v.updatedAt))>3*86400000;$('warning').classList.toggle('hide',!stale);if(stale)$('warning').textContent='快照超过 3 天未更新，可能遇到节假日或数据任务失败；请以标注的交易日为准。';render()}catch(e){$('warning').classList.remove('hide');$('warning').textContent=snapshot?'刷新失败，保留上次读取的快照。':'尚无有效组合快照（首次生成或数据接口异常）。不会展示虚构回测及成交；可从顶部打开原盘中看板。';$('status').textContent='快照不可用 · '+e.message}}
+
+const cachedEngine=(()=>{function signal(bars,i,id){
+  if(i<60)return {buy:false,sell:false,score:null,reason:"历史不足"};
+  const b=bars[i],prev=bars.slice(i-20,i),hi=Math.max(...prev.map(x=>x.high)),lo=Math.min(...prev.slice(-10).map(x=>x.low)),ma=bars.slice(i-59,i+1).reduce((s,x)=>s+x.close,0)/60;
+  if(id==="donchian")return {buy:b.close>hi&&b.close>ma,sell:b.close<lo,score:(b.close/hi-1)*100,reason:"突破幅度 "+((b.close/hi-1)*100).toFixed(2)+"% / MA60 "+ma.toFixed(2)};
+  let g=0,l=0,old=50,rsi=50;
+  for(let j=1;j<=i;j++){const d=bars[j].close-bars[j-1].close;g=j<=14?g+Math.max(d,0)/14:(g*13+Math.max(d,0))/14;l=j<=14?l+Math.max(-d,0)/14:(l*13+Math.max(-d,0))/14;old=rsi;rsi=l===0?(g===0?50:100):100-100/(1+g/l)}
+  return {buy:old<=30&&rsi>30,sell:rsi>=55||rsi<20,score:rsi-old,reason:"RSI "+old.toFixed(1)+" → "+rsi.toFixed(1)};
+}
+
+function fees(value,sell){return Math.max(5,value*.0003)+(sell?value*.0005:0)}
+
+function account(start){return {start,last:null,cash:100000,positions:{},orders:null,trades:[],curve:[],events:[]}}
+
+function prepare(universe,data,date,id,a){
+  const rows=[];
+  for(const s of universe){const d=data[s.code];if(!d)continue;const i=d.findIndex(b=>b.date===date);if(i<60)continue;const x=signal(d,i,id);rows.push({code:s.code,name:s.name,price:d[i].close,...x})}
+  rows.sort((a,b)=>Number(b.buy)-Number(a.buy)||(b.score??-Infinity)-(a.score??-Infinity)||a.code.localeCompare(b.code));
+  return {date,rows,sell:rows.filter(r=>r.sell&&a.positions[r.code]).map(r=>r.code),buy:rows.filter(r=>r.buy&&!r.sell&&!a.positions[r.code]).slice(0,5).map(r=>r.code)};
+}
+
+function fill(a,orders,date,universe,data){
+  const get=code=>{const d=data[code]||[],i=d.findIndex(b=>b.date===date);return i>0?[d[i],d[i-1]]:null};
+  const usable=(code,sell)=>{const p=get(code);if(!p||p[0].volume<=0)return null;const [b,prev]=p,limit=/^(300|301|688)/.test(code)?.198:.098;
+    if(Math.abs(b.open/prev.close-1)>=limit)return null;
+    return b.open*(sell?.999:1.001)};
+  const record=(code,side,qty,price,fee,pnl=null)=>a.trades.push({date,signal:orders.date,code,side,qty,price,fee,pnl});
+  for(const code of orders.sell){const p=a.positions[code],price=usable(code,true);if(!p||p.date>=date)continue;if(price===null){a.events.push({date,code,reason:"卖出未成交：停牌或开盘异常跳空"});continue}const value=p.qty*price,fee=fees(value,true);a.cash+=value-fee;record(code,"SELL",p.qty,price,fee,value-fee-p.cost);delete a.positions[code]}
+  const equity=a.cash+Object.values(a.positions).reduce((v,p)=>v+p.qty*p.mark,0);
+  for(const code of orders.buy){if(Object.keys(a.positions).length>=5||a.positions[code])continue;const price=usable(code,false);if(price===null){a.events.push({date,code,reason:"买入未成交：停牌或开盘异常跳空"});continue}const budget=Math.min(a.cash,equity/5);let qty=Math.floor(budget/(price*100))*100;while(qty>0&&qty*price+fees(qty*price,false)>budget)qty-=100;if(!qty)continue;const value=qty*price,fee=fees(value,false);a.cash-=value+fee;a.positions[code]={qty,cost:value+fee,date,mark:price,markDate:date};record(code,"BUY",qty,price,fee)}
+}
+
+function mark(a,data,date,index){
+  for(const [code,p] of Object.entries(a.positions)){const b=(data[code]||[]).find(x=>x.date===date);if(b){p.mark=b.close;p.markDate=date}}
+  const equity=a.cash+Object.values(a.positions).reduce((s,p)=>s+p.qty*p.mark,0);
+  a.curve.push({date,equity,index});a.last=date;
+}
+
+function metrics(a){
+  let peak=100000,dd=0;for(const x of a.curve){peak=Math.max(peak,x.equity);dd=Math.min(dd,x.equity/peak-1)}
+  const last=a.curve.at(-1)?.equity??100000,closed=a.trades.filter(x=>x.side==="SELL"),win=closed.filter(x=>x.pnl>0).length;
+  return {equity:last,returnPct:(last/100000-1)*100,drawdown:dd*100,closed:closed.length,winRate:closed.length?win/closed.length*100:null,benchmark:a.curve.length>1?(a.curve.at(-1).index/a.curve[0].index-1)*100:null};
+}
+
+function history(universe,data,calendar,id,start){
+  const a=account(start);for(let i=0;i<calendar.length;i++){const b=calendar[i];if(b.date<start)continue;if(a.orders&&a.orders.date===calendar[i-1]?.date)fill(a,a.orders,b.date,universe,data);mark(a,data,b.date,b.close);a.orders=prepare(universe,data,b.date,id,a)}return {...a,metrics:metrics(a)};
+}
+
+function advance(a,universe,data,calendar,id,today,afterClose){
+  const b=calendar.at(-1),prev=calendar.at(-2);
+  if(!afterClose||b.date!==today||a.last===b.date)return a;
+  // A signal must have been observed and written before its next session, never reconstructed.
+  if(a.orders&&a.orders.date===prev?.date&&a.orders.observedDate===prev.date)fill(a,a.orders,b.date,universe,data);
+  else if(a.orders&&a.orders.date!==b.date)a.events.push({date:b.date,reason:"错过执行日或未及时冻结信号，旧委托作废"});
+  mark(a,data,b.date,b.close);a.orders={...prepare(universe,data,b.date,id,a),observedDate:today};return a;
+}
+
+
+
+return {history,prepare,account,metrics};})();
+async function cachedSnapshot(){
+ const read=async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error(path+' HTTP '+r.status);return r.json()};
+ const [m,b]=await Promise.all([read('data/manifest.json'),read('data/benchmark.json')]);
+ const universe=m.stocks.map(s=>({code:s.code,name:s.display_name||s.name,exchange:s.exchange})),data={};
+ for(let i=0;i<universe.length;i+=6)await Promise.all(universe.slice(i,i+6).map(async s=>{const v=await read('data/stocks/'+s.code+'.json');if(!Array.isArray(v.bars)||!v.bars.length)throw Error('日线缺失 '+s.code);data[s.code]=v.bars}));
+ const date=b.bars.at(-1).date,fresh=universe.filter(s=>data[s.code].at(-1)?.date===date).length;
+ const result={version:'stock-portfolio-v1',updatedAt:m.generated_at,date,universe,fresh,source:'仓库历史缓存 · 前复权日线',seed:true,strategies:{}};
+ for(const id of ['donchian','rsi']){const paper=cachedEngine.account(null);result.strategies[id]={screen:cachedEngine.prepare(universe,data,date,id,paper),backtest:cachedEngine.history(universe,data,b.bars,id,'2024-07-01'),paper:{...paper,metrics:cachedEngine.metrics(paper)}}}
+ return result;
+}
+
+async function load(){try{let r=await fetch('portfolio.json?t='+Date.now(),{cache:'no-store'});let v;if(r.status===404){$('status').textContent='首次组合快照未生成，正在计算仓库历史数据…';v=await cachedSnapshot()}else{if(!r.ok)throw Error('HTTP '+r.status);v=await r.json()}if(v.version!=='stock-portfolio-v1'||!v.strategies?.donchian||!v.strategies?.rsi)throw Error('数据版本异常');snapshot=v;$('status').textContent='数据交易日 '+v.date+' · 生成 '+new Date(v.updatedAt).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai'})+'（北京时间） · '+v.source;let stale=v.seed||(Date.now()-Date.parse(v.updatedAt))>3*86400000;$('warning').classList.toggle('hide',!stale);if(stale)$('warning').textContent=v.seed?'初始历史回测：使用仓库已保存的前复权日线，截至 '+v.date+'，非最新选股信号；模拟账户尚未启动，无历史补单。':'快照超过 3 天未更新，可能遇到节假日或数据任务失败；请以标注的交易日为准。';render()}catch(e){$('warning').classList.remove('hide');$('warning').textContent=snapshot?'刷新失败，保留上次读取的快照。':'尚无有效组合快照（首次生成或数据接口异常）。不会展示虚构回测及成交；可从顶部打开原盘中看板。';$('status').textContent='快照不可用 · '+e.message}}
 document.querySelectorAll('[data-tab]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-tab]').forEach(b=>{b.classList.toggle('active',b===btn);$(b.dataset.tab).classList.toggle('hide',b!==btn)})}));$('strategy').addEventListener('change',render);$('refresh').addEventListener('click',load);
 function exportCsv(kind){if(!snapshot)return;let a=snapshot.strategies[$('strategy').value][kind],keys=['date','signal','code','side','qty','price','fee','pnl'],csv=keys.join(',')+'\n'+a.trades.map(t=>keys.map(k=>t[k]??'').join(',')).join('\n'),url=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'})),link=document.createElement('a');link.href=url;link.download=kind+'-'+$('strategy').value+'.csv';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
 $('exportBack').addEventListener('click',()=>exportCsv('backtest'));$('exportPaper').addEventListener('click',()=>exportCsv('paper'));load();
