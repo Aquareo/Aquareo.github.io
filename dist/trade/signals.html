@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff"><meta name="description" content="A 股自选买卖点看板 · 唐奇安趋势突破与 RSI 超卖低吸">
+<title>买卖点看板 · A 股自选</title>
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/live-core.js" defer></script>
+<script src="assets/signal-lab.js" defer></script>
+<script src="assets/live-feed.js" defer></script>
+<script src="assets/fund-flow.js" defer></script>
+<script src="assets/intraday-t.js" defer></script>
+<script src="assets/action-guide.js" defer></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#workspace">跳转到行情</a>
+
+<header class="masthead">
+  <a class="brand" href="#market">
+    <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17 9 11l4 4 8-10M15 5h6v6" stroke="currentColor" fill="none" stroke-width="2"/></svg>
+    TRADING<span>买卖点</span>
+  </a>
+  <nav aria-label="主导航">
+    <a class="active" href="#market" data-view="market">买卖看板</a>
+    <a href="#grid" data-view="grid">全池信号</a>
+    <a href="#research" data-view="research">胜率检验</a>
+  </nav>
+  <div class="mast-actions">
+    <span id="connection" class="connection">连接行情…</span>
+    <button id="refreshBtn" title="立即刷新行情" aria-label="立即刷新">↻</button>
+    <button id="pauseBtn" title="暂停自动刷新" aria-label="暂停自动刷新">Ⅱ</button>
+    <button id="themeBtn" title="切换深浅主题" aria-label="切换深浅主题">◐</button>
+    <a href="/">主页</a>
+    <a href="/bonds/">可转债</a><a href="./">组合策略</a>
+  </div>
+</header>
+
+<div class="market-strip">
+  <div id="indexQuotes"><span>上证指数 <b>—</b></span><span>深证成指 <b>—</b></span><span>沪深 300 <b>—</b></span></div>
+  <div><span id="marketSession">—</span><span class="strip-divider">|</span><span id="liveClock">—</span></div>
+</div>
+
+<div id="signalRadar" class="signal-radar" hidden></div>
+<div id="notice" class="notice" role="status" hidden></div>
+<div id="fatal" class="fatal" role="alert" hidden></div>
+<div id="loading" class="loading">正在载入自选股与行情…</div>
+
+<main id="workspace" class="workspace" hidden>
+  <aside class="watchlist">
+    <div class="watch-header">
+      <h1>自选股 <small id="watchCount">38</small></h1>
+      <div class="watch-pills" id="watchPills">
+        <button class="active" data-filter="all">全部</button>
+        <button data-filter="buy">买点</button>
+        <button data-filter="sell">卖点</button>
+        <button data-filter="forming">快触发</button>
+      </div>
+    </div>
+    <div class="search">
+      <svg width="14" height="14" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5" fill="none" stroke="currentColor"/><path d="m12 12 5 5" stroke="currentColor"/></svg>
+      <input id="searchInput" type="search" placeholder="名称 / 代码" aria-label="搜索股票">
+    </div>
+    <div class="watch-columns">
+      <button data-sort="name">名称</button>
+      <button data-sort="price">现价</button>
+      <button data-sort="change">涨跌</button>
+      <span>买卖状态</span>
+    </div>
+    <div id="watchRows" class="watch-rows" role="list"></div>
+    <div class="watch-footer">
+      <span id="scanStatus">扫描 5 分钟信号</span>
+      <span id="quoteTime">—</span>
+    </div>
+  </aside>
+
+  <section class="terminal-main">
+    <section id="marketView" class="view">
+      <div class="instrument">
+        <div class="inst-left">
+          <div class="instrument-name">
+            <h2 id="stockName">—</h2>
+            <span id="stockCode">—</span>
+            <span id="stockBoard" class="board">—</span>
+          </div>
+          <div class="instrument-price">
+            <strong id="lastPrice">—</strong>
+            <span id="priceChange">—</span>
+            <span id="priceChangePct">—</span>
+            <small id="instrumentTime">等待行情</small>
+          </div>
+        </div>
+        <div id="quoteDetails" class="quote-details"></div>
+      </div>
+
+      <section id="decision" class="signal-hero" aria-label="当前买卖点与触发参考"></section>
+
+      <div class="chart-toolbar">
+        <div class="timeframes">
+          <button class="active" data-timeframe="m5">5 分钟</button>
+          <button data-timeframe="m15">15 分钟</button>
+          <button data-timeframe="m30">30 分钟</button>
+          <button data-timeframe="m60">60 分钟</button>
+          <button data-timeframe="day">日线</button>
+        </div>
+        <div class="chart-actions">
+          <button id="zoomIn" title="放大" aria-label="放大图表">＋</button>
+          <button id="zoomOut" title="缩小" aria-label="缩小图表">－</button>
+          <button id="resetZoom" aria-label="恢复最新 K 线">最新</button>
+          <button id="exportBtn" title="导出成交 CSV">导出 ↓</button>
+        </div>
+      </div>
+
+      <div class="chart-meta">
+        <span id="chartOHLC">—</span>
+        <div>
+          <i class="line ma20"></i>MA20
+          <i class="line ma60"></i>MA60
+          <span class="buy-dot">▲ B 买点</span>
+          <span class="sell-dot">▼ S 卖点</span>
+          <span class="forming-dot">◇ 形成中</span>
+        </div>
+      </div>
+
+      <div id="chartWrap" class="chart-wrap" tabindex="0" aria-label="K线图">
+        <svg id="mainChart" role="img" aria-label="股票K线图与买卖点"></svg>
+        <div id="chartTooltip" class="chart-tooltip" hidden></div>
+        <div id="chartMessage" class="chart-message">正在读取 K 线…</div>
+      </div>
+
+      <div class="chart-foot">
+        <span id="chartBasis">5 分钟线 · 不复权</span>
+        <span id="chartCoverage">—</span>
+        <span id="feedStatus">—</span>
+      </div>
+
+      <section id="signalInspector" class="signal-inspector" hidden aria-live="polite"></section>
+
+      <section class="detail-panel">
+        <div class="detail-tabs">
+          <button class="active" data-detail="signals">买卖点记录 <small id="signalCount">0</small></button>
+          <button data-detail="trades">模拟成交 <small id="tradeCount">0</small></button>
+          <button data-detail="position">我的持仓与做 T</button>
+          <button data-detail="flow_news">资金流向与资讯 <small id="newsCount">0</small></button>
+          <label class="notification-control"><input id="soundToggle" type="checkbox">提示音</label>
+        </div>
+        <div id="detailContent" class="detail-content"></div>
+      </section>
+    </section>
+
+    <section id="gridView" class="view" hidden>
+      <div class="page-toolbar">
+        <h2>全池 38 股买卖信号扫描</h2>
+        <div class="grid-controls">
+          <span id="gridScanStatus">—</span>
+          <select id="gridStratSelect" aria-label="全池策略">
+            <option value="donchian">趋势突破 · 唐奇安 20/10</option>
+            <option value="rsi">超卖低吸 · RSI 14</option>
+          </select>
+        </div>
+      </div>
+      <div id="multiGrid" class="multi-grid"></div>
+    </section>
+
+    <section id="researchView" class="view" hidden>
+      <div class="page-toolbar">
+        <h2>双策略历史胜率与收益率检验</h2>
+        <div class="accuracy-controls" style="padding:0;border:0;">
+          <select id="researchPeriod">
+            <option value="day" selected>日线 · 较长历史检验</option>
+            <option value="m5">5 分钟 · 近期 K 线检验</option>
+          </select>
+          <select id="accuracyHorizon">
+            <option value="1">1 交易日后</option>
+            <option value="3" selected>3 交易日后</option>
+            <option value="5">5 交易日后</option>
+          </select>
+          <select id="accuracyThreshold">
+            <option value="0.5">&gt; 0.5%</option>
+            <option value="1" selected>有效幅度 &gt; 1.0%</option>
+            <option value="2">&gt; 2.0%</option>
+          </select>
+        </div>
+      </div>
+      <div id="accuracyContent"></div>
+      <div class="stock-comparison">
+        <h3>逐股表现排行（<span id="rankStrategyTitle">趋势突破 · 唐奇安 20/10</span>）</h3>
+        <select id="rankVariant" aria-label="选择策略">
+          <option value="donchian-standard_filtered">唐奇安 20/10 · 过滤版</option>
+          <option value="donchian-standard_original">唐奇安 20/10 · 原始版</option>
+          <option value="rsi-standard_filtered">RSI 14 · 过滤版</option>
+          <option value="rsi-standard_original">RSI 14 · 原始版</option>
+        </select>
+      </div>
+      <div id="stockAccuracyContent"></div>
+      <section id="equityChart" class="equity-panel"></section>
+      <div class="rules-brief">
+        <h3>策略说明与交易规则</h3>
+        <ul>
+          <li><strong>趋势突破（唐奇安 20/10）</strong>：收盘价突破前 20 根高点触发买点（过滤版要求日线上升趋势、同刻放量 ≥1.2 倍且波动适中）；收盘跌破前 10 根低点触发卖点。</li>
+          <li><strong>超卖低吸（RSI 14）</strong>：RSI14 从 ≤30 超卖区回升突破 30 时触发买点（过滤版要求日线未处明确下跌）；反弹至 RSI14 ≥55 或跌破 20 止损时触发卖点。</li>
+          <li><strong>A 股规则与成本口径</strong>：按收盘后确认信号、下一根 K 线开盘成交模拟，遵循 T+1（当日买入当日不可卖），回测已扣除单边佣金 0.03%、滑点 0.1% 与卖出印花税 0.05%。</li>
+        </ul>
+      </div>
+    </section>
+  </section>
+</main>
+
+<footer class="statusbar">
+  <span id="bottomStatus">准备连接行情</span>
+  <span id="sourceStatus">腾讯财经 · 东方财富</span>
+  <span>Aquareo</span>
+</footer>
+
+<dialog id="positionDialog">
+  <form id="positionForm">
+    <div class="dialog-head"><h2 id="positionTitle">录入持仓</h2><button type="button" id="closePosition" aria-label="关闭">×</button></div>
+    <label>买入日期<input type="date" id="buyDate" required></label>
+    <label>可卖底仓（100 股整数倍）<input type="number" id="availableQty" min="0" step="100" placeholder="与券商可卖核对"></label>
+    <label>成本价（选填）<input type="number" id="costPrice" min="0.01" step="0.01" placeholder="计算当前浮动盈亏"></label>
+    <p class="small-muted">仅保存在当前浏览器本地，不连接任何券商接口。</p>
+    <div class="dialog-actions"><button type="button" id="clearPosition">清除持仓</button><button type="submit" class="primary">保存</button></div>
+  </form>
+</dialog>
+
+<dialog id="tTradeDialog">
+  <form id="tTradeForm">
+    <div class="dialog-head"><h2 id="tTradeTitle">登记做 T 成交</h2><button type="button" id="tTradeClose" aria-label="关闭">×</button></div>
+    <label>实际成交均价<input type="number" id="tTradePrice" min="0.01" step="0.01" required></label>
+    <label>数量（股）<input type="number" id="tTradeQty" min="100" step="100" required></label>
+    <p id="tTradeHint" class="small-muted"></p>
+    <p id="tTradeError" class="warn" role="alert"></p>
+    <div class="dialog-actions"><button type="submit" class="primary">保存登记</button></div>
+  </form>
+</dialog>
+</body>
+</html>
