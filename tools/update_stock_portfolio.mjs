@@ -92,6 +92,7 @@ async function main(){
   const result={version:'stock-portfolio-v1',updatedAt:now.toISOString(),date,universe,fresh,source:'腾讯财经不复权日线',strategies:{}};
   for(const id of ids){
     const paper=old?.strategies?.[id]?.paper??account(today);
+    if(!paper.start)paper.start=today;
     if(date===today&&afterClose)advance(paper,universe,data,calendar,id,today,true);
     const screen=prepare(universe,data,date,id,paper);
     const backtest=history(universe,data,calendar,id,'2024-07-01');
@@ -99,4 +100,16 @@ async function main(){
   }
   await save(result);console.log('published',date,fresh,universe.length);
 }
-try{await main()}catch(e){console.error(e);process.exitCode=1}
+async function seedFromCache(){
+  const old=await read(output);
+  if(old)return false;
+  const m=await read(dir+'/data/manifest.json'),b=await read(dir+'/data/benchmark.json');
+  const universe=m.stocks.map(s=>({code:s.code,name:s.display_name||s.name,exchange:s.exchange})),data={};
+  for(const s of universe){const v=await read(dir+'/data/stocks/'+s.code+'.json');if(!v?.bars?.length)throw Error('missing cached daily bars '+s.code);data[s.code]=v.bars}
+  const date=b.bars.at(-1).date,fresh=universe.filter(s=>data[s.code].at(-1)?.date===date).length;
+  const result={version:'stock-portfolio-v1',updatedAt:m.generated_at,date,universe,fresh,source:'仓库历史缓存 · 前复权日线',seed:true,strategies:{}};
+  for(const id of ids){const paper=account(null);result.strategies[id]={screen:prepare(universe,data,date,id,paper),backtest:history(universe,data,b.bars,id,'2024-07-01'),paper:{...paper,metrics:metrics(paper)}}}
+  await save(result);console.warn('Live feed unavailable; published historical cache only. Paper accounts have not started.');return true;
+}
+try{await main()}catch(e){console.error(e);try{if(!await seedFromCache())process.exitCode=1}catch(seedError){console.error(seedError);process.exitCode=1}}
+
