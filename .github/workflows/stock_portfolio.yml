@@ -1,0 +1,54 @@
+name: Update stock portfolio research
+on:
+  schedule:
+    - cron: '41 7 * * 1-5'
+    - cron: '49 9 * * 1-5'
+  push:
+    branches: [main]
+    paths:
+      - 'tools/update_stock_portfolio.mjs'
+      - '.github/workflows/stock_portfolio.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check syntax
+        run: node --check tools/update_stock_portfolio.mjs
+      - name: Update stock research snapshot and forward ledger
+        run: node tools/update_stock_portfolio.mjs
+      - name: Save snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist/trade/portfolio.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update stock portfolio research"
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+      - run: sleep 10
+      - uses: actions/deploy-pages@v4
+        id: deployment
