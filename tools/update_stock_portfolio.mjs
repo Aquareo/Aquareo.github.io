@@ -22,12 +22,11 @@ function fill(a,orders,date,universe,data){
   const get=code=>{const d=data[code]||[],i=d.findIndex(b=>b.date===date);return i>0?[d[i],d[i-1]]:null};
   const usable=(code,sell)=>{const p=get(code);if(!p||p[0].volume<=0)return null;const [b,prev]=p,limit=/^(300|301|688)/.test(code)?.198:.098;
     if(Math.abs(b.open/prev.close-1)>=limit)return null;
-    if(b.high===b.low)return null;
     return b.open*(sell?.999:1.001)};
   const record=(code,side,qty,price,fee,pnl=null)=>a.trades.push({date,signal:orders.date,code,side,qty,price,fee,pnl});
-  for(const code of orders.sell){const p=a.positions[code],price=usable(code,true);if(!p||p.date>=date)continue;if(price===null){a.events.push({date,code,reason:"卖出未成交：停牌、异常跳空或一字板"});continue}const value=p.qty*price,fee=fees(value,true);a.cash+=value-fee;record(code,"SELL",p.qty,price,fee,value-fee-p.cost);delete a.positions[code]}
+  for(const code of orders.sell){const p=a.positions[code],price=usable(code,true);if(!p||p.date>=date)continue;if(price===null){a.events.push({date,code,reason:"卖出未成交：停牌或开盘异常跳空"});continue}const value=p.qty*price,fee=fees(value,true);a.cash+=value-fee;record(code,"SELL",p.qty,price,fee,value-fee-p.cost);delete a.positions[code]}
   const equity=a.cash+Object.values(a.positions).reduce((v,p)=>v+p.qty*p.mark,0);
-  for(const code of orders.buy){if(Object.keys(a.positions).length>=5||a.positions[code])continue;const price=usable(code,false);if(price===null){a.events.push({date,code,reason:"买入未成交：停牌、异常跳空或一字板"});continue}const budget=Math.min(a.cash,equity/5);let qty=Math.floor(budget/(price*100))*100;while(qty>0&&qty*price+fees(qty*price,false)>budget)qty-=100;if(!qty)continue;const value=qty*price,fee=fees(value,false);a.cash-=value+fee;a.positions[code]={qty,cost:value+fee,date,mark:price,markDate:date};record(code,"BUY",qty,price,fee)}
+  for(const code of orders.buy){if(Object.keys(a.positions).length>=5||a.positions[code])continue;const price=usable(code,false);if(price===null){a.events.push({date,code,reason:"买入未成交：停牌或开盘异常跳空"});continue}const budget=Math.min(a.cash,equity/5);let qty=Math.floor(budget/(price*100))*100;while(qty>0&&qty*price+fees(qty*price,false)>budget)qty-=100;if(!qty)continue;const value=qty*price,fee=fees(value,false);a.cash-=value+fee;a.positions[code]={qty,cost:value+fee,date,mark:price,markDate:date};record(code,"BUY",qty,price,fee)}
 }
 
 function mark(a,data,date,index){
