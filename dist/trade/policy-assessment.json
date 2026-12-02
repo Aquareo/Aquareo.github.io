@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "asOf": "2026-12-02",
+  "policyAsOf": "2026-12-03",
+  "market": [
+    {
+      "date": "2026-11-27",
+      "sh": 3.73,
+      "cy": 11.61,
+      "turnover": 2,
+      "source": "每日经济新闻",
+      "url": "https://www.mrjjxw.com/articles/2026-11-29/4662100.html"
+    },
+    {
+      "date": "2026-11-30",
+      "sh": 1.89,
+      "cy": 4.02,
+      "turnover": 2.32,
+      "source": "北京商报（新浪转载）",
+      "url": "https://finance.sina.com.cn/jjxw/2026-11-30/doc-inkapcie7956382.shtml"
+    },
+    {
+      "date": "2026-12-01",
+      "sh": -0.58,
+      "cy": -2.88,
+      "turnover": 1.9,
+      "source": "21世纪经济报道（东方财富转载）",
+      "url": "https://finance.eastmoney.com/a/202612013944014492.html"
+    },
+    {
+      "date": "2026-12-02",
+      "sh": 0.4,
+      "cy": 0.62,
+      "turnover": 1.82,
+      "source": "港股解码（搜狐转载）",
+      "url": "https://m.sohu.com/a/1109354076_522913"
+    }
+  ],
+  "macro": {
+    "date": "2026-11",
+    "pmi": 49.4,
+    "orders": 49.4,
+    "source": "理财周刊（转述统计数据）",
+    "url": "https://life.tw/article/11%E6%9C%88%E4%B8%AD%E5%9C%8Bpmi%E4%BB%8D%E9%99%B7%E6%94%B6%E7%B8%AE-%E5%8C%97%E4%BA%AC%E6%95%91%E5%B8%82%E9%9D%9E%E6%9B%87%E8%8A%B1%E4%B8%80%E7%8F%BE-%E6%8A%95%E8%B3%87%E4%BA%BA%E8%A9%B2%E6%8A%84%E5%BA%95%E5%93%AA%E4%BA%9Betf-3242104"
+  },
+  "assessment": {
+    "headline": "政策仍偏利好，第一波反弹已降温",
+    "phase": "快速反弹后的消化期",
+    "support": "明确支持",
+    "reaction": "首轮利好已部分反映",
+    "future": "仍有增量政策空间",
+    "risk": "短期震荡风险较高",
+    "summary": "11月27日以来大盘明显反弹，随后成交额下降，意味着初期交易热度减弱，而不是证明全部利好已兑现。政策支持方向尚在，制造业需求偏弱；不能据此确认新一轮持续牛市。",
+    "scenarios": [
+      {
+        "title": "继续上涨",
+        "condition": "新增政策公布具体资金、实施日期，指数突破近期高点并放量",
+        "effect": "市场延续反弹的证据增强"
+      },
+      {
+        "title": "震荡消化",
+        "condition": "没有新增实质政策，成交额维持较低水平，指数反复波动",
+        "effect": "政策托底与基本面压力并存"
+      },
+      {
+        "title": "反弹转弱",
+        "condition": "指数跌回政策前水平，放量下跌或政策执行不及预期",
+        "effect": "首轮反弹未能持续"
+      }
+    ],
+    "catalysts": [
+      {
+        "name": "中央经济工作会议",
+        "status": "待召开",
+        "expect": "财政扩张、内需刺激和货币政策定调",
+        "trigger": "出现量化财政安排或具体执行措施"
+      },
+      {
+        "name": "稳市增量细则",
+        "status": "等待文件",
+        "expect": "汇金、回购增持、长线资金机制",
+        "trigger": "新增资金规模、正式文件或实施日期"
+      },
+      {
+        "name": "货币宽松",
+        "status": "待公告",
+        "expect": "降准、降息及资本市场流动性工具",
+        "trigger": "正式公布利率或准备金率调整"
+      }
+    ]
+  }
+}
