@@ -10,8 +10,46 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-CpcV7D_4.js"></script>
+    <script type="module" crossorigin src="./assets/explore-v2.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-COk0sMEH.css">
+      <style>
+/* Butterfly: editorial archive exploration layout */
+.bf-layout{gap:24px!important}.bf-layout .bf-sidebar,.bf-layout .bf-center,.bf-layout .bf-right{min-width:0}
+@media(min-width:1280px){.bf-layout{grid-template-columns:minmax(220px, .78fr) minmax(0,2.12fr) minmax(300px,1.2fr)!important}.bf-layout>section{grid-column:span 1!important}}
+.bf-layout>section>div{border-color:#34312b!important;border-radius:8px!important}
+.bf-sidebar button{border-radius:5px!important}
+.bf-sidebar button:not(:disabled){line-height:1.55}
+.bf-sidebar button .font-serif-archive{font-size:13px!important}
+.bf-center h1{font-size:clamp(23px,2vw,30px)!important;line-height:1.45}
+.bf-center h2{font-size:17px!important}
+.bf-center>div:first-child p{font-size:14px!important;line-height:1.85;color:#c0b8aa!important}
+.bf-timeline{padding:10px 2px 3px}
+.bf-timeline svg{width:100%;height:auto;display:block}
+.bf-branches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}
+.bf-branch{display:flex;flex-direction:column;gap:6px;text-align:left;padding:12px;border:1px solid #393630;border-radius:5px;background:#201f1b;color:#e8e1d4;cursor:pointer;line-height:1.5}
+.bf-branch.is-selected{border-color:#aa8c56;background:#2b2720}.bf-branch:hover{border-color:#8f7955}
+.bf-branch span{font-size:11px}.bf-branch strong{font-size:13px;font-weight:500}.bf-branch small{font-size:11px;color:#a59d90}
+.bf-advanced{font-size:12px;line-height:1.7;color:#a9a092;border-top:1px solid #38342d;padding:10px 0 2px}
+.bf-advanced summary{cursor:pointer;padding:4px 0}.bf-advanced[open]>div{margin-top:10px}
+.bf-story{background:#211f1a;border:1px solid #403a30;border-radius:8px;padding:22px;color:#c8c0b1;display:flex;flex-direction:column;gap:16px;line-height:1.75}
+.bf-story h2{font-family:"Noto Serif SC",Georgia,serif;font-size:23px;line-height:1.45;color:#e9dfc9;font-weight:600;margin:0}
+.bf-story h3{font-size:15px;color:#e2d8c4;font-weight:600;margin:0}
+.bf-story p{font-size:13px;margin:0}.bf-story figure{margin:0}
+.bf-story figure img,.bf-cover{display:block;width:100%;height:180px;object-fit:cover;object-position:center 35%;filter:sepia(.17) saturate(.75);border-radius:4px}
+.bf-cover{height:240px;object-fit:contain;background:#171613}.bf-story figcaption{font-size:10px;color:#a39a8a;margin-top:6px}
+.bf-story a:hover{text-decoration:underline}.bf-eyebrow{font-size:11px;color:#c5a059;letter-spacing:.06em}
+.bf-events{display:flex;flex-direction:column;gap:0;border-left:1px solid #4e4638;margin-left:5px}
+.bf-event{width:100%;display:grid;grid-template-columns:47px 1fr;gap:10px;text-align:left;padding:12px 8px 12px 12px;background:transparent;border:0;border-bottom:1px solid #38342d;cursor:pointer;color:#d9d0c2}
+.bf-event:hover,.bf-event.is-selected{background:#302b23}.bf-year{font-family:Georgia,serif;font-size:15px;color:#c5a059}
+.bf-event strong{display:block;font-size:13px;font-weight:600}.bf-event-detail{display:block;font-size:12px;color:#b7ae9f;margin-top:3px;line-height:1.65}
+.bf-focus{display:flex;flex-direction:column;gap:8px;padding:13px;background:#191814;border:1px solid #423a2e;border-radius:5px}
+.bf-focus select{max-width:100%;width:100%;padding:8px;background:#141311;border:1px solid #534735;border-radius:4px;color:#e4dccd;font-size:13px}
+.bf-action{width:100%;padding:12px;background:#c5a059;border-radius:4px;color:#1c1914;font-size:13px;font-weight:600;text-align:center;cursor:pointer}
+.bf-action:hover{background:#d3b475}.bf-action:disabled{opacity:.5;cursor:wait}
+.bf-note,.bf-story p.bf-note{font-size:11px;color:#a49b8b;line-height:1.7}
+@media(max-width:600px){.bf-branches{grid-template-columns:1fr}.bf-story{padding:17px}.bf-layout{gap:14px!important}}
+
+    </style>
   </head>
   <body class="bg-[#141311] text-[#A8A29E] antialiased">
     <div id="root"></div>
