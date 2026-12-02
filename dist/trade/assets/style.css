@@ -360,3 +360,21 @@ dialog input { display: block; width: 100%; padding: 8px; margin-top: 5px; }
   .multi-grid { grid-template-columns: 1fr; }
   .chart-wrap { height: 320px; }
 }
+
+
+/* Signal explanation: distinguish actual holdings, confirmed data and conditional levels. */
+.signal-hero .hero-main-row { align-items: start; }
+.signal-hero .verdict-reason { line-height: 1.65; }
+.position-context { display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:12px; color:var(--muted); margin-top:10px; }
+.position-context .text-action { padding:2px 5px; color:var(--blue); border:1px solid var(--line); border-radius:4px; background:var(--bg); }
+.signal-hero .trigger-item small { display:block; line-height:1.5; }
+.signal-hero .trigger-label { line-height:1.45; }
+.signal-checks { border-top:1px solid var(--line); margin-top:12px; padding-top:8px; }
+.signal-checks summary { font-size:12px; color:var(--muted); cursor:pointer; }
+.signal-check-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px 14px; padding-top:10px; }
+.signal-check-grid>div { display:grid; grid-template-columns:auto 1fr; align-items:baseline; gap:4px 8px; font-size:12px; }
+.signal-check-grid small { grid-column:2; color:var(--muted); overflow-wrap:anywhere; }
+.signal-check-grid .check-pass { color:var(--green); }
+.signal-check-grid .check-fail { color:var(--orange); }
+.signal-checks p { font-size:11px; margin:8px 0 0; }
+@media(max-width:600px){.signal-check-grid{grid-template-columns:1fr}.signal-hero .trigger-box{grid-template-columns:1fr 1fr}.signal-hero .trigger-item{padding:8px}}
