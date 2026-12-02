@@ -1,12 +1,183 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Stocks · A 股量化研究</title><style>
-:root{--ink:#24292f;--muted:#656d76;--line:#d8dee4;--soft:#f6f8fa;--blue:#0969da;--green:#1a7f37;--red:#cf222e}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#fff;font:14px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}header{background:var(--soft);border-bottom:1px solid var(--line)}.wrap{max-width:1180px;margin:auto;padding:0 24px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:22px 0;flex-wrap:wrap}.brand{font-weight:700;font-size:22px}.links{display:flex;gap:18px;flex-wrap:wrap}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}.tabs{display:flex;gap:22px;overflow:auto;white-space:nowrap}button,select,input{font:inherit;border:1px solid var(--line);border-radius:6px;background:white;padding:7px 12px;color:var(--ink)}button{cursor:pointer}.tabs button{background:none;border:0;border-radius:0;padding:14px 4px;border-bottom:2px solid transparent;color:var(--muted)}.tabs button.active{border-color:#fd8c73;color:var(--ink);font-weight:600}.content{padding-top:25px;padding-bottom:40px}h1{font-size:25px;margin:0 0 5px}h2{font-size:18px;margin:0 0 12px}h3{font-size:15px;margin:0 0 9px}.muted,small{color:var(--muted)}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:20px 0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:18px}.metric,.panel{border:1px solid var(--line);border-radius:8px;padding:16px;background:white}.metric strong{display:block;font-size:25px;font-variant-numeric:tabular-nums;margin-top:4px}.panel{margin-bottom:16px}.panel p{margin:7px 0}.table{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line)}th{background:var(--soft);font-weight:600;color:var(--muted)}tbody tr:hover{background:var(--soft)}.up{color:var(--red)}.down{color:var(--green)}.tag{display:inline-block;border:1px solid var(--line);border-radius:20px;padding:1px 8px;color:var(--muted);font-size:12px}.notice{border:1px solid #d4a72c;background:#fff8c5;padding:12px;border-radius:6px;margin:12px 0}.chart{width:100%;height:auto;min-height:200px}.legend{display:flex;gap:20px;color:var(--muted);font-size:12px}.blue{color:var(--blue)}.hide{display:none!important}.foot{font-size:12px;color:var(--muted);padding:20px 0;border-top:1px solid var(--line)}@media(max-width:600px){.wrap{padding-left:14px;padding-right:14px}.tabs{gap:15px}.metric strong{font-size:21px}.cards{grid-template-columns:repeat(2,1fr)}}
-.trade-mast{display:flex;min-height:50px;align-items:center;border-bottom:1px solid #e4e8ee;padding:0 20px;gap:32px;background:white;color:#1e2530;font-size:13px}.trade-brand{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.6px;white-space:nowrap;color:inherit}.trade-brand svg{color:#2358a6}.trade-brand span{font-weight:500;font-size:11px;color:#6e7887;border-left:1px solid #e4e8ee;padding-left:8px}.trade-mast nav{display:flex;align-self:stretch;gap:24px;min-height:50px;overflow-x:auto;white-space:nowrap}.trade-mast nav a{display:flex;align-items:center;color:#6e7887;border-bottom:2px solid transparent;padding:2px 2px 0;font-weight:400}.trade-mast nav a.active{color:#1e2530;font-weight:650;border-color:#2358a6}.trade-actions{display:flex;gap:14px;margin-left:auto;font-size:12px;white-space:nowrap}.trade-actions a{color:#6e7887}.trade-mast a:hover{text-decoration:none;color:#2358a6}.research-subhead{background:#f6f8fa}.research-subhead .top{padding:18px 0 0}.research-subhead .brand{font-size:18px}.research-subhead .tabs{gap:22px}.research-subhead .tabs button.active{border-color:#2358a6}@media(max-width:760px){.trade-mast{gap:12px;padding:0 12px;flex-wrap:wrap}.trade-mast nav{order:3;flex-basis:100%;gap:18px;min-height:40px}.trade-actions{gap:10px}}
-</style></head><body><header class="trade-mast"><a class="trade-brand" href="./#market"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17 9 11l4 4 8-10M15 5h6v6" stroke="currentColor" fill="none" stroke-width="2"/></svg>TRADING<span>买卖点</span></a><nav aria-label="主导航"><a href="./#market">买卖看板</a><a href="./#grid">全池信号</a><a href="./#research">胜率检验</a><a class="active" aria-current="page" href="portfolio.html">量化研究</a>
-    <a href="policy.html">政策观察</a></nav><div class="trade-actions"><a href="/">主页</a><a href="/bonds/">可转债</a></div></header><header class="research-subhead"><div class="wrap"><div class="top"><div><div class="brand">A 股量化研究</div><small>固定策略 · 组合验证 · 前瞻模拟</small></div></div><nav class="tabs" aria-label="研究模块"><button data-tab="overview" class="active">01 总览</button><button data-tab="screen">02 每日选股</button><button data-tab="backtest">03 历史回测</button><button data-tab="paper">04 模拟实盘</button></nav></div></header>
-<main class="wrap content"><h1>股票策略工作台</h1><div class="muted" id="status" role="status">正在读取最新研究快照…</div><div id="warning" class="notice hide" role="status"></div>
-<div class="toolbar"><label>策略 <select id="strategy"><option value="rsi-expanded" selected>RSI 14 · 扩大池（沪深300＋自选）</option><option value="rsi">RSI 14 · 原38股</option><option value="donchian">唐奇安 20/10 · 原38股对照</option></select></label><button id="refresh">刷新快照 ↻</button></div>
-<section id="overview"><div id="summary" class="cards"></div><div class="panel"><h2>策略与股票池对照</h2><div id="compare" class="table"></div></div><div class="panel"><h2>研究规则</h2><p><b>唐奇安 20/10：</b>收盘突破前 20 日最高价且高于 MA60，按突破幅度排序；跌破前 10 日最低价退出。</p><p><b>RSI 14：</b>Wilder RSI 从 ≤30 回升到 30 以上，按回升幅度排序；达到 55 或跌破 20 退出。</p><p>每种策略独立 10 万元、最多 5 股，每只目标约 20% 账户净值。日线确认，下一交易日开盘模拟；100 股整数手，佣金 0.03%（最低 5 元）、卖出印花税 0.05%、单边滑点 0.1%。</p><p><b>重点研究：</b>RSI 14 参数冻结不调优。扩大池取中证指数官方沪深300成分券与原38股的并集，去重并冻结首次成功获取的成分名单；与原38股使用相同历史数据、时间区间和撮合规则比较。扩大池单独建立10万元前瞻账户，旧账户不合并、不重置。</p><p class="muted">扩大池不是全 A 股；按当前成分回溯历史仍存在事后选池和幸存者偏差，不是历史逐日成分股回测。正式快照使用不复权价格，初始缓存回测使用前复权价格；未独立模拟现金分红及送转，极端开盘跳空保守跳过；未建模真实排队成交或冲击成本，结果仅供研究。</p></div></section>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Stocks · A 股量化研究</title><link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/style.css?v=signal-layout-fix-20261203b"><link rel="stylesheet" href="assets/research-theme.css?v=1"><style id="critical-shared-theme">
+@charset "UTF-8";
+:root {
+  --bg: #ffffff;
+  --sub: #f8f9fb;
+  --hover: #f2f4f8;
+  --line: #e4e8ee;
+  --ink: #1e2530;
+  --muted: #6e7887;
+  --blue: #2358a6;
+  --blue-bg: #eef4fc;
+  --red: #c43737;
+  --red-bg: #fdf2f2;
+  --green: #187a62;
+  --green-bg: #f1faf7;
+  --orange: #b5731a;
+  --orange-bg: #fef7ec;
+  --shadow: rgba(15, 23, 42, 0.08);
+  color-scheme: light;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--bg);
+}
+body.dark {
+  --bg: #15181e;
+  --sub: #1b1f27;
+  --hover: #222731;
+  --line: #2a303c;
+  --ink: #dde2eb;
+  --muted: #848d9b;
+  --blue: #7aa3f0;
+  --blue-bg: #1e2940;
+  --red: #e56b6b;
+  --red-bg: #2e1d20;
+  --green: #53b897;
+  --green-bg: #192b26;
+  --orange: #d99b43;
+  --orange-bg: #2c2317;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+button, input, select { font: inherit; color: inherit; }
+button { border: 0; background: none; cursor: pointer; }
+button:disabled { opacity: 0.4; cursor: default; }
+input, select { border: 1px solid var(--line); border-radius: 3px; background: var(--bg); }
+[hidden] { display: none !important; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-variant-numeric: tabular-nums; }
+.up { color: var(--red) !important; }
+.down { color: var(--green) !important; }
+.muted { color: var(--muted) !important; }
+.warn { color: var(--orange) !important; }
+.verified { color: var(--green); font-weight: 600; }
+
+.skip { position: fixed; top: -60px; left: 12px; z-index: 99; background: var(--bg); padding: 8px; border: 1px solid var(--blue); }
+.skip:focus { top: 5px; }
+
+.masthead {
+  display: flex; height: 50px; align-items: center; border-bottom: 1px solid var(--line); padding: 0 20px; gap: 32px;
+}
+.brand { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; letter-spacing: 0.6px; }
+.brand svg { color: var(--blue); }
+.brand span { font-weight: 500; font-size: 11px; color: var(--muted); border-left: 1px solid var(--line); padding-left: 8px; }
+.masthead nav { display: flex; align-self: stretch; gap: 24px; }
+.masthead nav a { display: flex; align-items: center; font-size: 13px; color: var(--muted); border-bottom: 2px solid transparent; padding: 2px 2px 0; }
+.masthead nav a.active { color: var(--ink); font-weight: 650; border-bottom-color: var(--blue); }
+.mast-actions { display: flex; gap: 14px; align-items: center; margin-left: auto; font-size: 12px; color: var(--muted); }
+.mast-actions button { font-size: 16px; padding: 4px; }
+.mast-actions a:hover, .mast-actions button:hover { color: var(--blue); }
+.connection { display: inline-flex; gap: 6px; align-items: center; font-size: 11px; }
+.connection::before { content: ""; height: 6px; width: 6px; background: #9ca3af; border-radius: 50%; }
+.connection.ok::before { background: var(--green); }
+.connection.error::before, .connection.stale::before { background: var(--orange); }
+
+
+/* Shared auxiliary dashboard theme; base tokens and masthead are from style.css. */
+.research-page{--soft:var(--sub);min-height:100vh;font-size:13px}
+.research-page .masthead{background:var(--bg);min-height:50px;height:auto;gap:32px;flex-wrap:nowrap}
+.research-page .brand,.research-page .mast-actions{white-space:nowrap;flex-shrink:0}
+.research-page .masthead nav{min-height:50px;white-space:nowrap;overflow-x:auto;scrollbar-width:thin;min-width:0}
+.research-page .masthead a:hover{color:var(--blue)}
+.research-page .wrap{max-width:1320px;margin:0 auto;padding:0 24px}
+.research-page .research-subhead{border-bottom:1px solid var(--line);background:var(--bg)}
+.research-page .page-head{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0 17px;flex-wrap:wrap}
+.research-page h1{font-size:20px;font-weight:650;line-height:1.4;margin:0 0 4px}
+.research-page h2{font-size:15px;font-weight:650;line-height:1.5;margin:0 0 12px}
+.research-page h3{font-size:14px;font-weight:650;line-height:1.5;margin:0 0 6px}
+.research-page small,.research-page .muted{color:var(--muted);font-size:12px}
+.research-page .tabs{display:flex;gap:24px;overflow-x:auto;white-space:nowrap}
+.research-page .tabs button{background:none;border:0;border-bottom:2px solid transparent;border-radius:0;color:var(--muted);padding:10px 2px 12px;font-size:13px}
+.research-page .tabs button.active{border-bottom-color:var(--blue);color:var(--blue);font-weight:650}
+.research-page .tabs button:hover{color:var(--blue)}
+.research-page .content{padding-top:20px;padding-bottom:36px}
+.research-page .toolbar,.research-page .row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.research-page .toolbar{margin:0 0 16px}
+.research-page .toolbar label{display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:var(--muted)}
+.research-page .toolbar label select{color:var(--ink);max-width:100%}
+.research-page main button,.research-page .page-head button{border:1px solid var(--line);border-radius:3px;background:var(--bg);color:var(--muted);padding:5px 11px;font-size:12px}
+.research-page main button:hover,.research-page .page-head button:hover{border-color:var(--blue);color:var(--blue)}
+.research-page select{padding:5px 9px;max-width:100%;font-size:12px}
+.research-page .data-strip{border:1px solid var(--line);background:var(--sub);border-radius:3px;padding:9px 12px;margin:0 0 16px;line-height:1.6;font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+.research-page .notice{border:1px solid var(--line);border-radius:3px;padding:9px 12px;margin:0 0 16px;font-size:12px;line-height:1.65;background:var(--orange-bg);color:var(--orange)}
+.research-page .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:12px;margin:0 0 18px}
+.research-page .metric,.research-page .card,.research-page .panel{background:var(--bg);border:1px solid var(--line);border-radius:5px;min-width:0}
+.research-page .metric,.research-page .card{padding:15px 16px}
+.research-page .metric strong,.research-page .card strong{display:block;font-size:23px;line-height:1.4;font-weight:650;font-variant-numeric:tabular-nums;margin:5px 0 0;overflow-wrap:anywhere}
+.research-page .panel{padding:18px 20px;margin-bottom:16px}
+.research-page .panel p{margin:6px 0;line-height:1.7}
+.research-page .panel>h2,.research-page .panel>.row:first-child,.research-page .panel>.toolbar:first-child{padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.research-page .panel>.row:first-child h2,.research-page .panel>.toolbar:first-child h2{margin:0}
+.research-page .panel a{color:var(--blue)}
+.research-page .panel a:hover{text-decoration:underline}
+.research-page .table{overflow-x:auto;max-width:100%;scrollbar-width:thin}
+.research-page table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;text-align:left}
+.research-page th,.research-page td{border-bottom:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:left}
+.research-page th{font-size:12px;background:var(--sub);font-weight:600;color:var(--muted);white-space:nowrap}
+.research-page tbody tr:last-child td{border-bottom:0}
+.research-page tbody tr:hover{background:var(--hover)}
+.portfolio-page table{white-space:nowrap}
+.research-page .tag,.research-page .status{font-size:11px;border:1px solid var(--line);background:var(--sub);color:var(--muted);padding:2px 6px;border-radius:3px;white-space:nowrap}
+.research-page .chart{display:block;width:100%;height:auto;max-height:360px}
+.research-page .legend{display:flex;gap:18px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:8px}
+.research-page .blue,.research-page .watch{color:var(--blue)}
+.research-page .hide{display:none!important}
+.research-page .foot,.research-page footer{font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding:16px 0;line-height:1.6}
+.research-page details summary{cursor:pointer;color:var(--muted);font-size:13px;line-height:1.5}
+.research-page details[open]>summary{margin-bottom:12px}
+.research-page button:focus-visible,.research-page a:focus-visible,.research-page select:focus-visible,.research-page summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.policy-page #notice{background:var(--sub);color:var(--muted)}
+.policy-page .analysis-hero{background:var(--sub);border-left:3px solid var(--blue);padding:20px}
+.policy-page .analysis-hero h2{font-size:21px;line-height:1.45;border:0;margin:8px 0 6px;padding:0}
+.policy-page #analysis-summary{font-size:13px;line-height:1.8;max-width:100ch}
+.policy-page #analysis-caution{font-size:12px}
+.policy-page .analysis-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:16px 0 10px}
+.policy-page .analysis-grid>div,.policy-page .analysis-evidence>div{background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:14px 16px;min-width:0}
+.policy-page .analysis-grid strong{display:block;font-size:16px;line-height:1.5;font-weight:650;margin-top:5px;overflow-wrap:anywhere}
+.policy-page .analysis-grid.scenarios{grid-template-columns:repeat(3,minmax(0,1fr));margin:0}
+.policy-page .analysis-grid.scenarios p{font-size:13px}
+.policy-page .analysis-evidence{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 12px}
+.policy-page .analysis-evidence strong{display:block;font-size:22px;font-weight:650;font-variant-numeric:tabular-nums;margin:5px 0}
+.policy-page .support,.policy-page .market-pos{color:var(--red)}
+.policy-page .market-neg{color:var(--green)}
+.policy-page .timeline article{padding:16px 0;border-top:1px solid var(--line)}
+.policy-page .timeline article:first-child{border-top:0;padding-top:0}
+.policy-page .timeline article:last-child{padding-bottom:0}
+.policy-page .meta{color:var(--muted);font-size:12px;margin:0 0 5px}
+.policy-page .timeline .row{align-items:baseline}
+.policy-page .source-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px}
+.policy-page .source-list>div{border:1px solid var(--line);border-radius:4px;padding:12px;background:var(--bg)}
+.policy-page .source-list small{display:block;margin-top:3px}
+.policy-page #reaction-data{margin-top:10px}
+@media(max-width:960px){.research-page .masthead{gap:16px;padding:0 14px;flex-wrap:wrap}.research-page .masthead nav{order:3;flex-basis:100%;min-height:40px;gap:20px}.research-page .mast-actions{gap:10px}.research-page .wrap{padding-left:18px;padding-right:18px}.policy-page .analysis-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.research-page .wrap{padding-left:12px;padding-right:12px}.research-page .page-head{padding:15px 0}.research-page .content{padding-top:14px}.research-page .panel{padding:14px}.research-page .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.research-page .metric,.research-page .card{padding:12px}.research-page .metric strong,.research-page .card strong{font-size:19px}.research-page .tabs{gap:20px}.policy-page .analysis-hero{padding:14px}.policy-page .analysis-hero h2{font-size:19px}.policy-page .analysis-grid.scenarios{grid-template-columns:1fr}.policy-page .analysis-grid>div,.policy-page .analysis-evidence>div{padding:12px}.research-page th,.research-page td{padding:9px 8px}}
+@media(max-width:380px){.policy-page .analysis-evidence{grid-template-columns:1fr}.research-page .mast-actions{gap:8px}.research-page .masthead{gap:8px}}
+
+</style></head><body class="research-page portfolio-page"><header class="masthead">
+  <a class="brand" href="./#market">
+    <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17 9 11l4 4 8-10M15 5h6v6" stroke="currentColor" fill="none" stroke-width="2"/></svg>
+    TRADING<span>买卖点</span>
+  </a>
+  <nav aria-label="主导航">
+    <a href="./#market">买卖看板</a>
+    <a href="./#grid">全池信号</a>
+    <a href="./#research">胜率检验</a>
+    <a class="active" aria-current="page" href="portfolio.html">量化研究</a>
+    <a href="policy.html">政策观察</a>
+  </nav>
+  <div class="mast-actions">
+    <button id="themeBtn" title="切换深浅主题" aria-label="切换深浅主题">◐</button>
+    <a href="/">主页</a>
+    <a href="/bonds/">可转债</a>
+  </div>
+</header><script>(function(){try{document.body.classList.toggle("dark",JSON.parse(localStorage.getItem("trading.theme"))==="dark")}catch(e){}const b=document.getElementById("themeBtn");if(b)b.addEventListener("click",function(){const dark=document.body.classList.toggle("dark");try{localStorage.setItem("trading.theme",JSON.stringify(dark?"dark":"light"))}catch(e){}})})();</script><div class="research-subhead"><div class="wrap"><div class="page-head"><div><h1>A 股量化研究</h1><div class="muted">固定策略 · 组合验证 · 前瞻模拟</div></div><button id="refresh">刷新快照 ↻</button></div><nav class="tabs" aria-label="研究模块"><button data-tab="overview" class="active">研究概览</button><button data-tab="screen">每日选股</button><button data-tab="backtest">历史回测</button><button data-tab="paper">模拟实盘</button></nav></div></div>
+<main class="wrap content"><div class="data-strip" id="status" role="status">正在读取最新研究快照…</div><div id="warning" class="notice hide" role="status"></div>
+<div class="toolbar"><label>策略 <select id="strategy"><option value="rsi-expanded" selected>RSI 14 · 扩大池（沪深300＋自选）</option><option value="rsi">RSI 14 · 原38股</option><option value="donchian">唐奇安 20/10 · 原38股对照</option></select></label></div>
+<section id="overview"><div id="summary" class="cards"></div><div class="panel"><h2>策略与股票池对照</h2><div id="compare" class="table"></div></div><details class="panel"><summary>研究规则与回测限制</summary><p><b>唐奇安 20/10：</b>收盘突破前 20 日最高价且高于 MA60，按突破幅度排序；跌破前 10 日最低价退出。</p><p><b>RSI 14：</b>Wilder RSI 从 ≤30 回升到 30 以上，按回升幅度排序；达到 55 或跌破 20 退出。</p><p>每种策略独立 10 万元、最多 5 股，每只目标约 20% 账户净值。日线确认，下一交易日开盘模拟；100 股整数手，佣金 0.03%（最低 5 元）、卖出印花税 0.05%、单边滑点 0.1%。</p><p><b>重点研究：</b>RSI 14 参数冻结不调优。扩大池取中证指数官方沪深300成分券与原38股的并集，去重并冻结首次成功获取的成分名单；与原38股使用相同历史数据、时间区间和撮合规则比较。扩大池单独建立10万元前瞻账户，旧账户不合并、不重置。</p><p class="muted">扩大池不是全 A 股；按当前成分回溯历史仍存在事后选池和幸存者偏差，不是历史逐日成分股回测。正式快照使用不复权价格，初始缓存回测使用前复权价格；未独立模拟现金分红及送转，极端开盘跳空保守跳过；未建模真实排队成交或冲击成本，结果仅供研究。</p></details></section>
 <section id="screen" class="hide"><div class="panel"><h2>今日收盘信号</h2><p class="muted">显示最新已收盘日线的信号；无满足条件的股票时保持现金，不强行凑满 5 只。</p><div id="screenInfo"></div><div class="table" id="ranking"></div></div></section>
 <section id="backtest" class="hide"><div id="backMetrics" class="cards"></div><div class="panel"><h2>累计净值对比</h2><div class="legend"><span class="blue">━ 策略组合</span><span>━ 沪深 300 价格指数</span></div><div id="backChart"></div><small id="backRange"></small></div><div class="panel hide" id="periodPanel"><h2>分年度表现（含不完整年度）</h2><div id="periodTable" class="table"></div></div><div class="panel"><div class="toolbar"><h2>历史成交</h2><button id="exportBack">导出 CSV</button></div><div class="table" id="backTrades"></div></div></section>
 <section id="paper" class="hide"><div class="panel"><h2>独立前瞻模拟账户</h2><p class="muted">从首次确认收盘信号开始，冻结委托，下一交易日开盘价模拟，收盘后结算发布。不会将回测成交写进实盘账本。错过执行日的委托作废，不追溯补单。不连接券商、不下单。</p><div id="paperInfo"></div></div><div id="paperMetrics" class="cards"></div><div class="panel"><h2>前瞻净值</h2><div id="paperChart"></div></div><div class="panel"><h2>持仓与下一交易日计划</h2><div id="holdings" class="table"></div><div id="pending"></div></div><div class="panel"><div class="toolbar"><h2>模拟成交账本</h2><button id="exportPaper">导出 CSV</button></div><div id="paperTrades" class="table"></div><details><summary>异常与跳过记录</summary><div id="events"></div></details></div></section>
@@ -19,7 +190,7 @@ const cell=x=>'<td>'+esc(x)+'</td>';
 function table(headers,rows){return rows.length?'<table><thead><tr>'+headers.map(x=>'<th>'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(cell).join('')+'</tr>').join('')+'</tbody></table>':'<p class="muted">暂无记录。</p>'}
 function cards(items){return items.map(([k,v,c])=>'<div class="metric"><small>'+esc(k)+'</small><strong class="'+(c||'')+'">'+esc(v)+'</strong></div>').join('')}
 function stats(a,paper=false){let m=a.metrics;return cards([['账户净值',num(m.equity)],['累计收益',pct(m.returnPct),cls(m.returnPct)],['最大回撤',pct(m.drawdown),cls(m.drawdown)],['平仓笔数',String(m.closed)],['平仓胜率',m.winRate===null?'暂无平仓':num(m.winRate)+'%'],[paper?'可用现金':'沪深300收益',paper?num(a.cash):pct(m.benchmark)]])}
-function chart(a,benchmark=true){let rows=a.curve;if(rows.length<2)return '<p class="muted">等待至少两个有效交易日的净值记录。</p>';let series=[rows.map(x=>x.equity/100000)];if(benchmark&&rows[0].index>0)series.push(rows.map(x=>x.index/rows[0].index));let flat=series.flat(),lo=Math.min(...flat,.99),hi=Math.max(...flat,1.01),w=940,h=260,x=i=>50+i*(w-75)/(rows.length-1),y=v=>15+(hi-v)/(hi-lo)*(h-45);let grid=Array.from({length:5},(_,i)=>{let v=lo+(hi-lo)*i/4;return '<line x1="50" y1="'+y(v)+'" x2="915" y2="'+y(v)+'" stroke="#d8dee4"/><text x="5" y="'+(y(v)+4)+'" font-size="11" fill="#656d76">'+v.toFixed(2)+'</text>'}).join('');let lines=series.map((s,i)=>'<polyline fill="none" stroke="'+(i?'#8c959f':'#0969da')+'" stroke-width="2" points="'+s.map((v,j)=>x(j)+','+y(v)).join(' ')+'"/>').join('');return '<svg viewBox="0 0 940 260" class="chart" role="img" aria-label="累计净值图">'+grid+lines+'<text x="50" y="254" font-size="11">'+esc(rows[0].date)+'</text><text x="915" y="254" text-anchor="end" font-size="11">'+esc(rows.at(-1).date)+'</text></svg>'}
+function chart(a,benchmark=true){let rows=a.curve;if(rows.length<2)return '<p class="muted">等待至少两个有效交易日的净值记录。</p>';let series=[rows.map(x=>x.equity/100000)];if(benchmark&&rows[0].index>0)series.push(rows.map(x=>x.index/rows[0].index));let flat=series.flat(),lo=Math.min(...flat,.99),hi=Math.max(...flat,1.01),w=940,h=260,x=i=>50+i*(w-75)/(rows.length-1),y=v=>15+(hi-v)/(hi-lo)*(h-45);let grid=Array.from({length:5},(_,i)=>{let v=lo+(hi-lo)*i/4;return '<line x1="50" y1="'+y(v)+'" x2="915" y2="'+y(v)+'" stroke="var(--line)"/><text x="5" y="'+(y(v)+4)+'" font-size="11" fill="var(--muted)">'+v.toFixed(2)+'</text>'}).join('');let lines=series.map((s,i)=>'<polyline fill="none" stroke="'+(i?'var(--muted)':'var(--blue)')+'" stroke-width="2" points="'+s.map((v,j)=>x(j)+','+y(v)).join(' ')+'"/>').join('');return '<svg viewBox="0 0 940 260" class="chart" role="img" aria-label="累计净值图">'+grid+lines+'<text x="50" y="254" fill="var(--muted)" font-size="11">'+esc(rows[0].date)+'</text><text x="915" y="254" text-anchor="end" fill="var(--muted)" font-size="11">'+esc(rows.at(-1).date)+'</text></svg>'}
 function stockName(code){return snapshot.universe.find(s=>s.code===code)?.name||code}
 function trades(a){return table(['成交日期','信号日期','股票','方向','数量','模拟价格','费用','已实现盈亏'],a.trades.slice().reverse().slice(0,150).map(t=>[t.date,t.signal,stockName(t.code)+' '+t.code,t.side==='BUY'?'买入':'卖出',t.qty,num(t.price,3),num(t.fee),num(t.pnl)]))}
 function render(){if(!snapshot)return;let id=activeStrategy(),s=snapshot.strategies[id],p=s.paper,b=s.backtest;
