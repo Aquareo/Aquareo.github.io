@@ -140,7 +140,7 @@ function describeSignal({report:r,quote:q,position:p,strategy,quality,mode,marke
  const session=market.open&&market.time<"15:00:00"&&!(market.time>="11:30:00"&&market.time<"13:00:00");
  // Daily signals are reviewed after the close, never represented as intraday orders.
  const exact5=mode==="m5"&&b.time.slice(0,10)===market.day&&now-asEpoch(b.time)<=420000&&now-asEpoch(b.time)>=0&&q?.as_of>=b.time;
- const usable=healthy&&!paused&&session&&exact5&&b.volume>0;
+ const usable=healthy&&!paused&&session&&exact5&&b.volume>0&&Number.isFinite(q?.price)&&q.price>0;
  out.live=usable;
  if(paused)return {...out,title:"检测已暂停",reason:"以下为最近完整K线的研究参考，恢复刷新后才能检查新信号。"};
  if(!healthy)return {...out,title:"行情待确认",reason:"当前数据未对齐或已失效，以下只展示历史参考，不提示即时交易。"};
@@ -484,6 +484,7 @@ function renderSelected() {
 
 function renderActionGuide() {
   const box=$("decision"),s=selected();if(!box||!s)return;
+  const checksOpen=box.querySelector(".signal-checks")?.open===true;
   const r=result(s.code,state.mode,state.strategy),g=currentSignal(s.code),lv=g.level,m=r?.metrics;
   const events=r?L.observations(r,{...evaluationOptions(s.code,state.mode),threshold:1}):[];
   const buyStats=L.stats(events,3,{side:"buy"});
@@ -498,7 +499,7 @@ function renderActionGuide() {
    card("策略条件","≤30 → >30","买入需向上穿越30；持仓退出：≥55 或 <20");
   }else levels=card("策略参考","—","完整K线不足");
   const filter=g.filter;
-  const filterHtml=filter?'<details class="signal-checks"><summary>'+e(filter.label)+' · '+(state.quality==="filtered"&&filter.checks.length?filter.checks.filter(x=>x.pass).length+'/'+filter.checks.length+' 项通过':'查看说明')+'</summary><div class="signal-check-grid">'+(filter.checks.length?filter.checks.map(x=>'<div><b class="'+(x.pass?'check-pass':'check-fail')+'">'+(x.pass?'通过':'未通过')+'</b><span>'+e(x.label)+'</span><small>'+e(x.value)+'</small></div>').join(""):'<small>买入过滤关闭或数据不足；退出不受买入过滤限制。</small>')+'</div><p class="muted">过滤结果基于最近已收线；下一根K线必须重新检查，退出不受买入过滤限制。</p></details>':"";
+  const filterHtml=filter?'<details class="signal-checks"'+(checksOpen?' open':'')+'><summary>'+e(filter.label)+' · '+(state.quality==="filtered"&&filter.checks.length?filter.checks.filter(x=>x.pass).length+'/'+filter.checks.length+' 项通过':'查看说明')+'</summary><div class="signal-check-grid">'+(filter.checks.length?filter.checks.map(x=>'<div><b class="'+(x.pass?'check-pass':'check-fail')+'">'+(x.pass?'通过':'未通过')+'</b><span>'+e(x.label)+'</span><small>'+e(x.value)+'</small></div>').join(""):'<small>买入过滤关闭或数据不足；退出不受买入过滤限制。</small>')+'</div><p class="muted">过滤结果基于最近已收线；下一根K线必须重新检查，退出不受买入过滤限制。</p></details>':"";
   box.className="signal-hero "+g.kind;
   box.innerHTML='<div class="hero-topbar"><div class="seg-group">'+stratButtons+'</div><button class="filter-toggle '+(state.quality==="filtered"?"on":"")+'" data-detail-action="'+(state.quality==="filtered"?"original":"filtered")+'">买入过滤：'+(state.quality==="filtered"?"开启":"关闭")+'</button><span class="hero-win mono" title="历史模拟结果，不是当前信号成功概率">历史平仓胜率 '+(m?.closed_trades?pct(m.win_rate):"暂无平仓")+' ('+(m?.winning_trades??0)+'/'+(m?.closed_trades??0)+') · 3日买点验证 '+(buyStats.n?pct(buyStats.accuracy)+' ('+buyStats.wins+'/'+buyStats.n+')':"暂无样本")+'</span></div>'+
   '<div class="hero-main-row"><div class="hero-verdict"><div class="verdict-top"><span class="verdict-pill '+g.kind+'">'+e(g.title)+'</span><span class="verdict-time mono">'+(state.mode==="day"?"日线":"5分钟信号")+' · '+e(g.barTime?g.barTime.replace("T"," "):"无完整K线")+'</span></div><p class="verdict-reason">'+e(g.reason)+'</p><div class="position-context"><span>'+e(g.position)+'</span><button class="text-action" data-open-position>设置持仓</button></div></div><div class="trigger-box">'+levels+'</div></div>'+filterHtml;
