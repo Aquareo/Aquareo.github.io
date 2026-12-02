@@ -110,6 +110,20 @@ function freshness(code = state.code, mode = state.mode) {
   return { ok: true, text: C.market().open ? "盘中实时" : "最新收盘" };
 }
 
+function nextRsiPrices(bars){
+ if(bars.length<15||bars.some(b=>!Number.isFinite(b.close)||b.close<=0))return null;
+ let gain=0,loss=0;
+ for(let i=1;i<bars.length;i++){
+  const d=bars[i].close-bars[i-1].close;
+  if(i<=14){gain+=Math.max(d,0)/14;loss+=Math.max(-d,0)/14;}
+  else{gain=(13*gain+Math.max(d,0))/14;loss=(13*loss+Math.max(-d,0))/14;}
+ }
+ if(gain===0&&loss===0)return null;
+ const close=bars.at(-1).close;
+ const at=t=>{const ratio=t/(100-t);const a=ratio*loss-gain;const d=a>=0?13*a:13*(loss-gain/ratio);const p=close+d;return Number.isFinite(p)&&p>0?p:null;};
+ return {close,p30:at(30),p55:at(55),p20:at(20)};
+}
+
 function describeSignal({report:r,quote:q,position:p,strategy,quality,mode,market,healthy,paused,now,asEpoch}){
  const out={kind:"wait",title:"暂时观望",reason:"等待有效K线",level:null,filter:null,position:"未录入持仓",barTime:null,live:false};
  const held=!!p&&p.buy_date<=market.day;
@@ -128,11 +142,11 @@ function describeSignal({report:r,quote:q,position:p,strategy,quality,mode,marke
   const buy=Math.max(...recent.slice(-20).map(b=>b.high)),sell=Math.min(...recent.slice(-10).map(b=>b.low));
   out.level={type:"price",buy,sell,px,buyPct:(buy/px-1)*100,sellPct:(sell/px-1)*100};
  }else if(strategy==="rsi"&&Number.isFinite(ind.rsi14)){
-  out.level={type:"rsi",value:ind.rsi14,prev:ind.prevRsi};
+  out.level={type:"rsi",value:ind.rsi14,prev:ind.prevRsi,prices:nextRsiPrices(recent)};
  }
  const rawBuy=strategy==="rsi"?ind.prevRsi!=null&&ind.prevRsi<=30&&ind.rsi14>30:ind.upper!=null&&b.close>ind.upper;
  const rawSell=strategy==="rsi"?ind.rsi14!=null&&(ind.rsi14>=55||ind.rsi14<20):ind.lower!=null&&b.close<ind.lower;
- out.rawBuy=rawBuy;out.rawSell=rawSell;
+ out.rawBuy=rawBuy;out.rawSell=rawSell;out.lastBuy=!!(rawBuy&&r.pending?.side==="buy"&&r.pending.time===b.time&&r.pending.status==="pending"&&(quality==="original"||r.audit?.pass));
  const checks=r.audit?.checks||[];
  out.filter=quality==="original"?{label:"原始规则 · 未启用买入过滤",checks:[]}:{
  label:!checks.length?"买入过滤 · 数据不足":r.audit.pass?"最近收线的买入过滤已通过":"最近收线的买入过滤未通过",
@@ -183,7 +197,12 @@ function plainDecision(g,p,market){
  let headline="暂不操作",tone="wait",empty="暂不买入",holding="暂不卖出",emptyReason="",holdingReason="";
  if(!g.live){
    const why=g.title.includes("休市")?"休市，等下次开盘":g.title.includes("暂停")?"刷新已暂停":g.title.includes("日线")?"日线复盘，不是盘中信号":"等待有效行情";
-   return {headline,tone,empty,holding,emptyReason:why,holdingReason:why};
+   if(g.title.includes("休市")||g.title.includes("日线")){
+     empty=g.lastBuy?"收盘有买入信号":"收盘无新买点";
+     holding=g.rawSell?"收盘满足卖出条件":"收盘未触发卖点";
+     return {headline,tone,empty,holding,emptyReason:why+"；"+(g.lastBuy?"历史信号须重新确认":"尚无新的确认入场信号"),holdingReason:why+"；"+(g.rawSell?"仅对持仓，开盘核对可卖数量":"不代表未来没有风险")};
+   }
+   return {headline,tone,empty:"暂不判断买入",holding:"暂不判断卖出",emptyReason:why,holdingReason:why};
  }
  if(buy){headline="出现买入信号";tone="buy";empty="买入信号";emptyReason="策略入场条件已确认，非自动下单。"}
  else emptyReason=g.rawBuy?"入场条件尚未全部确认，或没有新的可用信号。":"尚未满足买入条件。";
@@ -515,21 +534,28 @@ function renderActionGuide() {
   const events=r?L.observations(r,{...evaluationOptions(s.code,state.mode),threshold:1}):[];
   const buyStats=L.stats(events,3,{side:"buy"});
   const stratButtons=L.STRATEGY_IDS.map(id=>'<button class="seg-btn '+(state.strategy===id?"active":"")+'" data-strategy-switch="'+id+'">'+e(C.STRATEGIES[id].name)+'</button>').join("");
-  const card=(label,value,sub)=>'<div class="trigger-item"><span class="trigger-label">'+e(label)+'</span><strong class="mono">'+e(value)+'</strong><small class="muted">'+e(sub)+'</small></div>';
-  let levels="";
+  const card=(label,value,sub,kind="")=>'<div class="trigger-item '+kind+'"><span class="trigger-label">'+e(label)+'</span><strong>'+e(value)+'</strong><small class="muted">'+e(sub)+'</small></div>';
+  const period=state.mode==="day"?"下一交易日":"下一根5分钟K线";
+  const price=p=>Number.isFinite(p)?"约 ¥"+fmt(p,3):"暂无法换算";
+  let levels="",intro="";
   if(lv?.type==="price"){
-   const gap=(v,side)=>!Number.isFinite(v)?"—":side==="buy"?(v>0?"现价距参考位 +"+fmt(v,2)+"%":"现价已达到参考位"):(v<0?"现价距参考位 "+fmt(v,2)+"%":"现价已达到或低于参考位");
-   levels=card("什么时候出现买点？","收盘高于 ¥"+fmt(lv.buy),gap(lv.buyPct,"buy")+(state.quality==="filtered"?" · 还要通过买入过滤":" · 等K线收盘确认"))+card("什么时候出现卖点？","收盘低于 ¥"+fmt(lv.sell),gap(lv.sellPct,"sell")+" · 有可卖持仓才适用");
+   intro="趋势跟随：先确认上涨再入场，跌破短期支撑再退出。不是低买高卖，也不保证盈利。";
+   levels=card("空仓：等涨势确认","收盘高于 ¥"+fmt(lv.buy),period+"的收盘价须严格高于参考价"+(state.quality==="filtered"?"，且买入过滤通过。":"。不是碰到就买。"),"buy-reference")+
+   card("持仓：等趋势破坏","收盘低于 ¥"+fmt(lv.sell),period+"的收盘价须严格低于参考价；仅适用于可卖持仓。","sell-reference");
   }else if(lv?.type==="rsi"){
-   levels=card("最近完整K线 RSI 14",fmt(lv.value,1),"上一根 "+fmt(lv.prev,1)+" · "+(lv.value<=30?"低位，等待回升":lv.value>=55?"达到策略上侧退出阈值":"未到超卖入场区"))+
-   card("什么时候买 / 卖？","买：回升突破 30","先跌到30或以下再回升；卖：达到55或跌破20");
-  }else levels=card("策略参考","—","完整K线不足");
+   const v=lv.value,p=lv.prices,low=v<=30;
+   intro="低位反弹：先等下跌形成超卖，再等回升确认，不是在下跌时直接买。";
+   levels=card(low?"空仓：第二步，等待反弹":"空仓：第一步，等待跌入低位",p?.p30!=null?(low?"收盘高于 ":"收盘低至 ")+price(p.p30):"RSI "+(low?"回升超过30":"先降至30或以下"),low?period+"回升超过RSI 30"+(state.quality==="filtered"?"并通过买入过滤":"")+"，才可能出现买点。":period+"若收盘使RSI降至30或以下，只进入观察区；之后还要等反弹，不直接买。","buy-reference")+
+   card("持仓：反弹退出",p?.p55!=null?"收盘达到 "+price(p.p55):"RSI 达到 55",v>=55?"最近收盘已达到该退出条件；注意可卖数量与新信号。":period+"若收盘使RSI达到55，则出现退出条件；不是保证止盈。","sell-reference")+
+   card("持仓：下跌退出",p?.p20!=null?"收盘低于 "+price(p.p20):"RSI 低于 20",v<20?"最近收盘已低于该风险退出阈值。":period+"若收盘使RSI低于20，则出现风险退出条件。","sell-reference");
+   intro+=" 当前 RSI "+fmt(v,1)+"（上一根 "+fmt(lv.prev,1)+"）。价格参考按最近收盘 ¥"+fmt(p?.close,3)+" 和Wilder RSI计算，只对应下一根K线，之后自动重算；不是预测价格或固定委托价。";
+  }else levels=card("等待策略数据","—","完整K线不足。");
   const filter=g.filter;
   const filterHtml=filter?'<details class="signal-checks"'+(checksOpen?' open':'')+'><summary>'+e(filter.label)+' · '+(state.quality==="filtered"&&filter.checks.length?filter.checks.filter(x=>x.pass).length+'/'+filter.checks.length+' 项通过':'查看说明')+'</summary><div class="signal-check-grid">'+(filter.checks.length?filter.checks.map(x=>'<div><b class="'+(x.pass?'check-pass':'check-fail')+'">'+(x.pass?'通过':'未通过')+'</b><span>'+e(x.label)+'</span><small>'+e(x.value)+'</small></div>').join(""):'<small>买入过滤关闭或数据不足；退出不受买入过滤限制。</small>')+'</div><p class="muted">过滤结果基于最近已收线；下一根K线必须重新检查，退出不受买入过滤限制。</p></details>':"";
   box.className="signal-hero "+g.kind;
   box.innerHTML='<div class="hero-topbar"><div class="seg-group">'+stratButtons+'</div><button class="filter-toggle '+(state.quality==="filtered"?"on":"")+'" data-detail-action="'+(state.quality==="filtered"?"original":"filtered")+'">买入过滤：'+(state.quality==="filtered"?"开启":"关闭")+'</button><span class="hero-win mono" title="历史模拟结果，不是当前信号成功概率">历史平仓胜率 '+(m?.closed_trades?pct(m.win_rate):"暂无平仓")+' ('+(m?.winning_trades??0)+'/'+(m?.closed_trades??0)+') · 3日买点验证 '+(buyStats.n?pct(buyStats.accuracy)+' ('+buyStats.wins+'/'+buyStats.n+')':"暂无样本")+'</span></div>'+
   '<div class="action-overview"><div class="action-primary '+d.tone+'"><div class="action-kicker">当前策略信号 · '+(state.mode==="day"?"日线复盘":"5分钟")+'</div><div class="action-headline">'+e(d.headline)+'</div><p>'+e(g.title)+' · '+e(g.reason)+'</p><small class="muted">'+e(g.barTime?g.barTime.replace("T"," "):"无完整K线")+' · 模型参考，非交易指令</small></div><div class="action-scenarios"><div class="action-scenario"><span>如果你还没买</span><strong class="'+(d.empty==="买入信号"?"up":"")+'">'+e(d.empty)+'</strong><small>'+e(d.emptyReason)+'</small></div><div class="action-scenario"><span>如果你已经持有</span><strong class="'+(d.holding==="卖出信号"||d.holding==="卖出条件已满足"?"down":"")+'">'+e(d.holding)+'</strong><small>'+e(d.holdingReason)+'</small></div></div></div>'+
-  '<div class="action-next"><div class="action-next-label">接下来关注什么？</div><div class="trigger-box">'+levels+'</div></div><div class="position-context"><span>'+e(g.position)+'</span><button class="text-action" data-open-position>设置持仓</button></div>'+filterHtml;
+  '<div class="action-next"><div class="action-next-label">接下来关注的价格（'+e(period)+'）</div><div class="trigger-box '+(lv?.type==="rsi"?"rsi-price-grid":"")+'">'+levels+'</div><p class="strategy-explainer">'+e(intro)+'</p></div><div class="position-context"><span>'+e(g.position)+'</span><button class="text-action" data-open-position>设置持仓</button></div>'+filterHtml;
 }
 
 function svgPath(rows, field, x, y) {
