@@ -378,3 +378,24 @@ dialog input { display: block; width: 100%; padding: 8px; margin-top: 5px; }
 .signal-check-grid .check-fail { color:var(--orange); }
 .signal-checks p { font-size:11px; margin:8px 0 0; }
 @media(max-width:600px){.signal-check-grid{grid-template-columns:1fr}.signal-hero .trigger-box{grid-template-columns:1fr 1fr}.signal-hero .trigger-item{padding:8px}}
+
+/* Plain-language decision first, conditions second. */
+.action-overview{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;align-items:stretch;margin-top:14px}
+.action-primary{min-width:0;padding:13px 15px;background:var(--bg);border:1px solid var(--line);border-radius:6px}
+.action-primary.buy{border-color:var(--red)}
+.action-primary.sell{border-color:var(--green)}
+.action-kicker{color:var(--muted);font-size:12px;font-weight:600}
+.action-headline{font-size:26px;font-weight:750;line-height:1.35;margin:5px 0 7px;color:var(--ink)}
+.action-primary.buy .action-headline{color:var(--red)}
+.action-primary.sell .action-headline{color:var(--green)}
+.action-primary p{font-size:13px;line-height:1.6;margin:0 0 7px;overflow-wrap:anywhere}
+.action-scenarios{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.action-scenario{min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:13px;display:flex;flex-direction:column;gap:7px}
+.action-scenario span,.action-scenario small{font-size:12px;color:var(--muted);line-height:1.5}
+.action-scenario strong{font-size:19px;font-weight:700;overflow-wrap:anywhere}
+.action-next{margin-top:12px}
+.action-next-label{font-size:12px;font-weight:600;margin-bottom:6px;color:var(--muted)}
+.action-next .trigger-item{min-width:0}
+.action-next .trigger-item strong{font-size:17px;overflow-wrap:anywhere}
+@media(max-width:1100px){.action-overview{grid-template-columns:1fr;gap:10px}}
+@media(max-width:450px){.action-headline{font-size:23px}.action-scenario{padding:9px}.action-scenario strong{font-size:16px}.action-next .trigger-item strong{font-size:14px}}
