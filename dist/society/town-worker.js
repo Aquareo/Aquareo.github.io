@@ -1,0 +1,1 @@
+"use strict";importScripts("./town-engine.js");self.onmessage=e=>{try{let {seed,policy,years,runs}=e.data;for(let i=0;i<runs;i++){let s=(seed+i)>>>0;self.postMessage({kind:"result",done:i+1,rows:[SocietyTown.trial(s,"standard",years),SocietyTown.trial(s,policy,years)]})}self.postMessage({kind:"done"})}catch(e){self.postMessage({kind:"error",message:String(e.message||e)})}}
