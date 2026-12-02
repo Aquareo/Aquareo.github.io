@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "csrc",
+      "name": "证监会",
+      "url": "https://www.csrc.gov.cn/",
+      "domains": [
+        "csrc.gov.cn"
+      ]
+    },
+    {
+      "id": "sse",
+      "name": "上交所",
+      "url": "https://www.sse.com.cn/home/webupdate/",
+      "domains": [
+        "sse.com.cn"
+      ]
+    },
+    {
+      "id": "mof",
+      "name": "财政部",
+      "url": "https://www.mof.gov.cn/zhengwuxinxi/zhengcefabu/index.htm",
+      "domains": [
+        "mof.gov.cn"
+      ]
+    },
+    {
+      "id": "pbc",
+      "name": "人民银行",
+      "url": "https://www.pbc.gov.cn/",
+      "domains": [
+        "pbc.gov.cn"
+      ]
+    },
+    {
+      "id": "gov",
+      "name": "中国政府网",
+      "url": "https://www.gov.cn/",
+      "domains": [
+        "gov.cn"
+      ]
+    }
+  ]
+}
