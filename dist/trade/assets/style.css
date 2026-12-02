@@ -406,3 +406,30 @@ dialog input { display: block; width: 100%; padding: 8px; margin-top: 5px; }
 .action-next .sell-reference{border-top:2px solid var(--green)}
 .strategy-explainer{color:var(--muted);font-size:12px;line-height:1.6;margin:8px 0 0}
 @media(max-width:760px){.action-next .trigger-box.rsi-price-grid{grid-template-columns:1fr}}
+
+/* Compact trading signal: one verdict, two columns, optional detail. */
+.signal-hero.compact-signal{padding:10px 16px 8px;display:block;min-height:0}
+.compact-signal .hero-topbar{padding-bottom:7px;gap:8px}
+.compact-meta{margin-left:auto;color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}
+.compact-verdict{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding:10px 0 8px}
+.compact-headline{font-size:20px;line-height:1.3;font-weight:750;white-space:nowrap}
+.compact-headline.buy{color:var(--red)}.compact-headline.sell{color:var(--green)}
+.compact-verdict>span{font-size:12px;color:var(--muted)}
+.compact-time{margin-left:auto;white-space:nowrap}
+.compact-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.compact-column{min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:9px 12px}
+.compact-column-head{display:flex;align-items:baseline;justify-content:space-between;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+.compact-column-head span{font-size:12px;color:var(--muted)}
+.compact-column-head b{font-size:12px;font-weight:600}
+.compact-levels{display:flex;flex-direction:column;gap:5px}
+.compact-level{display:flex;align-items:baseline;gap:7px 10px;flex-wrap:wrap;min-width:0}
+.compact-level span{color:var(--muted);font-size:12px}
+.compact-level strong{font-size:16px;font-weight:650;font-variant-numeric:tabular-nums}
+.compact-level small{font-size:11px;color:var(--muted);line-height:1.4}
+.compact-footer{display:flex;align-items:center;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;margin-top:6px;color:var(--muted);font-size:11px}
+.compact-footer button{color:var(--blue);padding:2px 4px}
+.compact-signal .compact-details{margin-top:4px;padding-top:4px}
+.compact-details summary{font-size:11px}
+.compact-details p{line-height:1.6}
+@media(max-width:760px){.compact-signal .hero-topbar{gap:6px}.compact-signal .compact-meta{margin-left:0}.compact-time{margin-left:0}.compact-columns{gap:6px}.compact-column{padding:8px}.compact-level{gap:3px 6px}.compact-level strong{font-size:14px}.compact-level small{flex-basis:100%}.signal-hero.compact-signal{padding:8px 10px}}
+@media(max-width:390px){.compact-columns{grid-template-columns:1fr}}
