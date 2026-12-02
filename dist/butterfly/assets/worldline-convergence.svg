@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280">
+  <rect width="640" height="280" fill="#181714"/>
+  <rect x="12" y="12" width="616" height="256" fill="none" stroke="#2E2C28" stroke-width="1"/>
+  <rect x="18" y="18" width="604" height="244" fill="none" stroke="#78736C" stroke-opacity="0.45" stroke-width="0.75"/>
+  <!-- Mean-reverting damped curves -->
+  <g fill="none">
+    <line x1="60" y1="148" x2="580" y2="148" stroke="#78736C" stroke-dasharray="4 4"/>
+    <path d="M60 176 C 140 82, 220 112, 320 144 C 420 162, 500 146, 580 148" stroke="#EFECE6" stroke-width="1.4"/>
+    <path d="M60 176 C 160 120, 260 132, 360 146 C 460 152, 520 148, 580 148" stroke="#C5A059" stroke-opacity="0.55" stroke-width="1"/>
+  </g>
+  <text x="32" y="42" fill="#A8A29E" font-family="monospace" font-size="10" letter-spacing="1.8">COUNTERFACTUAL PLATE D · HISTORICAL INERTIA</text>
+  <text x="32" y="248" fill="#A8A29E" font-family="Georgia, serif" font-size="11">架空推演插画：软件生态滞后与历史惯性主导的稳态收敛路径</text>
+</svg>
