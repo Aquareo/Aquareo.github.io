@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-03T00:47:10.636357+08:00",
+  "sources": [
+    {
+      "id": "csrc",
+      "name": "证监会",
+      "status": "ok",
+      "matched": 7,
+      "dated": 6,
+      "checkedAt": "2026-12-03T00:47:10.636357+08:00"
+    },
+    {
+      "id": "sse",
+      "name": "上交所",
+      "status": "ok",
+      "matched": 1,
+      "dated": 1,
+      "checkedAt": "2026-12-03T00:47:10.636357+08:00"
+    },
+    {
+      "id": "mof",
+      "name": "财政部",
+      "status": "no_matches",
+      "matched": 0,
+      "dated": 0,
+      "checkedAt": "2026-12-03T00:47:10.636357+08:00"
+    },
+    {
+      "id": "pbc",
+      "name": "人民银行",
+      "status": "ok",
+      "matched": 10,
+      "dated": 4,
+      "checkedAt": "2026-12-03T00:47:10.636357+08:00"
+    },
+    {
+      "id": "gov",
+      "name": "中国政府网",
+      "status": "ok",
+      "matched": 2,
+      "dated": 0,
+      "checkedAt": "2026-12-03T00:47:10.636357+08:00"
+    }
+  ],
+  "items": [
+    {
+      "title": "证券监管部门联合公安机关依法处罚编造传播资本市场虚假信息行为公布4起典型案例",
+      "url": "https://www.csrc.gov.cn/sichuan/c101113/c7674440/content.shtml",
+      "date": "2026-12-02",
+      "source": "证监会",
+      "category": "资本市场",
+      "stage": "unreviewed",
+      "direction": "unknown",
+      "detectedAt": "2026-12-03T00:47:10.636357+08:00"
+    },
+    {
+      "title": "中国人民银行发布《中国金融稳定报告（2026）》",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026112718161199485/index.html",
+      "date": "2026-11-27",
+      "source": "人民银行",
+      "category": "货币政策",
+      "stage": "unreviewed",
+      "direction": "unknown",
+      "detectedAt": "2026-12-03T00:47:10.636357+08:00"
+    },
+    {
+      "title": "证券监管部门联合公安机关依法处罚编造传播资本市场虚假信息行为 公布4起典型案例",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7671953/content.shtml",
+      "date": "2026-11-20",
+      "source": "证监会",
+      "category": "资本市场",
+      "stage": "unreviewed",
+      "direction": "unknown",
+      "detectedAt": "2026-12-03T00:47:10.636357+08:00"
+    },
+    {
+      "title": "2026年11月20日全国银行间同业拆借中心受权公布贷款市场报价利率（LPR）公告",
+      "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125440/3876551/2026112008255480718/index.html",
+      "date": "2026-11-20",
+      "source": "人民银行",
+      "category": "货币政策",
+      "stage": "unreviewed",
+      "direction": "unknown",
+      "detectedAt": "2026-12-03T00:47:10.636357+08:00"
+    },
+    {
+      "title": "吴清主席在首届中国资本市场学术年会开幕式上的致辞",
+      "url": "https://www.csrc.gov.cn/csrc/c106311/c7670983/content.shtml",
+      "date": "2026-11-14",
+      "source": "证监会",
+      "category": "资本市场",
+      "stage": "unreviewed",
+      "direction": "unknown",
+      "detectedAt": "2026-12-03T00:47:10.636357+08:00"
+    },
+    {
+      "title": "【新闻联播】中国人民银行加力实施股票回购增持再贷款政策",
+      "url": "https://www.pbc.gov.cn/rmyh/105232/2026110619033799743/index.html",
+      "date": "2026-11-04",
+      "source": "人民银行",
+      "category": "资本市场",
+      "stage": "unreviewed",
+      "direction": "unknown",
+      "detectedAt": "2026-12-03T00:47:10.636357+08:00"
+    },
+    {
+      "title": "2026年10月20日全国银行间同业拆借中心受权公布贷款市场报价利率（LPR）公告",
+      "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125440/3876551/2026102008303870640/index.html",
+      "date": "2026-10-20",
+      "source": "人民银行",
+      "category": "货币政策",
+      "stage": "unreviewed",
+      "direction": "unknown",
+      "detectedAt": "2026-12-03T00:47:10.636357+08:00"
+    },
+    {
+      "title": "统筹发展和安全 坚持开放与合作 奋力谱写资本市场“十五五”高质量发展新篇章——吴清主席在2026金融街论坛年会上的主题演讲",
+      "url": "https://www.csrc.gov.cn/csrc/c106311/c7665578/content.shtml",
+      "date": "2026-10-19",
+      "source": "证监会",
+      "category": "资本市场",
+      "stage": "unreviewed",
+      "direction": "unknown",
+      "detectedAt": "2026-12-03T00:47:10.636357+08:00"
+    }
+  ]
+}
