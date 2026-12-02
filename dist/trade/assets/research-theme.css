@@ -1,0 +1,79 @@
+/* Shared auxiliary dashboard theme; base tokens and masthead are from style.css. */
+.research-page{--soft:var(--sub);min-height:100vh;font-size:13px}
+.research-page .masthead{background:var(--bg);min-height:50px;height:auto;gap:32px;flex-wrap:nowrap}
+.research-page .brand,.research-page .mast-actions{white-space:nowrap;flex-shrink:0}
+.research-page .masthead nav{min-height:50px;white-space:nowrap;overflow-x:auto;scrollbar-width:thin;min-width:0}
+.research-page .masthead a:hover{color:var(--blue)}
+.research-page .wrap{max-width:1320px;margin:0 auto;padding:0 24px}
+.research-page .research-subhead{border-bottom:1px solid var(--line);background:var(--bg)}
+.research-page .page-head{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0 17px;flex-wrap:wrap}
+.research-page h1{font-size:20px;font-weight:650;line-height:1.4;margin:0 0 4px}
+.research-page h2{font-size:15px;font-weight:650;line-height:1.5;margin:0 0 12px}
+.research-page h3{font-size:14px;font-weight:650;line-height:1.5;margin:0 0 6px}
+.research-page small,.research-page .muted{color:var(--muted);font-size:12px}
+.research-page .tabs{display:flex;gap:24px;overflow-x:auto;white-space:nowrap}
+.research-page .tabs button{background:none;border:0;border-bottom:2px solid transparent;border-radius:0;color:var(--muted);padding:10px 2px 12px;font-size:13px}
+.research-page .tabs button.active{border-bottom-color:var(--blue);color:var(--blue);font-weight:650}
+.research-page .tabs button:hover{color:var(--blue)}
+.research-page .content{padding-top:20px;padding-bottom:36px}
+.research-page .toolbar,.research-page .row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.research-page .toolbar{margin:0 0 16px}
+.research-page .toolbar label{display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:var(--muted)}
+.research-page .toolbar label select{color:var(--ink);max-width:100%}
+.research-page main button,.research-page .page-head button{border:1px solid var(--line);border-radius:3px;background:var(--bg);color:var(--muted);padding:5px 11px;font-size:12px}
+.research-page main button:hover,.research-page .page-head button:hover{border-color:var(--blue);color:var(--blue)}
+.research-page select{padding:5px 9px;max-width:100%;font-size:12px}
+.research-page .data-strip{border:1px solid var(--line);background:var(--sub);border-radius:3px;padding:9px 12px;margin:0 0 16px;line-height:1.6;font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+.research-page .notice{border:1px solid var(--line);border-radius:3px;padding:9px 12px;margin:0 0 16px;font-size:12px;line-height:1.65;background:var(--orange-bg);color:var(--orange)}
+.research-page .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:12px;margin:0 0 18px}
+.research-page .metric,.research-page .card,.research-page .panel{background:var(--bg);border:1px solid var(--line);border-radius:5px;min-width:0}
+.research-page .metric,.research-page .card{padding:15px 16px}
+.research-page .metric strong,.research-page .card strong{display:block;font-size:23px;line-height:1.4;font-weight:650;font-variant-numeric:tabular-nums;margin:5px 0 0;overflow-wrap:anywhere}
+.research-page .panel{padding:18px 20px;margin-bottom:16px}
+.research-page .panel p{margin:6px 0;line-height:1.7}
+.research-page .panel>h2,.research-page .panel>.row:first-child,.research-page .panel>.toolbar:first-child{padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.research-page .panel>.row:first-child h2,.research-page .panel>.toolbar:first-child h2{margin:0}
+.research-page .panel a{color:var(--blue)}
+.research-page .panel a:hover{text-decoration:underline}
+.research-page .table{overflow-x:auto;max-width:100%;scrollbar-width:thin}
+.research-page table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;text-align:left}
+.research-page th,.research-page td{border-bottom:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:left}
+.research-page th{font-size:12px;background:var(--sub);font-weight:600;color:var(--muted);white-space:nowrap}
+.research-page tbody tr:last-child td{border-bottom:0}
+.research-page tbody tr:hover{background:var(--hover)}
+.portfolio-page table{white-space:nowrap}
+.research-page .tag,.research-page .status{font-size:11px;border:1px solid var(--line);background:var(--sub);color:var(--muted);padding:2px 6px;border-radius:3px;white-space:nowrap}
+.research-page .chart{display:block;width:100%;height:auto;max-height:360px}
+.research-page .legend{display:flex;gap:18px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:8px}
+.research-page .blue,.research-page .watch{color:var(--blue)}
+.research-page .hide{display:none!important}
+.research-page .foot,.research-page footer{font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding:16px 0;line-height:1.6}
+.research-page details summary{cursor:pointer;color:var(--muted);font-size:13px;line-height:1.5}
+.research-page details[open]>summary{margin-bottom:12px}
+.research-page button:focus-visible,.research-page a:focus-visible,.research-page select:focus-visible,.research-page summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.policy-page #notice{background:var(--sub);color:var(--muted)}
+.policy-page .analysis-hero{background:var(--sub);border-left:3px solid var(--blue);padding:20px}
+.policy-page .analysis-hero h2{font-size:21px;line-height:1.45;border:0;margin:8px 0 6px;padding:0}
+.policy-page #analysis-summary{font-size:13px;line-height:1.8;max-width:100ch}
+.policy-page #analysis-caution{font-size:12px}
+.policy-page .analysis-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:16px 0 10px}
+.policy-page .analysis-grid>div,.policy-page .analysis-evidence>div{background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:14px 16px;min-width:0}
+.policy-page .analysis-grid strong{display:block;font-size:16px;line-height:1.5;font-weight:650;margin-top:5px;overflow-wrap:anywhere}
+.policy-page .analysis-grid.scenarios{grid-template-columns:repeat(3,minmax(0,1fr));margin:0}
+.policy-page .analysis-grid.scenarios p{font-size:13px}
+.policy-page .analysis-evidence{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 12px}
+.policy-page .analysis-evidence strong{display:block;font-size:22px;font-weight:650;font-variant-numeric:tabular-nums;margin:5px 0}
+.policy-page .support,.policy-page .market-pos{color:var(--red)}
+.policy-page .market-neg{color:var(--green)}
+.policy-page .timeline article{padding:16px 0;border-top:1px solid var(--line)}
+.policy-page .timeline article:first-child{border-top:0;padding-top:0}
+.policy-page .timeline article:last-child{padding-bottom:0}
+.policy-page .meta{color:var(--muted);font-size:12px;margin:0 0 5px}
+.policy-page .timeline .row{align-items:baseline}
+.policy-page .source-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px}
+.policy-page .source-list>div{border:1px solid var(--line);border-radius:4px;padding:12px;background:var(--bg)}
+.policy-page .source-list small{display:block;margin-top:3px}
+.policy-page #reaction-data{margin-top:10px}
+@media(max-width:960px){.research-page .masthead{gap:16px;padding:0 14px;flex-wrap:wrap}.research-page .masthead nav{order:3;flex-basis:100%;min-height:40px;gap:20px}.research-page .mast-actions{gap:10px}.research-page .wrap{padding-left:18px;padding-right:18px}.policy-page .analysis-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.research-page .wrap{padding-left:12px;padding-right:12px}.research-page .page-head{padding:15px 0}.research-page .content{padding-top:14px}.research-page .panel{padding:14px}.research-page .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.research-page .metric,.research-page .card{padding:12px}.research-page .metric strong,.research-page .card strong{font-size:19px}.research-page .tabs{gap:20px}.policy-page .analysis-hero{padding:14px}.policy-page .analysis-hero h2{font-size:19px}.policy-page .analysis-grid.scenarios{grid-template-columns:1fr}.policy-page .analysis-grid>div,.policy-page .analysis-evidence>div{padding:12px}.research-page th,.research-page td{padding:9px 8px}}
+@media(max-width:380px){.policy-page .analysis-evidence{grid-template-columns:1fr}.research-page .mast-actions{gap:8px}.research-page .masthead{gap:8px}}
