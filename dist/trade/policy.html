@@ -1,0 +1,46 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>政策观察 · Trading</title><style>
+:root{--ink:#24292f;--muted:#656d76;--line:#e4e8ee;--blue:#2358a6;--soft:#f6f8fa;--red:#c43737;--green:#187a62}*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:14px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}header{display:flex;align-items:center;gap:28px;min-height:50px;border-bottom:1px solid var(--line);padding:0 20px;flex-wrap:wrap}.brand{font-weight:750;color:var(--ink);white-space:nowrap}nav{display:flex;gap:24px;min-height:50px;align-items:stretch;overflow:auto;white-space:nowrap}nav a{display:flex;align-items:center;color:var(--muted);font-size:13px;border-bottom:2px solid transparent}nav a.active{color:var(--ink);font-weight:650;border-color:var(--blue)}.links{margin-left:auto;display:flex;gap:16px;font-size:12px}.wrap{max-width:1160px;margin:0 auto;padding:30px 24px 50px}h1{font-size:27px;margin:0 0 6px}h2{font-size:18px;margin:0 0 15px}h3{font-size:16px;margin:0 0 6px}.muted,small{color:var(--muted)}.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:22px 0}.card,.panel{border:1px solid var(--line);border-radius:7px;padding:18px 20px;min-width:0}.card strong{font-size:23px;display:block;margin:5px 0;line-height:1.4}.panel{margin:0 0 18px}.panel p{margin:6px 0}.timeline article{border-top:1px solid var(--line);padding:16px 0}.timeline article:first-child{border-top:0;padding-top:0}.timeline article:last-child{padding-bottom:0}.meta{font-size:12px;color:var(--muted);margin-bottom:5px}.status{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:2px 7px;white-space:nowrap}.support{color:var(--red)}.watch{color:var(--blue)}.notice{background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:10px 14px;margin:14px 0;font-size:13px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}.table{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left}td,th{border-bottom:1px solid var(--line);padding:10px 8px;vertical-align:top}th{font-size:12px;color:var(--muted);font-weight:600;background:var(--soft)}button,select{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:5px;color:var(--ink);background:white}button{cursor:pointer}.source-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}.source-list>div{border:1px solid var(--line);border-radius:5px;padding:10px}.source-list small{display:block}footer{font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}details summary{cursor:pointer;color:var(--muted)}@media(max-width:780px){header{gap:10px;padding:0 12px}nav{order:3;flex-basis:100%;gap:18px;min-height:38px}.wrap{padding:20px 14px}.cards{grid-template-columns:1fr;gap:10px}.grid2{grid-template-columns:1fr}.panel,.card{padding:14px}.links{gap:10px}}
+</style></head><body><header><a class="brand" href="./#market">TRADING / 买卖点</a><nav aria-label="主导航"><a href="./#market">买卖看板</a><a href="./#grid">全池信号</a><a href="./#research">胜率检验</a><a href="portfolio.html">量化研究</a><a class="active" aria-current="page" href="policy.html">政策观察</a></nav><div class="links"><a href="/">主页</a><a href="/bonds/">可转债</a></div></header>
+<main class="wrap"><div class="row"><div><h1>A 股政策观察</h1><div class="muted">政策判断 · 官方公告 · 后续催化</div></div><button id="refresh">刷新数据 ↻</button></div>
+<div class="notice" id="notice" role="status">正在加载政策资料…</div>
+<div class="cards"><div class="card"><small>已核实政策方向（历史）</small><strong id="direction">—</strong><small id="directionNote">仅依据已研判公告，不代表市场预测。</small></div><div class="card"><small>政策落地情况</small><strong id="stage">—</strong><small>实际实施和研究部署分别记录。</small></div><div class="card"><small>下一步关注</small><strong>增量政策</strong><small>等待正式文件、实施日和资金规模。</small></div></div>
+<div class="panel"><h2>当前政策判断</h2><p id="judgment">等待已核实资料。</p><p class="muted">利好方向描述的是政策传导机制，不是未来股价预测，也不生成买卖指令。市场可能已提前消化消息。</p></div>
+<div class="panel"><h2>已核实政策 · 按事件日期</h2><div class="timeline" id="reviewed"></div></div>
+<div class="panel"><div class="row"><h2>最新政策候选</h2><label><select id="category"><option value="">全部领域</option><option>资本市场</option><option>货币政策</option><option>财政内需</option><option>房地产</option><option>重要会议</option></select></label></div><p class="muted">自动筛选官网标题，仅作线索；尚未审核全文、实施细则及市场影响，不自动认定利好或利空。</p><div class="table" id="feed"></div></div>
+<div class="panel"><h2>未来观察清单</h2><div class="table"><table><thead><tr><th>事件</th><th>重点</th><th>时间 / 状态</th></tr></thead><tbody><tr><td>中央经济工作会议</td><td>财政、内需、货币政策年度定调</td><td>通常12月；具体日期以公告为准</td></tr><tr><td>央行货币政策</td><td>降准、利率、资本市场流动性工具</td><td>等待正式公告</td></tr><tr><td>证监会、交易所</td><td>稳市机制、交易规则、长期资金安排</td><td>等待增量细则</td></tr><tr><td>财政部</td><td>消费刺激、财政支出、专项债及国债</td><td>等待正式文件</td></tr></tbody></table></div></div>
+<div class="panel"><h2>官方监测来源</h2><div class="source-list" id="sources"></div><details style="margin-top:12px"><summary>监测方法与限制</summary><p>定时扫描公开网页，按政策关键词筛选并保留原文链接；候选记录仅收集有可识别发布日期的公告。网页结构变化、访问限制、更新频率均可能导致漏报。自动监测不代表全网覆盖。人工研判记录独立保存；不能根据标题或未核实新闻直接判断政策落地。</p></details></div>
+<footer>政策观察不参与现有 RSI / 唐奇安信号计算，不构成投资建议。</footer></main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])),safe=u=>{try{const x=new URL(u);return x.protocol==="https:"?esc(x.href):"#"}catch{return "#"}},link=(url,text)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+esc(text)+'</a>';
+let feed=null;
+const get=async f=>{const r=await fetch(f+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error("HTTP "+r.status);return r.json()};
+const dateCN=()=>new Date().toLocaleDateString("sv-SE",{timeZone:"Asia/Shanghai"});
+const label=x=>x.stage==="effective"&&x.effective&&x.effective<=dateCN()?"已实施":x.stage==="planning"?"研究 / 部署":"已公告，待实施";
+function showReviewed(v){
+ const a=v.items.slice().sort((a,b)=>b.date.localeCompare(a.date));const primary=a.filter(x=>!x.related);
+ const supports=primary.filter(x=>x.direction==="support").length,risks=primary.filter(x=>x.direction==="risk").length;
+ $("direction").textContent=supports&&!risks?"稳市支持":supports&&risks?"信号并存":risks?"风险约束":"尚无明确方向";
+ $("directionNote").textContent="人工核实截至 "+v.reviewedThrough+"；不重复计数同一政策。";
+ const applied=primary.filter(x=>x.stage==="effective"&&x.effective&&x.effective<=dateCN()).length,plans=primary.filter(x=>x.stage==="planning").length;
+ $("stage").textContent=applied+" 项已实施 / "+plans+" 项部署";
+ $("judgment").textContent=supports&&!risks?"截至 "+v.reviewedThrough+"，已核实记录显示资本市场稳市措施与后续增量部署并存。已生效的融资规则可能改善流动性，但后续资金规模、执行进度与实际市场反应仍不确定。":"以已核实政策列表为准；缺少充分证据时不下市场方向结论。";
+ $("reviewed").innerHTML=a.map(x=>'<article><div class="row"><div class="meta">'+esc(x.date+' · '+x.source+' · '+x.category)+'</div><span class="status">'+esc(label(x))+'</span></div><h3>'+link(x.url,x.title)+'</h3>'+(x.effective?'<div class="meta">生效日期 '+esc(x.effective)+'</div>':'')+'<p><b class="support">'+esc(x.direction==="support"?"支持机制":"影响机制")+'：</b>'+esc(x.impact)+'</p><p class="muted">限制：'+esc(x.risk)+'</p></article>').join("");
+}
+function showFeed(){
+ const cat=$("category").value,items=(feed?.items||[]).filter(x=>!cat||x.category===cat);
+ $("feed").innerHTML=items.length?'<table><thead><tr><th>发布日期</th><th>官方来源 / 标题</th><th>分类</th><th>状态</th></tr></thead><tbody>'+items.map(x=>'<tr><td>'+esc(x.date)+'</td><td><small>'+esc(x.source)+'</small><div>'+link(x.url,x.title)+'</div></td><td>'+esc(x.category)+'</td><td>待研判</td></tr>').join("")+'</tbody></table>':'<p class="muted">'+(feed?"当前筛选下没有已发现候选；不代表没有新政策。":"自动监测尚未生成或读取失败。")+'</p>';
+}
+async function load(){
+ $("notice").textContent="正在更新快照…";
+ const results=await Promise.allSettled([get("policy-reviewed.json"),get("policy-sources.json"),get("policy-feed.json")]);
+ const v=results[0].status==="fulfilled"?results[0].value:null,config=results[1].status==="fulfilled"?results[1].value:null;
+ feed=results[2].status==="fulfilled"?results[2].value:null;
+ if(v)showReviewed(v);else $("judgment").textContent="人工研判记录读取失败，暂不提供判断。";
+ showFeed();
+ if(config)$("sources").innerHTML=config.sources.map(s=>{let t=feed?.sources?.find(x=>x.id===s.id);return '<div>'+link(s.url,s.name)+'<small>'+esc(!t?"未运行":t.status==="error"?"访问失败":t.status==="no_matches"?"未匹配公告":"已扫描 · "+t.dated+" 条有日期")+'</small></div>'}).join("");
+ const old=feed&&Date.now()-Date.parse(feed.checkedAt)>48*3600000;
+ $("notice").textContent=(v?"人工研判截至 "+v.reviewedThrough:"人工研判不可用")+" · "+(feed?"自动扫描 "+new Date(feed.checkedAt).toLocaleString("zh-CN",{timeZone:"Asia/Shanghai"})+"（北京时间）"+(old?" · 快照已超过48小时":"")+" · "+feed.sources.filter(s=>s.status==="error").length+" 个来源访问失败":"自动扫描尚未成功发布");
+}
+$("refresh").onclick=load;$("category").onchange=showFeed;load();
+</script></body></html>
