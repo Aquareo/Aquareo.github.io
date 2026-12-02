@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "reviewedThrough": "2026-12-03",
+  "items": [
+    {
+      "id": "sse-margin-20261122",
+      "date": "2026-11-22",
+      "effective": "2026-11-30",
+      "source": "上海证券交易所",
+      "title": "融资保证金最低比例由100%降至80%",
+      "url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/trade/specific/margin/c/c_20261122_10838633.shtml",
+      "category": "资本市场",
+      "stage": "effective",
+      "direction": "support",
+      "impact": "释放合规融资空间，可能改善流动性；实际新增融资取决于需求与券商风控。",
+      "risk": "杠杆增加也可能放大回撤。已公告，不等于未来尚有同等幅度的价格反应。"
+    },
+    {
+      "id": "state-council-20261127",
+      "date": "2026-11-27",
+      "source": "国务院常务会议（证监会转载）",
+      "title": "强化稳市机制，研究增量政策",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7673432/content.shtml",
+      "category": "资本市场",
+      "stage": "planning",
+      "direction": "support",
+      "impact": "强化中央汇金稳市功能和长期资金支持，有助于稳定预期。",
+      "risk": "尚无新增资金规模及实施日期，不能把部署当作已经到账。"
+    },
+    {
+      "id": "csrc-20261127",
+      "date": "2026-11-27",
+      "source": "中国证监会",
+      "title": "部署落实国常会稳市要求",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7673674/content.shtml",
+      "category": "资本市场",
+      "stage": "planning",
+      "direction": "support",
+      "impact": "推进稳市和长期资金机制，后续需观察具体规则及资金安排。",
+      "risk": "属于同一政策方向的落实部署，不重复计算刺激力度。",
+      "related": "state-council-20261127"
+    }
+  ]
+}
