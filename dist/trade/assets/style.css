@@ -399,3 +399,10 @@ dialog input { display: block; width: 100%; padding: 8px; margin-top: 5px; }
 .action-next .trigger-item strong{font-size:17px;overflow-wrap:anywhere}
 @media(max-width:1100px){.action-overview{grid-template-columns:1fr;gap:10px}}
 @media(max-width:450px){.action-headline{font-size:23px}.action-scenario{padding:9px}.action-scenario strong{font-size:16px}.action-next .trigger-item strong{font-size:14px}}
+
+/* Price-first strategy explanation. */
+.action-next .trigger-box.rsi-price-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.action-next .buy-reference{border-top:2px solid var(--red)}
+.action-next .sell-reference{border-top:2px solid var(--green)}
+.strategy-explainer{color:var(--muted);font-size:12px;line-height:1.6;margin:8px 0 0}
+@media(max-width:760px){.action-next .trigger-box.rsi-price-grid{grid-template-columns:1fr}}
