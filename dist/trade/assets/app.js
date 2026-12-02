@@ -535,7 +535,7 @@ function renderActionGuide() {
   const buttons=L.STRATEGY_IDS.map(id=>'<button class="seg-btn '+(state.strategy===id?"active":"")+'" data-strategy-switch="'+id+'">'+e(id==="rsi"?"RSI · 低位反弹":"唐奇安 · 趋势突破")+'</button>').join("");
   const filtered=state.quality==="filtered",period=state.mode==="day"?"日线":"5分钟";
   const ref=(p)=>Number.isFinite(p)?"约 ¥"+fmt(p,3):"—";
-  const line=(title,value,sub)=>'<div class="compact-level"><span>'+e(title)+'</span><strong>'+e(value)+'</strong>'+(sub?'<small>'+e(sub)+'</small>':'')+'</div>';
+  const line=(title,value,sub)=>'<div class="relaxed-level"><span>'+e(title)+'</span><strong>'+e(value)+'</strong>'+(sub?'<small>'+e(sub)+'</small>':'')+'</div>';
   let buy="",sell="",extra="",intro="";
   if(lv?.type==="price"){
     buy=line("突破买入","收盘 > ¥"+fmt(lv.buy),filtered?"还需买入过滤通过":"等待收盘确认");
@@ -560,11 +560,14 @@ function renderActionGuide() {
   const sellStatus=historical?d.holding:g.live?d.holding:"暂无有效信号";
   const stats="历史平仓 "+(m?.closed_trades?pct(m.win_rate)+" ("+m.winning_trades+"/"+m.closed_trades+")":"暂无样本")+" · 3日验证 "+(buyStats.n?pct(buyStats.accuracy)+" ("+buyStats.wins+"/"+buyStats.n+")":"暂无样本");
   const details='<details class="signal-checks compact-details"'+(open?' open':'')+'><summary>策略说明与验证 · '+e(summary)+'</summary><p>'+e(g.reason)+'</p><p>'+e(intro)+'</p><p>'+e(stats)+'（历史结果不是当前交易成功概率）。买入过滤仅限制入场；实际卖出需核对 T+1、券商可卖数量及成交条件。</p>'+(checks.length?'<div class="signal-check-grid">'+checks.map(x=>'<div><b class="'+(x.pass?"check-pass":"check-fail")+'">'+(x.pass?"通过":"未通过")+'</b><span>'+e(x.label)+'</span><small>'+e(x.value)+'</small></div>').join("")+'</div>':'')+'</details>';
-  box.className="signal-hero compact-signal "+g.kind;
-  box.innerHTML='<div class="hero-topbar"><div class="seg-group">'+buttons+'</div><button class="filter-toggle '+(filtered?"on":"")+'" data-detail-action="'+(filtered?"original":"filtered")+'">买入过滤：'+(filtered?"开":"关")+'</button><span class="compact-meta">'+e(period+" · "+shortStatus+(extra?" · "+extra:""))+'</span></div>'+
-    '<div class="compact-verdict"><strong class="compact-headline '+d.tone+'">'+e(d.headline)+'</strong><span>'+e(statusText)+'</span><span class="compact-time mono">'+e(g.barTime?g.barTime.replace("T"," "):"无完整K线")+'</span></div>'+
-    '<div class="compact-columns"><section class="compact-column"><div class="compact-column-head"><span>空仓 · 买入</span><b class="'+(g.live&&d.empty==="买入信号"?"up":"")+'">'+e(buyStatus)+'</b></div><div class="compact-levels">'+buy+'</div></section><section class="compact-column"><div class="compact-column-head"><span>持仓 · 卖出</span><b class="'+(g.live&&g.rawSell?"down":"")+'">'+e(sellStatus)+'</b></div><div class="compact-levels">'+sell+'</div></section></div>'+
-    '<div class="compact-footer"><span>下一根'+(state.mode==="day"?"日线":"5分钟K线")+'收盘参考 · 自动更新 · 非交易指令</span><button class="text-action" data-open-position>'+e(held?"已录入持仓 · 编辑":"未录入持仓 · 设置")+'</button></div>'+details;
+  box.className="signal-hero relaxed-signal "+g.kind;
+  box.innerHTML='<div class="hero-topbar"><div class="seg-group">'+buttons+'</div><button class="filter-toggle '+(filtered?"on":"")+'" data-detail-action="'+(filtered?"original":"filtered")+'">买入过滤：'+(filtered?"开启":"关闭")+'</button><span class="relaxed-meta">'+e(period+" · "+shortStatus+(extra?" · "+extra:""))+'</span></div>'+
+    '<div class="relaxed-overview"><div class="relaxed-verdict"><div class="relaxed-kicker">当前策略信号</div><strong class="relaxed-headline '+d.tone+'">'+e(d.headline)+'</strong><p>'+e(statusText)+'</p><small>'+e(g.barTime?g.barTime.replace("T"," "):"无完整K线")+'</small></div>'+
+    '<div class="relaxed-status"><span>如果还没买</span><strong class="'+(g.live&&d.empty==="买入信号"?"up":"")+'">'+e(buyStatus)+'</strong><small>'+e(historical?"最近收盘的策略判断":g.live?d.emptyReason:"等待有效行情")+'</small></div>'+
+    '<div class="relaxed-status"><span>如果已经持有</span><strong class="'+(g.live&&g.rawSell?"down":"")+'">'+e(sellStatus)+'</strong><small>'+e(historical?"最近收盘的退出条件":g.live?d.holdingReason:"等待有效行情")+'</small></div></div>'+
+    '<div class="relaxed-reference"><div class="relaxed-section-title">接下来关注的价格 <span>下一根'+(state.mode==="day"?"日线":"5分钟K线")+'收盘参考</span></div>'+
+    '<div class="relaxed-prices '+(lv?.type==="rsi"?"rsi":"")+'"><section class="relaxed-price buy-price"><div class="relaxed-price-title">买入参考</div>'+buy+'</section><section class="relaxed-price sell-price"><div class="relaxed-price-title">卖出参考 · 仅适用于持仓</div><div class="relaxed-exits">'+sell+'</div></section></div></div>'+
+    '<div class="relaxed-footer"><span>价格动态更新 · 模型参考，非交易指令</span><button class="text-action" data-open-position>'+e(held?"已录入持仓 · 编辑":"未录入持仓 · 设置")+'</button></div>'+details;
 }
 
 function svgPath(rows, field, x, y) {
