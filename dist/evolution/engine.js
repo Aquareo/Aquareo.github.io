@@ -1,0 +1,33 @@
+/* Evolution v1: deterministic seeded, spatial individual-based stochastic model. */
+(function(root){
+"use strict";
+const W=960,H=600,C=24,NX=W/C,NY=H/C,NC=NX*NY,DT=.2,MAX=1800;
+const clip=(v,a,b)=>Math.max(a,Math.min(b,v));
+const wrap=(x,m)=>(x%m+m)%m;
+const delta=(a,b,m)=>{let d=b-a;return d>m/2?d-m:d< -m/2?d+m:d};
+function rng(seed){let a=seed>>>0;return()=>{a=(a+0x6D2B79F5)|0;let t=Math.imul(a^a>>>15,1|a);t^=t+Math.imul(t^t>>>7,61|t);return ((t^t>>>14)>>>0)/4294967296}}
+const defaults={seed:2026,herbivores:100,predators:12,growth:.055,mutation:.09,season:.35};
+const presets={balanced:{...defaults},abundant:{...defaults,herbivores:65,predators:0,growth:.09,season:.1},crisis:{...defaults,herbivores:130,predators:35,growth:.025,season:.65},evolution:{...defaults,herbivores:90,predators:10,mutation:.2,season:.4}};
+class World{
+constructor(p={}){this.p={...defaults,...p};this.rand=rng(this.p.seed);this.tick=0;this.nextId=1;this.agents=[];this.food=new Float64Array(NC);this.capacity=new Float64Array(NC);this.grid=Array.from({length:NC},()=>[]);this.stats=[];this.births=0;this.deaths=0;this.kills=0;this.maxGen=0;this.events=[];this.selected=null;this.extinct={herb:null,pred:null};for(let y=0;y<NY;y++)for(let x=0;x<NX;x++){let i=y*NX+x;let v=.35+.23*Math.sin(x*.35+y*.12)+.2*Math.cos(y*.5-x*.17)+.15*this.rand();this.capacity[i]=clip(v,.13,1);this.food[i]=this.capacity[i]*(.45+.55*this.rand())}for(let i=0;i<this.p.herbivores;i++)this.spawn("herb");for(let i=0;i<this.p.predators;i++)this.spawn("pred");this.record()}
+normal(){return Math.sqrt(-2*Math.log(Math.max(1e-12,this.rand())))*Math.cos(2*Math.PI*this.rand())}
+spawn(type,x=this.rand()*W,y=this.rand()*H,parent=null){if(this.agents.length>=MAX)return null;let pred=type==="pred",m=this.p.mutation,mut=v=>clip(v*Math.exp(m*this.normal()),.5,2.5);let a={id:this.nextId++,type,x:wrap(x,W),y:wrap(y,H),angle:this.rand()*Math.PI*2,energy:parent?48:65,age:0,gen:parent?parent.gen+1:0,parent:parent?.id??null,speed:parent?mut(parent.speed):.85+.3*this.rand(),vision:parent?mut(parent.vision):.85+.3*this.rand(),cooldown:parent?12:3+this.rand()*8,dead:false,huntCooldown:0};this.agents.push(a);this.maxGen=Math.max(this.maxGen,a.gen);return a}
+cell(x,y){return Math.floor(y/C)*NX+Math.floor(x/C)}
+rebuild(){for(const b of this.grid)b.length=0;for(const a of this.agents)if(!a.dead)this.grid[this.cell(a.x,a.y)].push(a)}
+near(a,r,type){let best=null,d2=r*r,cx=Math.floor(a.x/C),cy=Math.floor(a.y/C),k=Math.ceil(r/C);for(let y=-k;y<=k;y++)for(let x=-k;x<=k;x++)for(const b of this.grid[wrap(cy+y,NY)*NX+wrap(cx+x,NX)]){if(b.dead||b.type!==type||b.id===a.id)continue;let dx=delta(a.x,b.x,W),dy=delta(a.y,b.y,H),d=dx*dx+dy*dy;if(d<d2){d2=d;best={a:b,dx,dy,d:Math.sqrt(d)}}}return best}
+foodTarget(a){let cx=Math.floor(a.x/C),cy=Math.floor(a.y/C),k=Math.min(4,Math.ceil(a.vision*1.8)),best=null,score=-1;for(let y=-k;y<=k;y++)for(let x=-k;x<=k;x++){let ix=wrap(cx+x,NX),iy=wrap(cy+y,NY),i=iy*NX+ix,dx=delta(a.x,(ix+.5)*C,W),dy=delta(a.y,(iy+.5)*C,H),v=this.food[i]/(1+.022*Math.hypot(dx,dy));if(v>score){score=v;best={dx,dy}}}return best}
+note(msg){this.events.unshift({time:this.time,msg});if(this.events.length>50)this.events.pop()}
+get time(){return this.tick*DT}
+step(){this.tick++;const t=this.time,season=1+this.p.season*Math.sin(t/35);for(let i=0;i<NC;i++){let f=this.food[i],k=this.capacity[i];this.food[i]=clip(f+this.p.growth*season*(k-f)*DT,0,k)}
+this.rebuild();const n=this.agents.length;
+for(let i=0;i<n;i++){const a=this.agents[i];if(a.dead)continue;const pred=a.type==="pred",radius=65*a.vision;let target=pred?this.near(a,radius,"herb"):this.near(a,radius*.78,"pred"),desired=a.angle+.65*this.normal();if(target)desired=Math.atan2(target.dy,target.dx)+(pred?0:Math.PI);else if(!pred){let q=this.foodTarget(a);if(q&&Math.hypot(q.dx,q.dy)>4)desired=Math.atan2(q.dy,q.dx)+.25*this.normal()}let turn=Math.atan2(Math.sin(desired-a.angle),Math.cos(desired-a.angle));a.angle+=.65*turn;const speed=(pred?31:23)*a.speed;a.x=wrap(a.x+Math.cos(a.angle)*speed*DT,W);a.y=wrap(a.y+Math.sin(a.angle)*speed*DT,H);a.age+=DT;a.huntCooldown=Math.max(0,a.huntCooldown-DT);a.cooldown=Math.max(0,a.cooldown-DT);a.energy-=DT*((pred?2.4:1.15)+.62*a.speed*a.speed+.22*a.vision*a.vision);
+if(pred){if(a.huntCooldown===0&&a.energy<108&&target&&!target.a.dead&&Math.hypot(delta(a.x,target.a.x,W),delta(a.y,target.a.y,H))<11){target.a.dead=true;this.kills++;this.deaths++;a.huntCooldown=5;a.energy+=Math.min(48,Math.max(10,target.a.energy*.7))}}else{let cell=this.cell(a.x,a.y),amount=Math.min(this.food[cell],.18*DT);this.food[cell]-=amount;a.energy+=amount*52}
+a.energy=Math.min(150,a.energy);if(a.energy<=0||a.age>(pred?160:125)){a.dead=true;this.deaths++;continue}if(a.energy>104&&a.cooldown===0&&this.agents.length<MAX&&this.rand()<1-Math.exp(-(pred?.12:.48)*DT)){let child=this.spawn(a.type,a.x+this.normal()*5,a.y+this.normal()*5,a);if(child){a.energy-=child.energy;a.cooldown=10;this.births++}}}
+this.agents=this.agents.filter(a=>!a.dead);if(this.tick%10===0)this.record()}
+record(){let h=0,p=0,hs=0,ps=0,hv=0,pv=0;for(const a of this.agents){if(a.type==="herb"){h++;hs+=a.speed;hv+=a.vision}else{p++;ps+=a.speed;pv+=a.vision}}let food=this.food.reduce((a,b)=>a+b,0)/this.capacity.reduce((a,b)=>a+b,0);let s={time:+this.time.toFixed(1),herb:h,pred:p,food,hs:h?hs/h:null,ps:p?ps/p:null,hv:h?hv/h:null,pv:p?pv/p:null,births:this.births,deaths:this.deaths,kills:this.kills,generation:this.maxGen};this.stats.push(s);if(this.stats.length>1500)this.stats.shift();const prev=this.stats.at(-2);if(prev?.herb>0&&!h){this.note("食草动物灭绝");if(this.extinct.herb===null)this.extinct.herb=this.time}if(prev?.pred>0&&!p){this.note("捕食者灭绝");if(this.extinct.pred===null)this.extinct.pred=this.time}return s}
+paint(x,y,kind){if(kind==="herb"||kind==="pred"){for(let i=0;i<5;i++)this.spawn(kind,x+this.normal()*8,y+this.normal()*8);this.note(kind==="herb"?"加入5只食草动物":"加入5只捕食者")}else{let cx=Math.floor(x/C),cy=Math.floor(y/C);for(let yy=-2;yy<=2;yy++)for(let xx=-2;xx<=2;xx++){let i=wrap(cy+yy,NY)*NX+wrap(cx+xx,NX);this.food[i]=kind==="food"?this.capacity[i]:0}this.note(kind==="food"?"补充局部食物":"清除局部食物")}}
+}
+function trial(p,years){let w=new World(p);for(let k=0;k<Math.round(years/DT);k++)w.step();let s=w.record();return{...s,herbExtinct:p.herbivores>0&&s.herb===0,predExtinct:p.predators>0&&s.pred===0,seed:p.seed}}
+function wilson(k,n){if(!n)return[0,1];const z=1.96,p=k/n,d=1+z*z/n,c=(p+z*z/(2*n))/d,h=z*Math.sqrt(p*(1-p)/n+z*z/(4*n*n))/d;return[clip(c-h,0,1),clip(c+h,0,1)]}
+root.Evolution={World,trial,wilson,presets,defaults,W,H,C,NX,NY,DT,MAX,delta};
+})(typeof globalThis!=="undefined"?globalThis:this);
