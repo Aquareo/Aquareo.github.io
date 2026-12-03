@@ -16537,12 +16537,2772 @@
           "region_code": "R3"
         }
       }
+    },
+    {
+      "date": "2026-12-03",
+      "pool_size": 306,
+      "bonds": {
+        "118027": {
+          "name": "宏图转债",
+          "rating": "CC",
+          "bond_price": 76.39,
+          "model_price": 137.4,
+          "undervaluation": 79.88,
+          "double_low": 93.19,
+          "region_code": "R4"
+        },
+        "110092": {
+          "name": "三房转债",
+          "rating": "A-",
+          "bond_price": 78.03,
+          "model_price": 126.81,
+          "undervaluation": 62.51,
+          "double_low": 115.72,
+          "region_code": "R4"
+        },
+        "110081": {
+          "name": "闻泰转债",
+          "rating": "BBB-",
+          "bond_price": 82.09,
+          "model_price": 128.44,
+          "undervaluation": 56.46,
+          "double_low": 117.53,
+          "region_code": "R4"
+        },
+        "118020": {
+          "name": "芳源转债",
+          "rating": "BBB",
+          "bond_price": 91.46,
+          "model_price": 129.81,
+          "undervaluation": 41.93,
+          "double_low": 114.87,
+          "region_code": "R3"
+        },
+        "113575": {
+          "name": "东时转债",
+          "rating": "C",
+          "bond_price": 81.44,
+          "model_price": 113.82,
+          "undervaluation": 39.76,
+          "double_low": 124.29,
+          "region_code": "R4"
+        },
+        "123175": {
+          "name": "百畅转债",
+          "rating": "BBB+",
+          "bond_price": 95.87,
+          "model_price": 128.38,
+          "undervaluation": 33.91,
+          "double_low": 156.05,
+          "region_code": "R4"
+        },
+        "127061": {
+          "name": "美锦转债",
+          "rating": "A",
+          "bond_price": 86.02,
+          "model_price": 114.54,
+          "undervaluation": 33.16,
+          "double_low": 89.29,
+          "region_code": "R3"
+        },
+        "127089": {
+          "name": "晶澳转债",
+          "rating": "AA+",
+          "bond_price": 96.98,
+          "model_price": 123.96,
+          "undervaluation": 27.82,
+          "double_low": 158.91,
+          "region_code": "R4"
+        },
+        "118031": {
+          "name": "天23转债",
+          "rating": "AA",
+          "bond_price": 99.27,
+          "model_price": 123.9,
+          "undervaluation": 24.81,
+          "double_low": 183.1,
+          "region_code": "R4"
+        },
+        "123264": {
+          "name": "双乐转债",
+          "rating": "AA-",
+          "bond_price": 113.21,
+          "model_price": 138.49,
+          "undervaluation": 22.33,
+          "double_low": 236.95,
+          "region_code": "R4"
+        },
+        "110095": {
+          "name": "双良转债",
+          "rating": "AA-",
+          "bond_price": 103.66,
+          "model_price": 126.77,
+          "undervaluation": 22.3,
+          "double_low": 129.55,
+          "region_code": "R3"
+        },
+        "110085": {
+          "name": "通22转债",
+          "rating": "AAA",
+          "bond_price": 98.54,
+          "model_price": 118.18,
+          "undervaluation": 19.93,
+          "double_low": 295.27,
+          "region_code": "R4"
+        },
+        "110100": {
+          "name": "龙建转债",
+          "rating": "AA",
+          "bond_price": 116.72,
+          "model_price": 139.95,
+          "undervaluation": 19.9,
+          "double_low": 190.1,
+          "region_code": "R4"
+        },
+        "123250": {
+          "name": "嘉益转债",
+          "rating": "A+",
+          "bond_price": 116.49,
+          "model_price": 138.96,
+          "undervaluation": 19.29,
+          "double_low": 343.24,
+          "region_code": "R4"
+        },
+        "118066": {
+          "name": "统联转债",
+          "rating": "AA-",
+          "bond_price": 118.17,
+          "model_price": 140.92,
+          "undervaluation": 19.25,
+          "double_low": 315.38,
+          "region_code": "R4"
+        },
+        "118042": {
+          "name": "奥维转债",
+          "rating": "AA-",
+          "bond_price": 118.68,
+          "model_price": 139.26,
+          "undervaluation": 17.34,
+          "double_low": 296.23,
+          "region_code": "R4"
+        },
+        "123216": {
+          "name": "科顺转债",
+          "rating": "AA-",
+          "bond_price": 111.0,
+          "model_price": 129.5,
+          "undervaluation": 16.67,
+          "double_low": 207.71,
+          "region_code": "R4"
+        },
+        "111015": {
+          "name": "东亚转债",
+          "rating": "A+",
+          "bond_price": 118.23,
+          "model_price": 137.44,
+          "undervaluation": 16.24,
+          "double_low": 160.7,
+          "region_code": "R3"
+        },
+        "118068": {
+          "name": "迪威转债",
+          "rating": "AA-",
+          "bond_price": 116.08,
+          "model_price": 134.15,
+          "undervaluation": 15.57,
+          "double_low": 310.48,
+          "region_code": "R4"
+        },
+        "127103": {
+          "name": "东南转债",
+          "rating": "AA",
+          "bond_price": 112.32,
+          "model_price": 128.79,
+          "undervaluation": 14.66,
+          "double_low": 166.97,
+          "region_code": "R3"
+        },
+        "113648": {
+          "name": "巨星转债",
+          "rating": "AA-",
+          "bond_price": 106.95,
+          "model_price": 122.52,
+          "undervaluation": 14.56,
+          "double_low": 184.78,
+          "region_code": "R4"
+        },
+        "113679": {
+          "name": "芯能转债",
+          "rating": "AA-",
+          "bond_price": 121.35,
+          "model_price": 138.91,
+          "undervaluation": 14.47,
+          "double_low": 207.98,
+          "region_code": "R4"
+        },
+        "123142": {
+          "name": "申昊转债",
+          "rating": "BBB+",
+          "bond_price": 115.63,
+          "model_price": 132.04,
+          "undervaluation": 14.19,
+          "double_low": 168.02,
+          "region_code": "R3"
+        },
+        "118010": {
+          "name": "洁特转债",
+          "rating": "A+",
+          "bond_price": 119.08,
+          "model_price": 135.86,
+          "undervaluation": 14.09,
+          "double_low": 291.21,
+          "region_code": "R4"
+        },
+        "110093": {
+          "name": "神马转债",
+          "rating": "AAA",
+          "bond_price": 109.65,
+          "model_price": 125.02,
+          "undervaluation": 14.01,
+          "double_low": 187.2,
+          "region_code": "R4"
+        },
+        "127049": {
+          "name": "希望转2",
+          "rating": "AAA",
+          "bond_price": 103.16,
+          "model_price": 117.23,
+          "undervaluation": 13.64,
+          "double_low": 157.75,
+          "region_code": "R4"
+        },
+        "118034": {
+          "name": "晶能转债",
+          "rating": "AA+",
+          "bond_price": 107.15,
+          "model_price": 121.4,
+          "undervaluation": 13.3,
+          "double_low": 131.16,
+          "region_code": "R3"
+        },
+        "113700": {
+          "name": "海天转债",
+          "rating": "AA",
+          "bond_price": 116.88,
+          "model_price": 132.24,
+          "undervaluation": 13.15,
+          "double_low": 230.81,
+          "region_code": "R4"
+        },
+        "127098": {
+          "name": "欧晶转债",
+          "rating": "A+",
+          "bond_price": 115.93,
+          "model_price": 131.05,
+          "undervaluation": 13.04,
+          "double_low": 333.38,
+          "region_code": "R4"
+        },
+        "111018": {
+          "name": "华康转债",
+          "rating": "AA-",
+          "bond_price": 117.51,
+          "model_price": 132.44,
+          "undervaluation": 12.7,
+          "double_low": 220.61,
+          "region_code": "R4"
+        },
+        "118039": {
+          "name": "煜邦转债",
+          "rating": "A",
+          "bond_price": 118.98,
+          "model_price": 133.96,
+          "undervaluation": 12.59,
+          "double_low": 194.81,
+          "region_code": "R4"
+        },
+        "118022": {
+          "name": "锂科转债",
+          "rating": "AA",
+          "bond_price": 109.6,
+          "model_price": 123.36,
+          "undervaluation": 12.55,
+          "double_low": 281.22,
+          "region_code": "R4"
+        },
+        "118015": {
+          "name": "芯海转债",
+          "rating": "A+",
+          "bond_price": 120.34,
+          "model_price": 135.37,
+          "undervaluation": 12.49,
+          "double_low": 300.97,
+          "region_code": "R4"
+        },
+        "123262": {
+          "name": "神宇转债",
+          "rating": "AA-",
+          "bond_price": 125.89,
+          "model_price": 140.84,
+          "undervaluation": 11.88,
+          "double_low": 242.56,
+          "region_code": "R4"
+        },
+        "113633": {
+          "name": "科沃转债",
+          "rating": "AA",
+          "bond_price": 109.2,
+          "model_price": 122.0,
+          "undervaluation": 11.72,
+          "double_low": 382.67,
+          "region_code": "R4"
+        },
+        "113693": {
+          "name": "志邦转债",
+          "rating": "AA",
+          "bond_price": 112.96,
+          "model_price": 126.19,
+          "undervaluation": 11.71,
+          "double_low": 266.98,
+          "region_code": "R4"
+        },
+        "113692": {
+          "name": "保隆转债",
+          "rating": "AA",
+          "bond_price": 122.3,
+          "model_price": 136.49,
+          "undervaluation": 11.6,
+          "double_low": 215.87,
+          "region_code": "R4"
+        },
+        "127068": {
+          "name": "顺博转债",
+          "rating": "AA-",
+          "bond_price": 105.94,
+          "model_price": 117.87,
+          "undervaluation": 11.26,
+          "double_low": 199.26,
+          "region_code": "R4"
+        },
+        "110087": {
+          "name": "天业转债",
+          "rating": "AA+",
+          "bond_price": 108.65,
+          "model_price": 120.74,
+          "undervaluation": 11.13,
+          "double_low": 176.26,
+          "region_code": "R4"
+        },
+        "118024": {
+          "name": "冠宇转债",
+          "rating": "AA",
+          "bond_price": 119.33,
+          "model_price": 132.51,
+          "undervaluation": 11.05,
+          "double_low": 197.22,
+          "region_code": "R4"
+        },
+        "111009": {
+          "name": "盛泰转债",
+          "rating": "AA",
+          "bond_price": 108.9,
+          "model_price": 120.4,
+          "undervaluation": 10.56,
+          "double_low": 233.76,
+          "region_code": "R4"
+        },
+        "123172": {
+          "name": "漱玉转债",
+          "rating": "AA-",
+          "bond_price": 119.84,
+          "model_price": 132.48,
+          "undervaluation": 10.55,
+          "double_low": 181.7,
+          "region_code": "R3"
+        },
+        "123252": {
+          "name": "银邦转债",
+          "rating": "AA-",
+          "bond_price": 119.31,
+          "model_price": 131.73,
+          "undervaluation": 10.41,
+          "double_low": 215.03,
+          "region_code": "R4"
+        },
+        "123144": {
+          "name": "裕兴转债",
+          "rating": "A",
+          "bond_price": 114.42,
+          "model_price": 126.29,
+          "undervaluation": 10.38,
+          "double_low": 180.24,
+          "region_code": "R4"
+        },
+        "127112": {
+          "name": "尚太转债",
+          "rating": "AA+",
+          "bond_price": 126.53,
+          "model_price": 139.37,
+          "undervaluation": 10.15,
+          "double_low": 208.04,
+          "region_code": "R4"
+        },
+        "127044": {
+          "name": "蒙娜转债",
+          "rating": "AA-",
+          "bond_price": 110.8,
+          "model_price": 121.52,
+          "undervaluation": 9.67,
+          "double_low": 268.06,
+          "region_code": "R4"
+        },
+        "113059": {
+          "name": "福莱转债",
+          "rating": "AA",
+          "bond_price": 108.95,
+          "model_price": 118.84,
+          "undervaluation": 9.08,
+          "double_low": 611.2,
+          "region_code": "R4"
+        },
+        "127114": {
+          "name": "宜化转债",
+          "rating": "AA+",
+          "bond_price": 118.3,
+          "model_price": 129.03,
+          "undervaluation": 9.07,
+          "double_low": 205.34,
+          "region_code": "R4"
+        },
+        "113694": {
+          "name": "清源转债",
+          "rating": "A+",
+          "bond_price": 121.53,
+          "model_price": 132.37,
+          "undervaluation": 8.92,
+          "double_low": 185.4,
+          "region_code": "R3"
+        },
+        "123288": {
+          "name": "隆新转债",
+          "rating": "AA",
+          "bond_price": 125.81,
+          "model_price": 136.86,
+          "undervaluation": 8.78,
+          "double_low": 209.07,
+          "region_code": "R4"
+        },
+        "123155": {
+          "name": "中陆转债",
+          "rating": "A+",
+          "bond_price": 119.95,
+          "model_price": 129.95,
+          "undervaluation": 8.33,
+          "double_low": 220.47,
+          "region_code": "R4"
+        },
+        "123265": {
+          "name": "耐普转02",
+          "rating": "A+",
+          "bond_price": 125.64,
+          "model_price": 136.02,
+          "undervaluation": 8.26,
+          "double_low": 262.56,
+          "region_code": "R4"
+        },
+        "113666": {
+          "name": "爱玛转债",
+          "rating": "AA",
+          "bond_price": 116.5,
+          "model_price": 125.86,
+          "undervaluation": 8.03,
+          "double_low": 215.38,
+          "region_code": "R4"
+        },
+        "127038": {
+          "name": "国微转债",
+          "rating": "AA+",
+          "bond_price": 109.44,
+          "model_price": 118.22,
+          "undervaluation": 8.02,
+          "double_low": 206.1,
+          "region_code": "R4"
+        },
+        "113048": {
+          "name": "晶科转债",
+          "rating": "AA",
+          "bond_price": 109.36,
+          "model_price": 117.96,
+          "undervaluation": 7.86,
+          "double_low": 181.5,
+          "region_code": "R4"
+        },
+        "123193": {
+          "name": "海能转债",
+          "rating": "AA-",
+          "bond_price": 126.47,
+          "model_price": 136.4,
+          "undervaluation": 7.85,
+          "double_low": 172.13,
+          "region_code": "R3"
+        },
+        "118067": {
+          "name": "上26转债",
+          "rating": "A+",
+          "bond_price": 124.84,
+          "model_price": 134.49,
+          "undervaluation": 7.73,
+          "double_low": 255.31,
+          "region_code": "R4"
+        },
+        "118072": {
+          "name": "鼎通转债",
+          "rating": "A+",
+          "bond_price": 130.95,
+          "model_price": 140.53,
+          "undervaluation": 7.31,
+          "double_low": 327.76,
+          "region_code": "R4"
+        },
+        "123271": {
+          "name": "通合转债",
+          "rating": "AA",
+          "bond_price": 131.3,
+          "model_price": 140.69,
+          "undervaluation": 7.15,
+          "double_low": 242.16,
+          "region_code": "R4"
+        },
+        "113656": {
+          "name": "嘉诚转债",
+          "rating": "A+",
+          "bond_price": 116.6,
+          "model_price": 124.87,
+          "undervaluation": 7.09,
+          "double_low": 255.59,
+          "region_code": "R4"
+        },
+        "113670": {
+          "name": "金23转债",
+          "rating": "AA",
+          "bond_price": 114.4,
+          "model_price": 122.5,
+          "undervaluation": 7.08,
+          "double_low": 342.48,
+          "region_code": "R4"
+        },
+        "113703": {
+          "name": "翔26转债",
+          "rating": "AA-",
+          "bond_price": 129.63,
+          "model_price": 138.75,
+          "undervaluation": 7.04,
+          "double_low": 218.73,
+          "region_code": "R4"
+        },
+        "118037": {
+          "name": "上声转债",
+          "rating": "A+",
+          "bond_price": 121.23,
+          "model_price": 129.59,
+          "undervaluation": 6.89,
+          "double_low": 219.97,
+          "region_code": "R4"
+        },
+        "118073": {
+          "name": "赛斯转债",
+          "rating": "AA",
+          "bond_price": 130.07,
+          "model_price": 138.82,
+          "undervaluation": 6.72,
+          "double_low": 269.13,
+          "region_code": "R4"
+        },
+        "113671": {
+          "name": "武进转债",
+          "rating": "AA",
+          "bond_price": 114.8,
+          "model_price": 122.35,
+          "undervaluation": 6.58,
+          "double_low": 259.31,
+          "region_code": "R4"
+        },
+        "123171": {
+          "name": "共同转债",
+          "rating": "A-",
+          "bond_price": 120.93,
+          "model_price": 128.89,
+          "undervaluation": 6.58,
+          "double_low": 178.06,
+          "region_code": "R3"
+        },
+        "123117": {
+          "name": "健帆转债",
+          "rating": "AA",
+          "bond_price": 109.46,
+          "model_price": 116.42,
+          "undervaluation": 6.36,
+          "double_low": 241.96,
+          "region_code": "R4"
+        },
+        "127083": {
+          "name": "山路转债",
+          "rating": "AAA",
+          "bond_price": 116.26,
+          "model_price": 123.35,
+          "undervaluation": 6.1,
+          "double_low": 167.78,
+          "region_code": "R3"
+        },
+        "123157": {
+          "name": "科蓝转债",
+          "rating": "A-",
+          "bond_price": 128.8,
+          "model_price": 136.44,
+          "undervaluation": 5.93,
+          "double_low": 215.22,
+          "region_code": "R4"
+        },
+        "123179": {
+          "name": "立高转债",
+          "rating": "AA-",
+          "bond_price": 116.32,
+          "model_price": 123.15,
+          "undervaluation": 5.87,
+          "double_low": 525.16,
+          "region_code": "R4"
+        },
+        "123119": {
+          "name": "康泰转2",
+          "rating": "AA",
+          "bond_price": 111.24,
+          "model_price": 117.71,
+          "undervaluation": 5.82,
+          "double_low": 172.69,
+          "region_code": "R4"
+        },
+        "118063": {
+          "name": "金05转债",
+          "rating": "AA+",
+          "bond_price": 131.26,
+          "model_price": 138.69,
+          "undervaluation": 5.66,
+          "double_low": 257.45,
+          "region_code": "R4"
+        },
+        "113655": {
+          "name": "欧22转债",
+          "rating": "AA",
+          "bond_price": 113.33,
+          "model_price": 119.69,
+          "undervaluation": 5.61,
+          "double_low": 222.04,
+          "region_code": "R4"
+        },
+        "123180": {
+          "name": "浙矿转债",
+          "rating": "AA-",
+          "bond_price": 121.07,
+          "model_price": 127.83,
+          "undervaluation": 5.59,
+          "double_low": 348.28,
+          "region_code": "R4"
+        },
+        "118032": {
+          "name": "建龙转债",
+          "rating": "AA-",
+          "bond_price": 118.03,
+          "model_price": 124.55,
+          "undervaluation": 5.52,
+          "double_low": 347.56,
+          "region_code": "R4"
+        },
+        "127085": {
+          "name": "韵达转债",
+          "rating": "AA+",
+          "bond_price": 111.02,
+          "model_price": 117.14,
+          "undervaluation": 5.51,
+          "double_low": 224.36,
+          "region_code": "R4"
+        },
+        "113647": {
+          "name": "禾丰转债",
+          "rating": "AA",
+          "bond_price": 110.24,
+          "model_price": 116.2,
+          "undervaluation": 5.4,
+          "double_low": 194.72,
+          "region_code": "R4"
+        },
+        "123214": {
+          "name": "东宝转债",
+          "rating": "A+",
+          "bond_price": 118.34,
+          "model_price": 124.53,
+          "undervaluation": 5.23,
+          "double_low": 193.22,
+          "region_code": "R4"
+        },
+        "113627": {
+          "name": "太平转债",
+          "rating": "AA",
+          "bond_price": 108.68,
+          "model_price": 114.29,
+          "undervaluation": 5.16,
+          "double_low": 211.41,
+          "region_code": "R4"
+        },
+        "123091": {
+          "name": "长海转债",
+          "rating": "AA",
+          "bond_price": 110.9,
+          "model_price": 116.43,
+          "undervaluation": 4.98,
+          "double_low": 124.88,
+          "region_code": "R3"
+        },
+        "127030": {
+          "name": "盛虹转债",
+          "rating": "AA+",
+          "bond_price": 108.36,
+          "model_price": 113.59,
+          "undervaluation": 4.83,
+          "double_low": 163.45,
+          "region_code": "R4"
+        },
+        "111014": {
+          "name": "李子转债",
+          "rating": "AA",
+          "bond_price": 115.1,
+          "model_price": 120.62,
+          "undervaluation": 4.8,
+          "double_low": 268.57,
+          "region_code": "R4"
+        },
+        "111025": {
+          "name": "圣泉转债",
+          "rating": "AA+",
+          "bond_price": 132.08,
+          "model_price": 138.38,
+          "undervaluation": 4.77,
+          "double_low": 225.44,
+          "region_code": "R4"
+        },
+        "123224": {
+          "name": "宇邦转债",
+          "rating": "A+",
+          "bond_price": 127.0,
+          "model_price": 132.96,
+          "undervaluation": 4.69,
+          "double_low": 213.0,
+          "region_code": "R4"
+        },
+        "113702": {
+          "name": "斯达转债",
+          "rating": "AA+",
+          "bond_price": 130.5,
+          "model_price": 136.5,
+          "undervaluation": 4.6,
+          "double_low": 234.07,
+          "region_code": "R4"
+        },
+        "123215": {
+          "name": "铭利转债",
+          "rating": "A+",
+          "bond_price": 121.8,
+          "model_price": 127.36,
+          "undervaluation": 4.57,
+          "double_low": 178.8,
+          "region_code": "R3"
+        },
+        "113049": {
+          "name": "长汽转债",
+          "rating": "AAA",
+          "bond_price": 106.46,
+          "model_price": 111.28,
+          "undervaluation": 4.53,
+          "double_low": 343.14,
+          "region_code": "R4"
+        },
+        "127069": {
+          "name": "小熊转债",
+          "rating": "AA-",
+          "bond_price": 125.3,
+          "model_price": 130.95,
+          "undervaluation": 4.51,
+          "double_low": 182.0,
+          "region_code": "R3"
+        },
+        "123194": {
+          "name": "百洋转债",
+          "rating": "AA-",
+          "bond_price": 134.5,
+          "model_price": 140.48,
+          "undervaluation": 4.45,
+          "double_low": 160.99,
+          "region_code": "R2"
+        },
+        "123196": {
+          "name": "正元转02",
+          "rating": "A+",
+          "bond_price": 124.86,
+          "model_price": 130.25,
+          "undervaluation": 4.32,
+          "double_low": 241.47,
+          "region_code": "R4"
+        },
+        "118070": {
+          "name": "南芯转债",
+          "rating": "AA+",
+          "bond_price": 130.82,
+          "model_price": 136.42,
+          "undervaluation": 4.28,
+          "double_low": 224.98,
+          "region_code": "R4"
+        },
+        "127105": {
+          "name": "龙星转债",
+          "rating": "AA-",
+          "bond_price": 121.42,
+          "model_price": 126.6,
+          "undervaluation": 4.27,
+          "double_low": 187.52,
+          "region_code": "R3"
+        },
+        "113691": {
+          "name": "和邦转债",
+          "rating": "AA",
+          "bond_price": 119.22,
+          "model_price": 124.25,
+          "undervaluation": 4.21,
+          "double_low": 144.06,
+          "region_code": "R3"
+        },
+        "110102": {
+          "name": "江农转债",
+          "rating": "AA+",
+          "bond_price": 126.29,
+          "model_price": 131.43,
+          "undervaluation": 4.07,
+          "double_low": 208.21,
+          "region_code": "R4"
+        },
+        "113625": {
+          "name": "江山转债",
+          "rating": "A",
+          "bond_price": 113.06,
+          "model_price": 117.58,
+          "undervaluation": 4.0,
+          "double_low": 267.34,
+          "region_code": "R4"
+        },
+        "113710": {
+          "name": "四方转债",
+          "rating": "AA",
+          "bond_price": 127.53,
+          "model_price": 132.57,
+          "undervaluation": 3.95,
+          "double_low": 213.81,
+          "region_code": "R4"
+        },
+        "113650": {
+          "name": "博22转债",
+          "rating": "AA-",
+          "bond_price": 116.55,
+          "model_price": 121.06,
+          "undervaluation": 3.87,
+          "double_low": 331.55,
+          "region_code": "R4"
+        },
+        "110086": {
+          "name": "精工转债",
+          "rating": "AA",
+          "bond_price": 111.92,
+          "model_price": 115.89,
+          "undervaluation": 3.55,
+          "double_low": 185.9,
+          "region_code": "R4"
+        },
+        "127108": {
+          "name": "太能转债",
+          "rating": "AA+",
+          "bond_price": 119.0,
+          "model_price": 123.22,
+          "undervaluation": 3.54,
+          "double_low": 177.1,
+          "region_code": "R3"
+        },
+        "113680": {
+          "name": "丽岛转债",
+          "rating": "A+",
+          "bond_price": 125.59,
+          "model_price": 129.96,
+          "undervaluation": 3.48,
+          "double_low": 197.7,
+          "region_code": "R3"
+        },
+        "123281": {
+          "name": "中仑转债",
+          "rating": "AA-",
+          "bond_price": 130.3,
+          "model_price": 134.8,
+          "undervaluation": 3.45,
+          "double_low": 214.06,
+          "region_code": "R3"
+        },
+        "123168": {
+          "name": "惠云转债",
+          "rating": "AA-",
+          "bond_price": 120.22,
+          "model_price": 124.28,
+          "undervaluation": 3.38,
+          "double_low": 237.58,
+          "region_code": "R4"
+        },
+        "113711": {
+          "name": "常青转债",
+          "rating": "AA-",
+          "bond_price": 132.68,
+          "model_price": 137.03,
+          "undervaluation": 3.28,
+          "double_low": 226.68,
+          "region_code": "R4"
+        },
+        "127102": {
+          "name": "浙建转债",
+          "rating": "AA+",
+          "bond_price": 115.15,
+          "model_price": 118.92,
+          "undervaluation": 3.28,
+          "double_low": 189.14,
+          "region_code": "R4"
+        },
+        "128142": {
+          "name": "新乳转债",
+          "rating": "AA",
+          "bond_price": 109.88,
+          "model_price": 113.43,
+          "undervaluation": 3.23,
+          "double_low": 118.21,
+          "region_code": "R2"
+        },
+        "113705": {
+          "name": "豪26转债",
+          "rating": "AA-",
+          "bond_price": 131.05,
+          "model_price": 135.24,
+          "undervaluation": 3.2,
+          "double_low": 199.6,
+          "region_code": "R3"
+        },
+        "113056": {
+          "name": "重银转债",
+          "rating": "AAA",
+          "bond_price": 119.45,
+          "model_price": 123.16,
+          "undervaluation": 3.11,
+          "double_low": 121.71,
+          "region_code": "R2"
+        },
+        "123253": {
+          "name": "永贵转债",
+          "rating": "AA-",
+          "bond_price": 126.56,
+          "model_price": 130.34,
+          "undervaluation": 2.99,
+          "double_low": 205.17,
+          "region_code": "R3"
+        },
+        "123220": {
+          "name": "易瑞转债",
+          "rating": "A+",
+          "bond_price": 121.54,
+          "model_price": 125.16,
+          "undervaluation": 2.98,
+          "double_low": 196.01,
+          "region_code": "R4"
+        },
+        "127045": {
+          "name": "牧原转债",
+          "rating": "AAA",
+          "bond_price": 109.35,
+          "model_price": 112.61,
+          "undervaluation": 2.98,
+          "double_low": 121.55,
+          "region_code": "R3"
+        },
+        "123183": {
+          "name": "海顺转债",
+          "rating": "AA-",
+          "bond_price": 129.9,
+          "model_price": 133.5,
+          "undervaluation": 2.77,
+          "double_low": 162.89,
+          "region_code": "R3"
+        },
+        "111004": {
+          "name": "明新转债",
+          "rating": "AA-",
+          "bond_price": 126.11,
+          "model_price": 129.47,
+          "undervaluation": 2.67,
+          "double_low": 173.41,
+          "region_code": "R3"
+        },
+        "127062": {
+          "name": "垒知转债",
+          "rating": "AA-",
+          "bond_price": 117.5,
+          "model_price": 120.58,
+          "undervaluation": 2.62,
+          "double_low": 255.65,
+          "region_code": "R4"
+        },
+        "118060": {
+          "name": "瑞可转债",
+          "rating": "AA-",
+          "bond_price": 133.77,
+          "model_price": 137.15,
+          "undervaluation": 2.53,
+          "double_low": 221.2,
+          "region_code": "R3"
+        },
+        "113053": {
+          "name": "隆22转债",
+          "rating": "AAA",
+          "bond_price": 113.1,
+          "model_price": 115.96,
+          "undervaluation": 2.53,
+          "double_low": 194.52,
+          "region_code": "R4"
+        },
+        "113616": {
+          "name": "韦尔转债",
+          "rating": "AA+",
+          "bond_price": 109.77,
+          "model_price": 112.53,
+          "undervaluation": 2.52,
+          "double_low": 220.14,
+          "region_code": "R4"
+        },
+        "113660": {
+          "name": "寿22转债",
+          "rating": "AA-",
+          "bond_price": 114.51,
+          "model_price": 117.34,
+          "undervaluation": 2.47,
+          "double_low": 352.51,
+          "region_code": "R4"
+        },
+        "110084": {
+          "name": "贵燃转债",
+          "rating": "AA",
+          "bond_price": 118.0,
+          "model_price": 120.82,
+          "undervaluation": 2.39,
+          "double_low": 157.55,
+          "region_code": "R3"
+        },
+        "123133": {
+          "name": "佩蒂转债",
+          "rating": "AA-",
+          "bond_price": 116.6,
+          "model_price": 119.29,
+          "undervaluation": 2.3,
+          "double_low": 183.82,
+          "region_code": "R4"
+        },
+        "127056": {
+          "name": "中特转债",
+          "rating": "AAA",
+          "bond_price": 111.2,
+          "model_price": 113.71,
+          "undervaluation": 2.25,
+          "double_low": 133.97,
+          "region_code": "R3"
+        },
+        "113638": {
+          "name": "台21转债",
+          "rating": "AA",
+          "bond_price": 115.3,
+          "model_price": 117.87,
+          "undervaluation": 2.23,
+          "double_low": 257.52,
+          "region_code": "R4"
+        },
+        "123274": {
+          "name": "维科转债",
+          "rating": "A+",
+          "bond_price": 137.7,
+          "model_price": 140.66,
+          "undervaluation": 2.15,
+          "double_low": 251.49,
+          "region_code": "R4"
+        },
+        "123107": {
+          "name": "温氏转债",
+          "rating": "AAA",
+          "bond_price": 108.78,
+          "model_price": 111.07,
+          "undervaluation": 2.11,
+          "double_low": 115.17,
+          "region_code": "R2"
+        },
+        "123229": {
+          "name": "艾录转债",
+          "rating": "A",
+          "bond_price": 128.46,
+          "model_price": 131.11,
+          "undervaluation": 2.06,
+          "double_low": 213.42,
+          "region_code": "R4"
+        },
+        "118005": {
+          "name": "天奈转债",
+          "rating": "AA-",
+          "bond_price": 119.68,
+          "model_price": 122.14,
+          "undervaluation": 2.06,
+          "double_low": 167.23,
+          "region_code": "R3"
+        },
+        "113043": {
+          "name": "财通转债",
+          "rating": "AAA",
+          "bond_price": 105.9,
+          "model_price": 107.96,
+          "undervaluation": 1.95,
+          "double_low": 127.31,
+          "region_code": "R3"
+        },
+        "111020": {
+          "name": "合顺转债",
+          "rating": "AA-",
+          "bond_price": 126.18,
+          "model_price": 128.61,
+          "undervaluation": 1.92,
+          "double_low": 193.31,
+          "region_code": "R3"
+        },
+        "118065": {
+          "name": "艾为转债",
+          "rating": "AA+",
+          "bond_price": 134.22,
+          "model_price": 136.68,
+          "undervaluation": 1.83,
+          "double_low": 210.23,
+          "region_code": "R3"
+        },
+        "113649": {
+          "name": "丰山转债",
+          "rating": "AA-",
+          "bond_price": 123.55,
+          "model_price": 125.7,
+          "undervaluation": 1.74,
+          "double_low": 190.96,
+          "region_code": "R3"
+        },
+        "127111": {
+          "name": "金威转债",
+          "rating": "AA",
+          "bond_price": 129.67,
+          "model_price": 131.75,
+          "undervaluation": 1.6,
+          "double_low": 192.94,
+          "region_code": "R3"
+        },
+        "113636": {
+          "name": "甬金转债",
+          "rating": "AA-",
+          "bond_price": 119.39,
+          "model_price": 121.25,
+          "undervaluation": 1.56,
+          "double_low": 174.9,
+          "region_code": "R3"
+        },
+        "113708": {
+          "name": "曙26转债",
+          "rating": "AAA",
+          "bond_price": 131.11,
+          "model_price": 133.07,
+          "undervaluation": 1.5,
+          "double_low": 204.85,
+          "region_code": "R3"
+        },
+        "111000": {
+          "name": "起帆转债",
+          "rating": "AA-",
+          "bond_price": 125.89,
+          "model_price": 127.76,
+          "undervaluation": 1.49,
+          "double_low": 134.18,
+          "region_code": "R2"
+        },
+        "127060": {
+          "name": "湘佳转债",
+          "rating": "A+",
+          "bond_price": 119.15,
+          "model_price": 120.84,
+          "undervaluation": 1.42,
+          "double_low": 145.63,
+          "region_code": "R3"
+        },
+        "123090": {
+          "name": "三诺转债",
+          "rating": "AA",
+          "bond_price": 111.78,
+          "model_price": 113.35,
+          "undervaluation": 1.41,
+          "double_low": 235.61,
+          "region_code": "R4"
+        },
+        "123124": {
+          "name": "晶瑞转2",
+          "rating": "A+",
+          "bond_price": 123.4,
+          "model_price": 125.06,
+          "undervaluation": 1.35,
+          "double_low": 151.17,
+          "region_code": "R3"
+        },
+        "123178": {
+          "name": "花园转债",
+          "rating": "AA-",
+          "bond_price": 127.48,
+          "model_price": 129.14,
+          "undervaluation": 1.3,
+          "double_low": 175.49,
+          "region_code": "R3"
+        },
+        "113665": {
+          "name": "汇通转债",
+          "rating": "A+",
+          "bond_price": 119.59,
+          "model_price": 121.01,
+          "undervaluation": 1.19,
+          "double_low": 181.88,
+          "region_code": "R3"
+        },
+        "113659": {
+          "name": "莱克转债",
+          "rating": "AA",
+          "bond_price": 129.92,
+          "model_price": 131.42,
+          "undervaluation": 1.16,
+          "double_low": 151.16,
+          "region_code": "R2"
+        },
+        "113696": {
+          "name": "伯25转债",
+          "rating": "AA",
+          "bond_price": 128.36,
+          "model_price": 129.77,
+          "undervaluation": 1.1,
+          "double_low": 198.78,
+          "region_code": "R3"
+        },
+        "123266": {
+          "name": "博士转债",
+          "rating": "AA",
+          "bond_price": 132.98,
+          "model_price": 134.39,
+          "undervaluation": 1.06,
+          "double_low": 217.98,
+          "region_code": "R3"
+        },
+        "123192": {
+          "name": "科思转债",
+          "rating": "AA-",
+          "bond_price": 118.65,
+          "model_price": 119.88,
+          "undervaluation": 1.04,
+          "double_low": 223.32,
+          "region_code": "R4"
+        },
+        "123113": {
+          "name": "仙乐转债",
+          "rating": "AA-",
+          "bond_price": 111.88,
+          "model_price": 113.04,
+          "undervaluation": 1.04,
+          "double_low": 238.77,
+          "region_code": "R4"
+        },
+        "110090": {
+          "name": "爱迪转债",
+          "rating": "AA",
+          "bond_price": 125.04,
+          "model_price": 126.22,
+          "undervaluation": 0.94,
+          "double_low": 187.14,
+          "region_code": "R3"
+        },
+        "127047": {
+          "name": "帝欧转债",
+          "rating": "BBB+",
+          "bond_price": 120.22,
+          "model_price": 121.25,
+          "undervaluation": 0.86,
+          "double_low": 134.6,
+          "region_code": "R2"
+        },
+        "113062": {
+          "name": "常银转债",
+          "rating": "AAA",
+          "bond_price": 123.96,
+          "model_price": 124.78,
+          "undervaluation": 0.66,
+          "double_low": 125.18,
+          "region_code": "R2"
+        },
+        "127046": {
+          "name": "百润转债",
+          "rating": "AA",
+          "bond_price": 114.05,
+          "model_price": 114.65,
+          "undervaluation": 0.52,
+          "double_low": 150.12,
+          "region_code": "R3"
+        },
+        "118052": {
+          "name": "浩瀚转债",
+          "rating": "A+",
+          "bond_price": 136.72,
+          "model_price": 137.37,
+          "undervaluation": 0.48,
+          "double_low": 216.73,
+          "region_code": "R3"
+        },
+        "127110": {
+          "name": "广核转债",
+          "rating": "AAA",
+          "bond_price": 130.52,
+          "model_price": 131.01,
+          "undervaluation": 0.37,
+          "double_low": 130.15,
+          "region_code": "R1"
+        },
+        "123154": {
+          "name": "火星转债",
+          "rating": "A+",
+          "bond_price": 127.05,
+          "model_price": 127.43,
+          "undervaluation": 0.3,
+          "double_low": 159.04,
+          "region_code": "R3"
+        },
+        "113686": {
+          "name": "泰瑞转债",
+          "rating": "AA-",
+          "bond_price": 142.59,
+          "model_price": 142.82,
+          "undervaluation": 0.16,
+          "double_low": 170.76,
+          "region_code": "R2"
+        },
+        "113681": {
+          "name": "镇洋转债",
+          "rating": "AA-",
+          "bond_price": 134.49,
+          "model_price": 134.71,
+          "undervaluation": 0.16,
+          "double_low": 134.33,
+          "region_code": "R1"
+        },
+        "123225": {
+          "name": "翔丰转债",
+          "rating": "AA-",
+          "bond_price": 128.0,
+          "model_price": 128.04,
+          "undervaluation": 0.03,
+          "double_low": 178.98,
+          "region_code": "R3"
+        },
+        "113615": {
+          "name": "金诚转债",
+          "rating": "AA",
+          "bond_price": 435.86,
+          "model_price": 436.0,
+          "undervaluation": 0.03,
+          "double_low": 435.83,
+          "region_code": "R1"
+        },
+        "123122": {
+          "name": "富瀚转债",
+          "rating": "A+",
+          "bond_price": 129.19,
+          "model_price": 129.05,
+          "undervaluation": -0.11,
+          "double_low": 164.43,
+          "region_code": "R3"
+        },
+        "113709": {
+          "name": "振26转债",
+          "rating": "AA",
+          "bond_price": 141.06,
+          "model_price": 140.69,
+          "undervaluation": -0.26,
+          "double_low": 286.9,
+          "region_code": "R4"
+        },
+        "127040": {
+          "name": "国泰转债",
+          "rating": "AA+",
+          "bond_price": 112.1,
+          "model_price": 111.54,
+          "undervaluation": -0.5,
+          "double_low": 120.26,
+          "region_code": "R2"
+        },
+        "123088": {
+          "name": "威唐转债",
+          "rating": "A+",
+          "bond_price": 114.76,
+          "model_price": 114.0,
+          "undervaluation": -0.66,
+          "double_low": 183.03,
+          "region_code": "R4"
+        },
+        "123247": {
+          "name": "万凯转债",
+          "rating": "AA",
+          "bond_price": 149.91,
+          "model_price": 148.87,
+          "undervaluation": -0.69,
+          "double_low": 168.37,
+          "region_code": "R2"
+        },
+        "118044": {
+          "name": "赛特转债",
+          "rating": "A+",
+          "bond_price": 140.35,
+          "model_price": 139.39,
+          "undervaluation": -0.69,
+          "double_low": 179.38,
+          "region_code": "R2"
+        },
+        "123138": {
+          "name": "丝路转债",
+          "rating": "A-",
+          "bond_price": 132.31,
+          "model_price": 131.4,
+          "undervaluation": -0.69,
+          "double_low": 199.94,
+          "region_code": "R3"
+        },
+        "113640": {
+          "name": "苏利转债",
+          "rating": "AA-",
+          "bond_price": 116.82,
+          "model_price": 116.01,
+          "undervaluation": -0.69,
+          "double_low": 165.28,
+          "region_code": "R3"
+        },
+        "118012": {
+          "name": "微芯转债",
+          "rating": "A+",
+          "bond_price": 126.12,
+          "model_price": 125.14,
+          "undervaluation": -0.78,
+          "double_low": 206.58,
+          "region_code": "R4"
+        },
+        "113634": {
+          "name": "珀莱转债",
+          "rating": "AA",
+          "bond_price": 118.32,
+          "model_price": 117.39,
+          "undervaluation": -0.79,
+          "double_low": 252.39,
+          "region_code": "R4"
+        },
+        "127034": {
+          "name": "绿茵转债",
+          "rating": "AA-",
+          "bond_price": 113.08,
+          "model_price": 112.15,
+          "undervaluation": -0.82,
+          "double_low": 135.49,
+          "region_code": "R3"
+        },
+        "123109": {
+          "name": "昌红转债",
+          "rating": "AA-",
+          "bond_price": 126.98,
+          "model_price": 125.77,
+          "undervaluation": -0.95,
+          "double_low": 143.76,
+          "region_code": "R2"
+        },
+        "123277": {
+          "name": "玉禾转债",
+          "rating": "AA",
+          "bond_price": 140.0,
+          "model_price": 138.31,
+          "undervaluation": -1.21,
+          "double_low": 179.74,
+          "region_code": "R2"
+        },
+        "123243": {
+          "name": "严牌转债",
+          "rating": "A+",
+          "bond_price": 206.08,
+          "model_price": 203.58,
+          "undervaluation": -1.21,
+          "double_low": 207.3,
+          "region_code": "R1"
+        },
+        "127054": {
+          "name": "双箭转债",
+          "rating": "AA",
+          "bond_price": 116.15,
+          "model_price": 114.68,
+          "undervaluation": -1.27,
+          "double_low": 174.05,
+          "region_code": "R3"
+        },
+        "123285": {
+          "name": "润禾转02",
+          "rating": "A+",
+          "bond_price": 140.5,
+          "model_price": 138.67,
+          "undervaluation": -1.3,
+          "double_low": 241.36,
+          "region_code": "R4"
+        },
+        "127072": {
+          "name": "博实转债",
+          "rating": "AA",
+          "bond_price": 124.5,
+          "model_price": 122.86,
+          "undervaluation": -1.32,
+          "double_low": 208.7,
+          "region_code": "R4"
+        },
+        "113698": {
+          "name": "凯众转债",
+          "rating": "AA-",
+          "bond_price": 140.45,
+          "model_price": 138.52,
+          "undervaluation": -1.38,
+          "double_low": 206.75,
+          "region_code": "R3"
+        },
+        "111022": {
+          "name": "锡振转债",
+          "rating": "AA-",
+          "bond_price": 133.16,
+          "model_price": 131.27,
+          "undervaluation": -1.42,
+          "double_low": 199.07,
+          "region_code": "R3"
+        },
+        "123173": {
+          "name": "恒锋转债",
+          "rating": "BBB+",
+          "bond_price": 132.77,
+          "model_price": 130.87,
+          "undervaluation": -1.43,
+          "double_low": 181.12,
+          "region_code": "R3"
+        },
+        "123151": {
+          "name": "康医转债",
+          "rating": "A+",
+          "bond_price": 120.86,
+          "model_price": 119.1,
+          "undervaluation": -1.46,
+          "double_low": 151.44,
+          "region_code": "R3"
+        },
+        "127027": {
+          "name": "能化转债",
+          "rating": "AAA",
+          "bond_price": 109.86,
+          "model_price": 108.24,
+          "undervaluation": -1.47,
+          "double_low": 156.85,
+          "region_code": "R3"
+        },
+        "113688": {
+          "name": "国检转债",
+          "rating": "AA+",
+          "bond_price": 123.2,
+          "model_price": 121.35,
+          "undervaluation": -1.5,
+          "double_low": 197.09,
+          "region_code": "R3"
+        },
+        "111021": {
+          "name": "奥锐转债",
+          "rating": "AA-",
+          "bond_price": 125.74,
+          "model_price": 123.84,
+          "undervaluation": -1.51,
+          "double_low": 214.23,
+          "region_code": "R4"
+        },
+        "113042": {
+          "name": "上银转债",
+          "rating": "AAA",
+          "bond_price": 112.59,
+          "model_price": 110.85,
+          "undervaluation": -1.55,
+          "double_low": 121.4,
+          "region_code": "R2"
+        },
+        "123269": {
+          "name": "金杨转债",
+          "rating": "AA-",
+          "bond_price": 147.36,
+          "model_price": 144.9,
+          "undervaluation": -1.67,
+          "double_low": 186.03,
+          "region_code": "R2"
+        },
+        "113631": {
+          "name": "皖天转债",
+          "rating": "AA+",
+          "bond_price": 123.64,
+          "model_price": 121.52,
+          "undervaluation": -1.71,
+          "double_low": 128.31,
+          "region_code": "R2"
+        },
+        "113661": {
+          "name": "福22转债",
+          "rating": "AA",
+          "bond_price": 123.27,
+          "model_price": 121.1,
+          "undervaluation": -1.76,
+          "double_low": 180.0,
+          "region_code": "R3"
+        },
+        "118074": {
+          "name": "特宝转债",
+          "rating": "AA+",
+          "bond_price": 130.91,
+          "model_price": 128.41,
+          "undervaluation": -1.91,
+          "double_low": 210.75,
+          "region_code": "R3"
+        },
+        "127116": {
+          "name": "瑞鹄转02",
+          "rating": "AA",
+          "bond_price": 131.5,
+          "model_price": 128.89,
+          "undervaluation": -1.98,
+          "double_low": 205.51,
+          "region_code": "R3"
+        },
+        "127059": {
+          "name": "永东转2",
+          "rating": "AA-",
+          "bond_price": 117.7,
+          "model_price": 115.27,
+          "undervaluation": -2.06,
+          "double_low": 177.31,
+          "region_code": "R3"
+        },
+        "113678": {
+          "name": "中贝转债",
+          "rating": "A+",
+          "bond_price": 137.41,
+          "model_price": 134.35,
+          "undervaluation": -2.23,
+          "double_low": 202.09,
+          "region_code": "R3"
+        },
+        "118035": {
+          "name": "国力转债",
+          "rating": "A+",
+          "bond_price": 145.33,
+          "model_price": 141.96,
+          "undervaluation": -2.32,
+          "double_low": 176.75,
+          "region_code": "R2"
+        },
+        "113052": {
+          "name": "兴业转债",
+          "rating": "AAA",
+          "bond_price": 111.26,
+          "model_price": 108.61,
+          "undervaluation": -2.38,
+          "double_low": 125.82,
+          "region_code": "R3"
+        },
+        "113643": {
+          "name": "风语转债",
+          "rating": "AA-",
+          "bond_price": 146.02,
+          "model_price": 142.26,
+          "undervaluation": -2.57,
+          "double_low": 158.79,
+          "region_code": "R2"
+        },
+        "127084": {
+          "name": "柳工转2",
+          "rating": "AAA",
+          "bond_price": 129.85,
+          "model_price": 126.43,
+          "undervaluation": -2.63,
+          "double_low": 148.72,
+          "region_code": "R2"
+        },
+        "113652": {
+          "name": "伟22转债",
+          "rating": "AA",
+          "bond_price": 120.82,
+          "model_price": 117.63,
+          "undervaluation": -2.64,
+          "double_low": 201.2,
+          "region_code": "R4"
+        },
+        "123257": {
+          "name": "安克转债",
+          "rating": "AA+",
+          "bond_price": 143.0,
+          "model_price": 139.07,
+          "undervaluation": -2.75,
+          "double_low": 177.45,
+          "region_code": "R2"
+        },
+        "113051": {
+          "name": "节能转债",
+          "rating": "AAA",
+          "bond_price": 110.53,
+          "model_price": 107.44,
+          "undervaluation": -2.8,
+          "double_low": 138.85,
+          "region_code": "R3"
+        },
+        "123189": {
+          "name": "晓鸣转债",
+          "rating": "A",
+          "bond_price": 126.9,
+          "model_price": 123.3,
+          "undervaluation": -2.84,
+          "double_low": 163.13,
+          "region_code": "R3"
+        },
+        "118036": {
+          "name": "力合转债",
+          "rating": "AA-",
+          "bond_price": 133.89,
+          "model_price": 129.85,
+          "undervaluation": -3.01,
+          "double_low": 182.65,
+          "region_code": "R3"
+        },
+        "113674": {
+          "name": "华设转债",
+          "rating": "AA",
+          "bond_price": 119.93,
+          "model_price": 116.23,
+          "undervaluation": -3.08,
+          "double_low": 197.39,
+          "region_code": "R4"
+        },
+        "113699": {
+          "name": "金25转债",
+          "rating": "AA",
+          "bond_price": 137.69,
+          "model_price": 133.44,
+          "undervaluation": -3.09,
+          "double_low": 216.05,
+          "region_code": "R3"
+        },
+        "111002": {
+          "name": "特纸转债",
+          "rating": "AA",
+          "bond_price": 119.45,
+          "model_price": 115.69,
+          "undervaluation": -3.15,
+          "double_low": 161.64,
+          "region_code": "R3"
+        },
+        "123149": {
+          "name": "通裕转债",
+          "rating": "AA",
+          "bond_price": 117.08,
+          "model_price": 113.37,
+          "undervaluation": -3.17,
+          "double_low": 154.43,
+          "region_code": "R3"
+        },
+        "110097": {
+          "name": "天润转债",
+          "rating": "AA",
+          "bond_price": 138.46,
+          "model_price": 133.81,
+          "undervaluation": -3.36,
+          "double_low": 158.33,
+          "region_code": "R2"
+        },
+        "123237": {
+          "name": "佳禾转债",
+          "rating": "A+",
+          "bond_price": 135.51,
+          "model_price": 130.95,
+          "undervaluation": -3.37,
+          "double_low": 185.38,
+          "region_code": "R3"
+        },
+        "127088": {
+          "name": "赫达转债",
+          "rating": "AA-",
+          "bond_price": 131.8,
+          "model_price": 127.3,
+          "undervaluation": -3.41,
+          "double_low": 170.71,
+          "region_code": "R3"
+        },
+        "123165": {
+          "name": "回天转债",
+          "rating": "AA-",
+          "bond_price": 126.84,
+          "model_price": 122.47,
+          "undervaluation": -3.45,
+          "double_low": 173.87,
+          "region_code": "R3"
+        },
+        "113701": {
+          "name": "祥和转债",
+          "rating": "A+",
+          "bond_price": 145.15,
+          "model_price": 140.04,
+          "undervaluation": -3.52,
+          "double_low": 202.15,
+          "region_code": "R3"
+        },
+        "113695": {
+          "name": "华辰转债",
+          "rating": "A+",
+          "bond_price": 143.7,
+          "model_price": 138.52,
+          "undervaluation": -3.61,
+          "double_low": 147.98,
+          "region_code": "R1"
+        },
+        "127064": {
+          "name": "杭氧转债",
+          "rating": "AA+",
+          "bond_price": 132.5,
+          "model_price": 127.64,
+          "undervaluation": -3.67,
+          "double_low": 164.59,
+          "region_code": "R2"
+        },
+        "127104": {
+          "name": "姚记转债",
+          "rating": "A+",
+          "bond_price": 131.0,
+          "model_price": 125.81,
+          "undervaluation": -3.96,
+          "double_low": 191.68,
+          "region_code": "R3"
+        },
+        "127031": {
+          "name": "洋丰转债",
+          "rating": "AA",
+          "bond_price": 113.2,
+          "model_price": 108.52,
+          "undervaluation": -4.13,
+          "double_low": 142.32,
+          "region_code": "R3"
+        },
+        "123223": {
+          "name": "九典转02",
+          "rating": "A+",
+          "bond_price": 126.25,
+          "model_price": 121.01,
+          "undervaluation": -4.15,
+          "double_low": 215.43,
+          "region_code": "R4"
+        },
+        "123160": {
+          "name": "泰福转债",
+          "rating": "A",
+          "bond_price": 144.2,
+          "model_price": 138.15,
+          "undervaluation": -4.2,
+          "double_low": 180.78,
+          "region_code": "R2"
+        },
+        "123278": {
+          "name": "合金转债",
+          "rating": "AA-",
+          "bond_price": 138.8,
+          "model_price": 132.9,
+          "undervaluation": -4.25,
+          "double_low": 197.34,
+          "region_code": "R3"
+        },
+        "123286": {
+          "name": "国科转债",
+          "rating": "AA-",
+          "bond_price": 145.12,
+          "model_price": 138.94,
+          "undervaluation": -4.26,
+          "double_low": 211.91,
+          "region_code": "R3"
+        },
+        "113054": {
+          "name": "绿动转债",
+          "rating": "AA+",
+          "bond_price": 116.59,
+          "model_price": 111.58,
+          "undervaluation": -4.3,
+          "double_low": 141.7,
+          "region_code": "R3"
+        },
+        "113682": {
+          "name": "益丰转债",
+          "rating": "AA",
+          "bond_price": 124.17,
+          "model_price": 118.7,
+          "undervaluation": -4.4,
+          "double_low": 172.54,
+          "region_code": "R3"
+        },
+        "123259": {
+          "name": "锦浪转02",
+          "rating": "AA",
+          "bond_price": 136.73,
+          "model_price": 130.65,
+          "undervaluation": -4.45,
+          "double_low": 213.11,
+          "region_code": "R3"
+        },
+        "127118": {
+          "name": "华纬转债",
+          "rating": "AA",
+          "bond_price": 139.8,
+          "model_price": 133.55,
+          "undervaluation": -4.47,
+          "double_low": 221.62,
+          "region_code": "R3"
+        },
+        "113058": {
+          "name": "友发转债",
+          "rating": "AA",
+          "bond_price": 115.39,
+          "model_price": 110.08,
+          "undervaluation": -4.6,
+          "double_low": 133.69,
+          "region_code": "R3"
+        },
+        "127099": {
+          "name": "盛航转债",
+          "rating": "AA-",
+          "bond_price": 121.36,
+          "model_price": 115.67,
+          "undervaluation": -4.69,
+          "double_low": 181.07,
+          "region_code": "R3"
+        },
+        "123235": {
+          "name": "亿田转债",
+          "rating": "A+",
+          "bond_price": 145.5,
+          "model_price": 138.63,
+          "undervaluation": -4.72,
+          "double_low": 205.32,
+          "region_code": "R3"
+        },
+        "123114": {
+          "name": "三角转债",
+          "rating": "AA-",
+          "bond_price": 118.86,
+          "model_price": 113.11,
+          "undervaluation": -4.83,
+          "double_low": 152.12,
+          "region_code": "R3"
+        },
+        "123092": {
+          "name": "天壕转债",
+          "rating": "A+",
+          "bond_price": 114.66,
+          "model_price": 109.06,
+          "undervaluation": -4.88,
+          "double_low": 151.63,
+          "region_code": "R3"
+        },
+        "123150": {
+          "name": "九强转债",
+          "rating": "AA-",
+          "bond_price": 128.39,
+          "model_price": 121.95,
+          "undervaluation": -5.01,
+          "double_low": 147.04,
+          "region_code": "R2"
+        },
+        "118062": {
+          "name": "天准转债",
+          "rating": "AA-",
+          "bond_price": 155.84,
+          "model_price": 147.99,
+          "undervaluation": -5.04,
+          "double_low": 193.65,
+          "region_code": "R2"
+        },
+        "127050": {
+          "name": "麒麟转债",
+          "rating": "AA",
+          "bond_price": 122.66,
+          "model_price": 116.29,
+          "undervaluation": -5.19,
+          "double_low": 144.95,
+          "region_code": "R2"
+        },
+        "118013": {
+          "name": "道通转债",
+          "rating": "AA",
+          "bond_price": 139.0,
+          "model_price": 131.52,
+          "undervaluation": -5.38,
+          "double_low": 192.79,
+          "region_code": "R3"
+        },
+        "118016": {
+          "name": "京源转债",
+          "rating": "A",
+          "bond_price": 140.68,
+          "model_price": 133.09,
+          "undervaluation": -5.4,
+          "double_low": 194.99,
+          "region_code": "R3"
+        },
+        "123261": {
+          "name": "普联转债",
+          "rating": "A+",
+          "bond_price": 143.32,
+          "model_price": 135.51,
+          "undervaluation": -5.45,
+          "double_low": 220.35,
+          "region_code": "R3"
+        },
+        "110099": {
+          "name": "福能转债",
+          "rating": "AA+",
+          "bond_price": 141.4,
+          "model_price": 133.23,
+          "undervaluation": -5.78,
+          "double_low": 154.38,
+          "region_code": "R2"
+        },
+        "127078": {
+          "name": "优彩转债",
+          "rating": "A+",
+          "bond_price": 134.1,
+          "model_price": 126.32,
+          "undervaluation": -5.8,
+          "double_low": 161.33,
+          "region_code": "R2"
+        },
+        "127082": {
+          "name": "亚科转债",
+          "rating": "AA",
+          "bond_price": 123.0,
+          "model_price": 115.61,
+          "undervaluation": -6.01,
+          "double_low": 161.81,
+          "region_code": "R3"
+        },
+        "123104": {
+          "name": "卫宁转债",
+          "rating": "AA",
+          "bond_price": 119.89,
+          "model_price": 112.53,
+          "undervaluation": -6.14,
+          "double_low": 149.96,
+          "region_code": "R3"
+        },
+        "113067": {
+          "name": "燃23转债",
+          "rating": "AAA",
+          "bond_price": 120.96,
+          "model_price": 113.15,
+          "undervaluation": -6.45,
+          "double_low": 160.86,
+          "region_code": "R3"
+        },
+        "113066": {
+          "name": "平煤转债",
+          "rating": "AAA",
+          "bond_price": 125.61,
+          "model_price": 117.43,
+          "undervaluation": -6.51,
+          "double_low": 154.51,
+          "region_code": "R3"
+        },
+        "110098": {
+          "name": "南药转债",
+          "rating": "AA+",
+          "bond_price": 127.41,
+          "model_price": 118.65,
+          "undervaluation": -6.88,
+          "double_low": 153.27,
+          "region_code": "R2"
+        },
+        "123207": {
+          "name": "冠中转债",
+          "rating": "A-",
+          "bond_price": 155.07,
+          "model_price": 144.33,
+          "undervaluation": -6.92,
+          "double_low": 178.56,
+          "region_code": "R2"
+        },
+        "111026": {
+          "name": "派克转债",
+          "rating": "AA",
+          "bond_price": 144.12,
+          "model_price": 133.84,
+          "undervaluation": -7.13,
+          "double_low": 223.15,
+          "region_code": "R3"
+        },
+        "111003": {
+          "name": "聚合转债",
+          "rating": "AA-",
+          "bond_price": 131.69,
+          "model_price": 122.22,
+          "undervaluation": -7.19,
+          "double_low": 178.29,
+          "region_code": "R3"
+        },
+        "111017": {
+          "name": "蓝天转债",
+          "rating": "AA",
+          "bond_price": 118.28,
+          "model_price": 109.55,
+          "undervaluation": -7.38,
+          "double_low": 152.77,
+          "region_code": "R3"
+        },
+        "127095": {
+          "name": "广泰转债",
+          "rating": "AA-",
+          "bond_price": 127.8,
+          "model_price": 118.15,
+          "undervaluation": -7.55,
+          "double_low": 180.6,
+          "region_code": "R3"
+        },
+        "123263": {
+          "name": "鼎捷转债",
+          "rating": "AA",
+          "bond_price": 148.87,
+          "model_price": 137.45,
+          "undervaluation": -7.67,
+          "double_low": 236.22,
+          "region_code": "R3"
+        },
+        "123199": {
+          "name": "山河转债",
+          "rating": "A+",
+          "bond_price": 126.0,
+          "model_price": 116.21,
+          "undervaluation": -7.77,
+          "double_low": 173.98,
+          "region_code": "R3"
+        },
+        "123222": {
+          "name": "博俊转债",
+          "rating": "A+",
+          "bond_price": 131.6,
+          "model_price": 121.19,
+          "undervaluation": -7.91,
+          "double_low": 186.1,
+          "region_code": "R3"
+        },
+        "127093": {
+          "name": "章鼓转债",
+          "rating": "A",
+          "bond_price": 124.78,
+          "model_price": 114.9,
+          "undervaluation": -7.92,
+          "double_low": 182.89,
+          "region_code": "R3"
+        },
+        "123260": {
+          "name": "卓镁转债",
+          "rating": "A+",
+          "bond_price": 153.3,
+          "model_price": 141.14,
+          "undervaluation": -7.93,
+          "double_low": 214.36,
+          "region_code": "R3"
+        },
+        "127113": {
+          "name": "长高转债",
+          "rating": "AA-",
+          "bond_price": 145.95,
+          "model_price": 134.36,
+          "undervaluation": -7.94,
+          "double_low": 185.75,
+          "region_code": "R2"
+        },
+        "123211": {
+          "name": "阳谷转债",
+          "rating": "AA-",
+          "bond_price": 150.73,
+          "model_price": 138.33,
+          "undervaluation": -8.23,
+          "double_low": 177.86,
+          "region_code": "R2"
+        },
+        "110101": {
+          "name": "宝钛转债",
+          "rating": "AAA",
+          "bond_price": 133.93,
+          "model_price": 122.88,
+          "undervaluation": -8.25,
+          "double_low": 212.32,
+          "region_code": "R3"
+        },
+        "123290": {
+          "name": "申菱转债",
+          "rating": "AA",
+          "bond_price": 148.7,
+          "model_price": 136.36,
+          "undervaluation": -8.3,
+          "double_low": 239.71,
+          "region_code": "R3"
+        },
+        "123272": {
+          "name": "中汽转债",
+          "rating": "AA+",
+          "bond_price": 136.7,
+          "model_price": 125.28,
+          "undervaluation": -8.35,
+          "double_low": 186.79,
+          "region_code": "R3"
+        },
+        "123267": {
+          "name": "珂玛转债",
+          "rating": "AA",
+          "bond_price": 148.7,
+          "model_price": 136.26,
+          "undervaluation": -8.37,
+          "double_low": 252.06,
+          "region_code": "R3"
+        },
+        "123187": {
+          "name": "超达转债",
+          "rating": "A",
+          "bond_price": 152.01,
+          "model_price": 139.02,
+          "undervaluation": -8.54,
+          "double_low": 175.44,
+          "region_code": "R2"
+        },
+        "123209": {
+          "name": "聚隆转债",
+          "rating": "A+",
+          "bond_price": 143.26,
+          "model_price": 130.81,
+          "undervaluation": -8.69,
+          "double_low": 191.25,
+          "region_code": "R3"
+        },
+        "123268": {
+          "name": "本川转债",
+          "rating": "AA-",
+          "bond_price": 167.7,
+          "model_price": 152.81,
+          "undervaluation": -8.88,
+          "double_low": 205.24,
+          "region_code": "R2"
+        },
+        "113070": {
+          "name": "渝水转债",
+          "rating": "AAA",
+          "bond_price": 118.96,
+          "model_price": 108.13,
+          "undervaluation": -9.1,
+          "double_low": 156.92,
+          "region_code": "R3"
+        },
+        "113706": {
+          "name": "金帝转债",
+          "rating": "AA",
+          "bond_price": 155.18,
+          "model_price": 140.95,
+          "undervaluation": -9.17,
+          "double_low": 216.7,
+          "region_code": "R3"
+        },
+        "127109": {
+          "name": "电化转债",
+          "rating": "AA",
+          "bond_price": 141.75,
+          "model_price": 128.05,
+          "undervaluation": -9.66,
+          "double_low": 180.17,
+          "region_code": "R2"
+        },
+        "123282": {
+          "name": "震裕转02",
+          "rating": "AA-",
+          "bond_price": 161.28,
+          "model_price": 145.59,
+          "undervaluation": -9.73,
+          "double_low": 211.91,
+          "region_code": "R2"
+        },
+        "118076": {
+          "name": "先锋转债",
+          "rating": "AA",
+          "bond_price": 153.57,
+          "model_price": 136.6,
+          "undervaluation": -11.05,
+          "double_low": 251.02,
+          "region_code": "R3"
+        },
+        "123276": {
+          "name": "久吾转02",
+          "rating": "A+",
+          "bond_price": 150.38,
+          "model_price": 133.73,
+          "undervaluation": -11.07,
+          "double_low": 236.15,
+          "region_code": "R3"
+        },
+        "123289": {
+          "name": "中科转债",
+          "rating": "AA+",
+          "bond_price": 136.65,
+          "model_price": 121.02,
+          "undervaluation": -11.44,
+          "double_low": 176.26,
+          "region_code": "R3"
+        },
+        "123284": {
+          "name": "强达转债",
+          "rating": "AA-",
+          "bond_price": 160.22,
+          "model_price": 141.82,
+          "undervaluation": -11.48,
+          "double_low": 223.28,
+          "region_code": "R3"
+        },
+        "127055": {
+          "name": "精装转债",
+          "rating": "AA-",
+          "bond_price": 148.7,
+          "model_price": 131.42,
+          "undervaluation": -11.62,
+          "double_low": 189.7,
+          "region_code": "R2"
+        },
+        "118007": {
+          "name": "山石转债",
+          "rating": "A-",
+          "bond_price": 159.73,
+          "model_price": 140.85,
+          "undervaluation": -11.82,
+          "double_low": 188.92,
+          "region_code": "R2"
+        },
+        "118077": {
+          "name": "莱特转债",
+          "rating": "AA",
+          "bond_price": 160.43,
+          "model_price": 140.96,
+          "undervaluation": -12.13,
+          "double_low": 313.47,
+          "region_code": "R4"
+        },
+        "118059": {
+          "name": "颀中转债",
+          "rating": "AA+",
+          "bond_price": 169.75,
+          "model_price": 149.16,
+          "undervaluation": -12.13,
+          "double_low": 216.38,
+          "region_code": "R2"
+        },
+        "123279": {
+          "name": "天脉转债",
+          "rating": "AA",
+          "bond_price": 156.0,
+          "model_price": 136.67,
+          "undervaluation": -12.39,
+          "double_low": 252.99,
+          "region_code": "R3"
+        },
+        "123195": {
+          "name": "蓝晓转02",
+          "rating": "A+",
+          "bond_price": 147.89,
+          "model_price": 129.37,
+          "undervaluation": -12.52,
+          "double_low": 194.17,
+          "region_code": "R2"
+        },
+        "123131": {
+          "name": "奥飞转债",
+          "rating": "A+",
+          "bond_price": 183.0,
+          "model_price": 159.21,
+          "undervaluation": -13.0,
+          "double_low": 197.95,
+          "region_code": "R1"
+        },
+        "113646": {
+          "name": "永吉转债",
+          "rating": "AA-",
+          "bond_price": 151.31,
+          "model_price": 131.15,
+          "undervaluation": -13.32,
+          "double_low": 228.34,
+          "region_code": "R3"
+        },
+        "127053": {
+          "name": "豪美转债",
+          "rating": "AA-",
+          "bond_price": 202.3,
+          "model_price": 174.47,
+          "undervaluation": -13.76,
+          "double_low": 218.26,
+          "region_code": "R1"
+        },
+        "113673": {
+          "name": "岱美转债",
+          "rating": "AA",
+          "bond_price": 170.98,
+          "model_price": 147.29,
+          "undervaluation": -13.85,
+          "double_low": 209.47,
+          "region_code": "R2"
+        },
+        "110103": {
+          "name": "申能转债",
+          "rating": "AAA",
+          "bond_price": 141.55,
+          "model_price": 121.43,
+          "undervaluation": -14.21,
+          "double_low": 169.61,
+          "region_code": "R2"
+        },
+        "127070": {
+          "name": "大中转债",
+          "rating": "AA",
+          "bond_price": 178.9,
+          "model_price": 152.76,
+          "undervaluation": -14.61,
+          "double_low": 196.02,
+          "region_code": "R1"
+        },
+        "123287": {
+          "name": "满坤转债",
+          "rating": "AA-",
+          "bond_price": 164.8,
+          "model_price": 139.26,
+          "undervaluation": -15.5,
+          "double_low": 252.44,
+          "region_code": "R3"
+        },
+        "118071": {
+          "name": "华峰转债",
+          "rating": "AA",
+          "bond_price": 164.2,
+          "model_price": 137.05,
+          "undervaluation": -16.54,
+          "double_low": 269.15,
+          "region_code": "R3"
+        },
+        "123275": {
+          "name": "肇民转债",
+          "rating": "AA-",
+          "bond_price": 170.51,
+          "model_price": 141.81,
+          "undervaluation": -16.83,
+          "double_low": 243.9,
+          "region_code": "R3"
+        },
+        "123158": {
+          "name": "宙邦转债",
+          "rating": "AA",
+          "bond_price": 171.2,
+          "model_price": 142.06,
+          "undervaluation": -17.02,
+          "double_low": 208.97,
+          "region_code": "R2"
+        },
+        "123280": {
+          "name": "三鑫转债",
+          "rating": "AA-",
+          "bond_price": 140.65,
+          "model_price": 116.21,
+          "undervaluation": -17.38,
+          "double_low": 187.08,
+          "region_code": "R3"
+        },
+        "127096": {
+          "name": "泰坦转债",
+          "rating": "A",
+          "bond_price": 274.55,
+          "model_price": 226.37,
+          "undervaluation": -17.55,
+          "double_low": 295.81,
+          "region_code": "R1"
+        },
+        "123213": {
+          "name": "天源转债",
+          "rating": "AA-",
+          "bond_price": 193.7,
+          "model_price": 159.56,
+          "undervaluation": -17.63,
+          "double_low": 215.29,
+          "region_code": "R1"
+        },
+        "127092": {
+          "name": "运机转债",
+          "rating": "AA-",
+          "bond_price": 241.05,
+          "model_price": 198.38,
+          "undervaluation": -17.7,
+          "double_low": 262.55,
+          "region_code": "R1"
+        },
+        "113707": {
+          "name": "科博转债",
+          "rating": "AA+",
+          "bond_price": 159.66,
+          "model_price": 131.35,
+          "undervaluation": -17.73,
+          "double_low": 264.74,
+          "region_code": "R3"
+        },
+        "113704": {
+          "name": "春风转债",
+          "rating": "AA+",
+          "bond_price": 163.05,
+          "model_price": 132.52,
+          "undervaluation": -18.72,
+          "double_low": 186.81,
+          "region_code": "R1"
+        },
+        "118030": {
+          "name": "睿创转债",
+          "rating": "AA",
+          "bond_price": 412.54,
+          "model_price": 333.37,
+          "undervaluation": -19.19,
+          "double_low": 436.28,
+          "region_code": "R1"
+        },
+        "118051": {
+          "name": "皓元转债",
+          "rating": "AA-",
+          "bond_price": 276.46,
+          "model_price": 222.0,
+          "undervaluation": -19.7,
+          "double_low": 300.97,
+          "region_code": "R1"
+        },
+        "123176": {
+          "name": "精测转2",
+          "rating": "AA-",
+          "bond_price": 248.57,
+          "model_price": 198.39,
+          "undervaluation": -20.19,
+          "double_low": 273.85,
+          "region_code": "R1"
+        },
+        "127117": {
+          "name": "奥士转债",
+          "rating": "AA",
+          "bond_price": 175.65,
+          "model_price": 139.53,
+          "undervaluation": -20.56,
+          "double_low": 274.94,
+          "region_code": "R3"
+        },
+        "118069": {
+          "name": "爱科转债",
+          "rating": "AA-",
+          "bond_price": 171.39,
+          "model_price": 135.85,
+          "undervaluation": -20.73,
+          "double_low": 307.36,
+          "region_code": "R3"
+        },
+        "113677": {
+          "name": "华懋转债",
+          "rating": "AA-",
+          "bond_price": 184.06,
+          "model_price": 145.19,
+          "undervaluation": -21.12,
+          "double_low": 211.7,
+          "region_code": "R1"
+        },
+        "127037": {
+          "name": "银轮转债",
+          "rating": "AA",
+          "bond_price": 329.0,
+          "model_price": 259.12,
+          "undervaluation": -21.24,
+          "double_low": 355.98,
+          "region_code": "R1"
+        },
+        "118061": {
+          "name": "茂莱转债",
+          "rating": "A+",
+          "bond_price": 187.79,
+          "model_price": 146.05,
+          "undervaluation": -22.23,
+          "double_low": 218.79,
+          "region_code": "R1"
+        },
+        "118050": {
+          "name": "航宇转债",
+          "rating": "AA-",
+          "bond_price": 195.86,
+          "model_price": 152.23,
+          "undervaluation": -22.28,
+          "double_low": 225.2,
+          "region_code": "R1"
+        },
+        "123241": {
+          "name": "欧通转债",
+          "rating": "AA-",
+          "bond_price": 439.91,
+          "model_price": 340.34,
+          "undervaluation": -22.63,
+          "double_low": 469.13,
+          "region_code": "R1"
+        },
+        "123245": {
+          "name": "集智转债",
+          "rating": "A",
+          "bond_price": 262.1,
+          "model_price": 201.5,
+          "undervaluation": -23.12,
+          "double_low": 292.17,
+          "region_code": "R1"
+        },
+        "118075": {
+          "name": "奥普转债",
+          "rating": "AA",
+          "bond_price": 187.46,
+          "model_price": 144.07,
+          "undervaluation": -23.15,
+          "double_low": 268.42,
+          "region_code": "R2"
+        },
+        "118056": {
+          "name": "路维转债",
+          "rating": "AA-",
+          "bond_price": 195.22,
+          "model_price": 149.6,
+          "undervaluation": -23.37,
+          "double_low": 227.46,
+          "region_code": "R1"
+        },
+        "118058": {
+          "name": "微导转债",
+          "rating": "AA",
+          "bond_price": 273.4,
+          "model_price": 204.7,
+          "undervaluation": -25.13,
+          "double_low": 307.01,
+          "region_code": "R1"
+        },
+        "111024": {
+          "name": "澳弘转债",
+          "rating": "AA-",
+          "bond_price": 189.06,
+          "model_price": 141.13,
+          "undervaluation": -25.35,
+          "double_low": 226.44,
+          "region_code": "R1"
+        },
+        "127115": {
+          "name": "炬申转债",
+          "rating": "AA-",
+          "bond_price": 175.66,
+          "model_price": 130.44,
+          "undervaluation": -25.74,
+          "double_low": 278.74,
+          "region_code": "R3"
+        },
+        "123255": {
+          "name": "鼎龙转债",
+          "rating": "AA",
+          "bond_price": 322.0,
+          "model_price": 238.47,
+          "undervaluation": -25.94,
+          "double_low": 356.98,
+          "region_code": "R1"
+        },
+        "118064": {
+          "name": "联瑞转债",
+          "rating": "AA",
+          "bond_price": 265.08,
+          "model_price": 190.67,
+          "undervaluation": -28.07,
+          "double_low": 304.37,
+          "region_code": "R1"
+        },
+        "123283": {
+          "name": "丰茂转债",
+          "rating": "AA-",
+          "bond_price": 176.94,
+          "model_price": 126.05,
+          "undervaluation": -28.76,
+          "double_low": 278.77,
+          "region_code": "R3"
+        },
+        "127080": {
+          "name": "声迅转债",
+          "rating": "A",
+          "bond_price": 239.01,
+          "model_price": 140.81,
+          "undervaluation": -41.09,
+          "double_low": 309.41,
+          "region_code": "R1"
+        },
+        "123118": {
+          "name": "惠城转债",
+          "rating": "A+",
+          "bond_price": 500.0,
+          "model_price": 263.81,
+          "undervaluation": -47.24,
+          "double_low": 589.54,
+          "region_code": "R1"
+        },
+        "123270": {
+          "name": "盛德转债",
+          "rating": "A+",
+          "bond_price": 289.93,
+          "model_price": 132.8,
+          "undervaluation": -54.2,
+          "double_low": 857.05,
+          "region_code": "R4"
+        },
+        "123273": {
+          "name": "三江转债",
+          "rating": "A+",
+          "bond_price": 462.72,
+          "model_price": 135.84,
+          "undervaluation": -70.64,
+          "double_low": 936.81,
+          "region_code": "R3"
+        }
+      }
     }
   ],
   "portfolio_ledger": {
     "rebalance_freq_days": 5,
     "one_way_cost": 0.001,
-    "nav_net": 0.9975,
+    "nav_net": 0.9965,
     "last_rebal_date": "2026-12-02",
     "holdings": [
       {
@@ -16552,7 +19312,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 79.65,
-        "last_price": 78.52
+        "last_price": 76.39
       },
       {
         "ticker": "110081",
@@ -16561,7 +19321,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 77.71,
-        "last_price": 79.17
+        "last_price": 82.09
       },
       {
         "ticker": "110092",
@@ -16570,7 +19330,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 78.45,
-        "last_price": 78.12
+        "last_price": 78.03
       },
       {
         "ticker": "118020",
@@ -16579,7 +19339,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 92.59,
-        "last_price": 92.47
+        "last_price": 91.46
       },
       {
         "ticker": "127061",
@@ -16588,7 +19348,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 84.98,
-        "last_price": 85.72
+        "last_price": 86.02
       },
       {
         "ticker": "123175",
@@ -16597,7 +19357,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 94.86,
-        "last_price": 95.3
+        "last_price": 95.87
       },
       {
         "ticker": "127089",
@@ -16606,7 +19366,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 96.8,
-        "last_price": 97.0
+        "last_price": 96.98
       },
       {
         "ticker": "118031",
@@ -16615,7 +19375,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 99.71,
-        "last_price": 99.53
+        "last_price": 99.27
       },
       {
         "ticker": "110095",
@@ -16624,7 +19384,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 102.72,
-        "last_price": 104.85
+        "last_price": 103.66
       },
       {
         "ticker": "123264",
@@ -16633,7 +19393,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 113.47,
-        "last_price": 113.9
+        "last_price": 113.21
       },
       {
         "ticker": "110100",
@@ -16642,7 +19402,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 116.9,
-        "last_price": 117.18
+        "last_price": 116.72
       },
       {
         "ticker": "110085",
@@ -16651,7 +19411,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 99.1,
-        "last_price": 98.99
+        "last_price": 98.54
       },
       {
         "ticker": "118066",
@@ -16660,7 +19420,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 118.14,
-        "last_price": 118.09
+        "last_price": 118.17
       },
       {
         "ticker": "123250",
@@ -16669,7 +19429,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 116.69,
-        "last_price": 116.92
+        "last_price": 116.49
       },
       {
         "ticker": "123216",
@@ -16678,7 +19438,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 109.97,
-        "last_price": 110.23
+        "last_price": 111.0
       },
       {
         "ticker": "118042",
@@ -16687,7 +19447,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 118.82,
-        "last_price": 118.75
+        "last_price": 118.68
       },
       {
         "ticker": "111015",
@@ -16696,7 +19456,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 117.9,
-        "last_price": 118.11
+        "last_price": 118.23
       },
       {
         "ticker": "118068",
@@ -16705,7 +19465,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 115.49,
-        "last_price": 115.32
+        "last_price": 116.08
       },
       {
         "ticker": "127103",
@@ -16714,7 +19474,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 112.2,
-        "last_price": 112.9
+        "last_price": 112.32
       },
       {
         "ticker": "113700",
@@ -16723,7 +19483,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 116.02,
-        "last_price": 116.08
+        "last_price": 116.88
       },
       {
         "ticker": "127049",
@@ -16741,7 +19501,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 106.91,
-        "last_price": 107.25
+        "last_price": 107.15
       },
       {
         "ticker": "127098",
@@ -16750,7 +19510,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 114.9,
-        "last_price": 115.2
+        "last_price": 115.93
       },
       {
         "ticker": "123142",
@@ -16759,7 +19519,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 116.35,
-        "last_price": 117.32
+        "last_price": 115.63
       },
       {
         "ticker": "118039",
@@ -16768,7 +19528,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 117.69,
-        "last_price": 118.32
+        "last_price": 118.98
       },
       {
         "ticker": "113679",
@@ -16777,7 +19537,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 122.45,
-        "last_price": 121.88
+        "last_price": 121.35
       },
       {
         "ticker": "118022",
@@ -16786,7 +19546,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 109.09,
-        "last_price": 109.55
+        "last_price": 109.6
       },
       {
         "ticker": "110093",
@@ -16795,7 +19555,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 107.99,
-        "last_price": 108.44
+        "last_price": 109.65
       },
       {
         "ticker": "113648",
@@ -16804,7 +19564,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 108.48,
-        "last_price": 108.48
+        "last_price": 106.95
       },
       {
         "ticker": "113692",
@@ -16813,7 +19573,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 121.44,
-        "last_price": 121.64
+        "last_price": 122.3
       },
       {
         "ticker": "118010",
@@ -16822,7 +19582,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 121.06,
-        "last_price": 121.33
+        "last_price": 119.08
       },
       {
         "ticker": "111018",
@@ -16831,7 +19591,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 117.7,
-        "last_price": 118.01
+        "last_price": 117.51
       },
       {
         "ticker": "118015",
@@ -16840,7 +19600,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 120.61,
-        "last_price": 120.79
+        "last_price": 120.34
       },
       {
         "ticker": "110087",
@@ -16849,7 +19609,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 108.12,
-        "last_price": 109.05
+        "last_price": 108.65
       },
       {
         "ticker": "118024",
@@ -16867,7 +19627,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 112.71,
-        "last_price": 113.19
+        "last_price": 112.96
       },
       {
         "ticker": "127068",
@@ -16876,7 +19636,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 105.32,
-        "last_price": 105.53
+        "last_price": 105.94
       },
       {
         "ticker": "113633",
@@ -16885,7 +19645,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 109.53,
-        "last_price": 109.68
+        "last_price": 109.2
       },
       {
         "ticker": "123144",
@@ -16894,7 +19654,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 113.55,
-        "last_price": 114.5
+        "last_price": 114.42
       },
       {
         "ticker": "111009",
@@ -16903,7 +19663,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 108.55,
-        "last_price": 109.0
+        "last_price": 108.9
       },
       {
         "ticker": "123172",
@@ -16912,7 +19672,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 119.18,
-        "last_price": 119.9
+        "last_price": 119.84
       },
       {
         "ticker": "123288",
@@ -16921,7 +19681,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 123.64,
-        "last_price": 124.15
+        "last_price": 125.81
       },
       {
         "ticker": "123252",
@@ -16930,7 +19690,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 119.53,
-        "last_price": 119.5
+        "last_price": 119.31
       },
       {
         "ticker": "127044",
@@ -16948,7 +19708,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 127.1,
-        "last_price": 127.64
+        "last_price": 126.53
       },
       {
         "ticker": "123262",
@@ -16957,7 +19717,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 128.77,
-        "last_price": 127.7
+        "last_price": 125.89
       },
       {
         "ticker": "113694",
@@ -16966,7 +19726,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 121.0,
-        "last_price": 121.78
+        "last_price": 121.53
       },
       {
         "ticker": "123155",
@@ -16975,7 +19735,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 118.87,
-        "last_price": 119.6
+        "last_price": 119.95
       },
       {
         "ticker": "127114",
@@ -16984,7 +19744,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 118.41,
-        "last_price": 118.5
+        "last_price": 118.3
       },
       {
         "ticker": "113059",
@@ -16993,7 +19753,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 109.3,
-        "last_price": 109.72
+        "last_price": 108.95
       },
       {
         "ticker": "123193",
@@ -17002,7 +19762,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 125.64,
-        "last_price": 127.33
+        "last_price": 126.47
       },
       {
         "ticker": "123265",
@@ -17011,7 +19771,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 123.84,
-        "last_price": 124.02
+        "last_price": 125.64
       },
       {
         "ticker": "118067",
@@ -17020,7 +19780,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 124.21,
-        "last_price": 124.75
+        "last_price": 124.84
       },
       {
         "ticker": "127038",
@@ -17038,7 +19798,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 109.48,
-        "last_price": 109.41
+        "last_price": 109.36
       },
       {
         "ticker": "113666",
@@ -17047,7 +19807,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 116.85,
-        "last_price": 117.37
+        "last_price": 116.5
       },
       {
         "ticker": "118073",
@@ -17056,7 +19816,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 129.08,
-        "last_price": 129.16
+        "last_price": 130.07
       },
       {
         "ticker": "113670",
@@ -17065,7 +19825,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 113.81,
-        "last_price": 114.51
+        "last_price": 114.4
       },
       {
         "ticker": "123171",
@@ -17074,7 +19834,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 119.78,
-        "last_price": 120.7
+        "last_price": 120.93
       },
       {
         "ticker": "113656",
@@ -17083,7 +19843,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 116.08,
-        "last_price": 116.3
+        "last_price": 116.6
       },
       {
         "ticker": "118037",
@@ -17092,7 +19852,7 @@
         "weight": 0.016393,
         "entry_date": "2026-12-02",
         "entry_price": 120.66,
-        "last_price": 121.41
+        "last_price": 121.23
       }
     ],
     "history": [
@@ -17134,6 +19894,13 @@
       {
         "date": "2026-12-02",
         "nav_net": 0.9975,
+        "holdings_count": 61,
+        "delisted_exits": 0,
+        "rebalanced": 0
+      },
+      {
+        "date": "2026-12-03",
+        "nav_net": 0.9965,
         "holdings_count": 61,
         "delisted_exits": 0,
         "rebalanced": 0
@@ -17719,107 +20486,107 @@
     "aa_plus": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 0.9919,
-      "last_rebal_date": "2026-11-26",
+      "nav_net": 0.9898,
+      "last_rebal_date": "2026-12-03",
       "holdings": [
         {
           "ticker": "127089",
           "name": "晶澳转债",
           "rating": "AA+",
           "weight": 0.090909,
-          "entry_date": "2026-11-26",
-          "entry_price": 92.2,
-          "last_price": 97.0
+          "entry_date": "2026-12-03",
+          "entry_price": 96.98,
+          "last_price": 96.98
         },
         {
           "ticker": "110085",
           "name": "通22转债",
           "rating": "AAA",
           "weight": 0.090909,
-          "entry_date": "2026-11-26",
-          "entry_price": 98.25,
-          "last_price": 98.99
-        },
-        {
-          "ticker": "118065",
-          "name": "艾为转债",
-          "rating": "AA+",
-          "weight": 0.090909,
-          "entry_date": "2026-11-26",
-          "entry_price": 119.81,
-          "last_price": 136.48
-        },
-        {
-          "ticker": "118034",
-          "name": "晶能转债",
-          "rating": "AA+",
-          "weight": 0.090909,
-          "entry_date": "2026-11-26",
-          "entry_price": 104.19,
-          "last_price": 107.25
-        },
-        {
-          "ticker": "127112",
-          "name": "尚太转债",
-          "rating": "AA+",
-          "weight": 0.090909,
-          "entry_date": "2026-11-26",
-          "entry_price": 120.18,
-          "last_price": 127.64
+          "entry_date": "2026-12-03",
+          "entry_price": 98.54,
+          "last_price": 98.54
         },
         {
           "ticker": "110093",
           "name": "神马转债",
           "rating": "AAA",
           "weight": 0.090909,
-          "entry_date": "2026-11-26",
-          "entry_price": 106.05,
-          "last_price": 108.44
+          "entry_date": "2026-12-03",
+          "entry_price": 109.65,
+          "last_price": 109.65
         },
         {
           "ticker": "127049",
           "name": "希望转2",
           "rating": "AAA",
           "weight": 0.090909,
-          "entry_date": "2026-11-26",
-          "entry_price": 102.67,
+          "entry_date": "2026-12-03",
+          "entry_price": 103.16,
           "last_price": 103.16
         },
         {
-          "ticker": "111025",
-          "name": "圣泉转债",
+          "ticker": "118034",
+          "name": "晶能转债",
           "rating": "AA+",
           "weight": 0.090909,
-          "entry_date": "2026-11-26",
-          "entry_price": 122.16,
-          "last_price": 131.92
+          "entry_date": "2026-12-03",
+          "entry_price": 107.15,
+          "last_price": 107.15
         },
         {
           "ticker": "110087",
           "name": "天业转债",
           "rating": "AA+",
           "weight": 0.090909,
-          "entry_date": "2026-11-26",
-          "entry_price": 107.83,
-          "last_price": 109.05
+          "entry_date": "2026-12-03",
+          "entry_price": 108.65,
+          "last_price": 108.65
         },
         {
-          "ticker": "118063",
-          "name": "金05转债",
+          "ticker": "127112",
+          "name": "尚太转债",
           "rating": "AA+",
           "weight": 0.090909,
-          "entry_date": "2026-11-26",
-          "entry_price": 124.24,
-          "last_price": 130.62
+          "entry_date": "2026-12-03",
+          "entry_price": 126.53,
+          "last_price": 126.53
         },
         {
           "ticker": "127114",
           "name": "宜化转债",
           "rating": "AA+",
           "weight": 0.090909,
-          "entry_date": "2026-11-26",
-          "entry_price": 116.4,
-          "last_price": 118.5
+          "entry_date": "2026-12-03",
+          "entry_price": 118.3,
+          "last_price": 118.3
+        },
+        {
+          "ticker": "127038",
+          "name": "国微转债",
+          "rating": "AA+",
+          "weight": 0.090909,
+          "entry_date": "2026-12-03",
+          "entry_price": 109.44,
+          "last_price": 109.44
+        },
+        {
+          "ticker": "127083",
+          "name": "山路转债",
+          "rating": "AAA",
+          "weight": 0.090909,
+          "entry_date": "2026-12-03",
+          "entry_price": 116.26,
+          "last_price": 116.26
+        },
+        {
+          "ticker": "118063",
+          "name": "金05转债",
+          "rating": "AA+",
+          "weight": 0.090909,
+          "entry_date": "2026-12-03",
+          "entry_price": 131.26,
+          "last_price": 131.26
         }
       ],
       "history": [
@@ -17864,6 +20631,13 @@
           "holdings_count": 11,
           "delisted_exits": 0,
           "rebalanced": 0
+        },
+        {
+          "date": "2026-12-03",
+          "nav_net": 0.9898,
+          "holdings_count": 11,
+          "delisted_exits": 0,
+          "rebalanced": 1
         }
       ],
       "frozen_since": "2026-11-26"
@@ -17871,53 +20645,53 @@
     "aaa": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 0.9943,
-      "last_rebal_date": "2026-11-26",
+      "nav_net": 0.9932,
+      "last_rebal_date": "2026-12-03",
       "holdings": [
         {
           "ticker": "110085",
           "name": "通22转债",
           "rating": "AAA",
           "weight": 0.2,
-          "entry_date": "2026-11-26",
-          "entry_price": 98.25,
-          "last_price": 98.99
+          "entry_date": "2026-12-03",
+          "entry_price": 98.54,
+          "last_price": 98.54
         },
         {
           "ticker": "110093",
           "name": "神马转债",
           "rating": "AAA",
           "weight": 0.2,
-          "entry_date": "2026-11-26",
-          "entry_price": 106.05,
-          "last_price": 108.44
+          "entry_date": "2026-12-03",
+          "entry_price": 109.65,
+          "last_price": 109.65
         },
         {
           "ticker": "127049",
           "name": "希望转2",
           "rating": "AAA",
           "weight": 0.2,
-          "entry_date": "2026-11-26",
-          "entry_price": 102.67,
+          "entry_date": "2026-12-03",
+          "entry_price": 103.16,
           "last_price": 103.16
-        },
-        {
-          "ticker": "113708",
-          "name": "曙26转债",
-          "rating": "AAA",
-          "weight": 0.2,
-          "entry_date": "2026-11-26",
-          "entry_price": 122.0,
-          "last_price": 131.9
         },
         {
           "ticker": "127083",
           "name": "山路转债",
           "rating": "AAA",
           "weight": 0.2,
-          "entry_date": "2026-11-26",
-          "entry_price": 113.64,
-          "last_price": 116.76
+          "entry_date": "2026-12-03",
+          "entry_price": 116.26,
+          "last_price": 116.26
+        },
+        {
+          "ticker": "113049",
+          "name": "长汽转债",
+          "rating": "AAA",
+          "weight": 0.2,
+          "entry_date": "2026-12-03",
+          "entry_price": 106.46,
+          "last_price": 106.46
         }
       ],
       "history": [
@@ -17962,6 +20736,13 @@
           "holdings_count": 5,
           "delisted_exits": 0,
           "rebalanced": 0
+        },
+        {
+          "date": "2026-12-03",
+          "nav_net": 0.9932,
+          "holdings_count": 5,
+          "delisted_exits": 0,
+          "rebalanced": 1
         }
       ],
       "frozen_since": "2026-11-26"
@@ -17969,7 +20750,7 @@
     "all": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 0.9975,
+      "nav_net": 0.9965,
       "last_rebal_date": "2026-12-02",
       "holdings": [
         {
@@ -17979,7 +20760,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 79.65,
-          "last_price": 78.52
+          "last_price": 76.39
         },
         {
           "ticker": "110081",
@@ -17988,7 +20769,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 77.71,
-          "last_price": 79.17
+          "last_price": 82.09
         },
         {
           "ticker": "110092",
@@ -17997,7 +20778,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 78.45,
-          "last_price": 78.12
+          "last_price": 78.03
         },
         {
           "ticker": "118020",
@@ -18006,7 +20787,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 92.59,
-          "last_price": 92.47
+          "last_price": 91.46
         },
         {
           "ticker": "127061",
@@ -18015,7 +20796,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 84.98,
-          "last_price": 85.72
+          "last_price": 86.02
         },
         {
           "ticker": "123175",
@@ -18024,7 +20805,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 94.86,
-          "last_price": 95.3
+          "last_price": 95.87
         },
         {
           "ticker": "127089",
@@ -18033,7 +20814,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 96.8,
-          "last_price": 97.0
+          "last_price": 96.98
         },
         {
           "ticker": "118031",
@@ -18042,7 +20823,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 99.71,
-          "last_price": 99.53
+          "last_price": 99.27
         },
         {
           "ticker": "110095",
@@ -18051,7 +20832,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 102.72,
-          "last_price": 104.85
+          "last_price": 103.66
         },
         {
           "ticker": "123264",
@@ -18060,7 +20841,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 113.47,
-          "last_price": 113.9
+          "last_price": 113.21
         },
         {
           "ticker": "110100",
@@ -18069,7 +20850,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 116.9,
-          "last_price": 117.18
+          "last_price": 116.72
         },
         {
           "ticker": "110085",
@@ -18078,7 +20859,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 99.1,
-          "last_price": 98.99
+          "last_price": 98.54
         },
         {
           "ticker": "118066",
@@ -18087,7 +20868,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 118.14,
-          "last_price": 118.09
+          "last_price": 118.17
         },
         {
           "ticker": "123250",
@@ -18096,7 +20877,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 116.69,
-          "last_price": 116.92
+          "last_price": 116.49
         },
         {
           "ticker": "123216",
@@ -18105,7 +20886,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 109.97,
-          "last_price": 110.23
+          "last_price": 111.0
         },
         {
           "ticker": "118042",
@@ -18114,7 +20895,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 118.82,
-          "last_price": 118.75
+          "last_price": 118.68
         },
         {
           "ticker": "111015",
@@ -18123,7 +20904,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 117.9,
-          "last_price": 118.11
+          "last_price": 118.23
         },
         {
           "ticker": "118068",
@@ -18132,7 +20913,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 115.49,
-          "last_price": 115.32
+          "last_price": 116.08
         },
         {
           "ticker": "127103",
@@ -18141,7 +20922,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 112.2,
-          "last_price": 112.9
+          "last_price": 112.32
         },
         {
           "ticker": "113700",
@@ -18150,7 +20931,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 116.02,
-          "last_price": 116.08
+          "last_price": 116.88
         },
         {
           "ticker": "127049",
@@ -18168,7 +20949,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 106.91,
-          "last_price": 107.25
+          "last_price": 107.15
         },
         {
           "ticker": "127098",
@@ -18177,7 +20958,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 114.9,
-          "last_price": 115.2
+          "last_price": 115.93
         },
         {
           "ticker": "123142",
@@ -18186,7 +20967,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 116.35,
-          "last_price": 117.32
+          "last_price": 115.63
         },
         {
           "ticker": "118039",
@@ -18195,7 +20976,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 117.69,
-          "last_price": 118.32
+          "last_price": 118.98
         },
         {
           "ticker": "113679",
@@ -18204,7 +20985,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 122.45,
-          "last_price": 121.88
+          "last_price": 121.35
         },
         {
           "ticker": "118022",
@@ -18213,7 +20994,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 109.09,
-          "last_price": 109.55
+          "last_price": 109.6
         },
         {
           "ticker": "110093",
@@ -18222,7 +21003,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 107.99,
-          "last_price": 108.44
+          "last_price": 109.65
         },
         {
           "ticker": "113648",
@@ -18231,7 +21012,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 108.48,
-          "last_price": 108.48
+          "last_price": 106.95
         },
         {
           "ticker": "113692",
@@ -18240,7 +21021,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 121.44,
-          "last_price": 121.64
+          "last_price": 122.3
         },
         {
           "ticker": "118010",
@@ -18249,7 +21030,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 121.06,
-          "last_price": 121.33
+          "last_price": 119.08
         },
         {
           "ticker": "111018",
@@ -18258,7 +21039,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 117.7,
-          "last_price": 118.01
+          "last_price": 117.51
         },
         {
           "ticker": "118015",
@@ -18267,7 +21048,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 120.61,
-          "last_price": 120.79
+          "last_price": 120.34
         },
         {
           "ticker": "110087",
@@ -18276,7 +21057,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 108.12,
-          "last_price": 109.05
+          "last_price": 108.65
         },
         {
           "ticker": "118024",
@@ -18294,7 +21075,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 112.71,
-          "last_price": 113.19
+          "last_price": 112.96
         },
         {
           "ticker": "127068",
@@ -18303,7 +21084,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 105.32,
-          "last_price": 105.53
+          "last_price": 105.94
         },
         {
           "ticker": "113633",
@@ -18312,7 +21093,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 109.53,
-          "last_price": 109.68
+          "last_price": 109.2
         },
         {
           "ticker": "123144",
@@ -18321,7 +21102,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 113.55,
-          "last_price": 114.5
+          "last_price": 114.42
         },
         {
           "ticker": "111009",
@@ -18330,7 +21111,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 108.55,
-          "last_price": 109.0
+          "last_price": 108.9
         },
         {
           "ticker": "123172",
@@ -18339,7 +21120,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 119.18,
-          "last_price": 119.9
+          "last_price": 119.84
         },
         {
           "ticker": "123288",
@@ -18348,7 +21129,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 123.64,
-          "last_price": 124.15
+          "last_price": 125.81
         },
         {
           "ticker": "123252",
@@ -18357,7 +21138,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 119.53,
-          "last_price": 119.5
+          "last_price": 119.31
         },
         {
           "ticker": "127044",
@@ -18375,7 +21156,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 127.1,
-          "last_price": 127.64
+          "last_price": 126.53
         },
         {
           "ticker": "123262",
@@ -18384,7 +21165,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 128.77,
-          "last_price": 127.7
+          "last_price": 125.89
         },
         {
           "ticker": "113694",
@@ -18393,7 +21174,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 121.0,
-          "last_price": 121.78
+          "last_price": 121.53
         },
         {
           "ticker": "123155",
@@ -18402,7 +21183,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 118.87,
-          "last_price": 119.6
+          "last_price": 119.95
         },
         {
           "ticker": "127114",
@@ -18411,7 +21192,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 118.41,
-          "last_price": 118.5
+          "last_price": 118.3
         },
         {
           "ticker": "113059",
@@ -18420,7 +21201,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 109.3,
-          "last_price": 109.72
+          "last_price": 108.95
         },
         {
           "ticker": "123193",
@@ -18429,7 +21210,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 125.64,
-          "last_price": 127.33
+          "last_price": 126.47
         },
         {
           "ticker": "123265",
@@ -18438,7 +21219,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 123.84,
-          "last_price": 124.02
+          "last_price": 125.64
         },
         {
           "ticker": "118067",
@@ -18447,7 +21228,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 124.21,
-          "last_price": 124.75
+          "last_price": 124.84
         },
         {
           "ticker": "127038",
@@ -18465,7 +21246,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 109.48,
-          "last_price": 109.41
+          "last_price": 109.36
         },
         {
           "ticker": "113666",
@@ -18474,7 +21255,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 116.85,
-          "last_price": 117.37
+          "last_price": 116.5
         },
         {
           "ticker": "118073",
@@ -18483,7 +21264,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 129.08,
-          "last_price": 129.16
+          "last_price": 130.07
         },
         {
           "ticker": "113670",
@@ -18492,7 +21273,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 113.81,
-          "last_price": 114.51
+          "last_price": 114.4
         },
         {
           "ticker": "123171",
@@ -18501,7 +21282,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 119.78,
-          "last_price": 120.7
+          "last_price": 120.93
         },
         {
           "ticker": "113656",
@@ -18510,7 +21291,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 116.08,
-          "last_price": 116.3
+          "last_price": 116.6
         },
         {
           "ticker": "118037",
@@ -18519,7 +21300,7 @@
           "weight": 0.016393,
           "entry_date": "2026-12-02",
           "entry_price": 120.66,
-          "last_price": 121.41
+          "last_price": 121.23
         }
       ],
       "history": [
@@ -18561,6 +21342,13 @@
         {
           "date": "2026-12-02",
           "nav_net": 0.9975,
+          "holdings_count": 61,
+          "delisted_exits": 0,
+          "rebalanced": 0
+        },
+        {
+          "date": "2026-12-03",
+          "nav_net": 0.9965,
           "holdings_count": 61,
           "delisted_exits": 0,
           "rebalanced": 0
@@ -18571,413 +21359,413 @@
     "aa_minus": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 0.9956,
-      "last_rebal_date": "2026-11-26",
+      "nav_net": 0.9932,
+      "last_rebal_date": "2026-12-03",
       "holdings": [
         {
           "ticker": "127089",
           "name": "晶澳转债",
           "rating": "AA+",
           "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 92.2,
-          "last_price": 97.0
-        },
-        {
-          "ticker": "110095",
-          "name": "双良转债",
-          "rating": "AA-",
-          "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 97.53,
-          "last_price": 104.85
+          "entry_date": "2026-12-03",
+          "entry_price": 96.98,
+          "last_price": 96.98
         },
         {
           "ticker": "118031",
           "name": "天23转债",
           "rating": "AA",
           "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 97.12,
-          "last_price": 99.53
+          "entry_date": "2026-12-03",
+          "entry_price": 99.27,
+          "last_price": 99.27
         },
         {
           "ticker": "123264",
           "name": "双乐转债",
           "rating": "AA-",
           "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 110.19,
-          "last_price": 113.9
+          "entry_date": "2026-12-03",
+          "entry_price": 113.21,
+          "last_price": 113.21
         },
         {
-          "ticker": "110100",
-          "name": "龙建转债",
-          "rating": "AA",
-          "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 112.37,
-          "last_price": 117.18
-        },
-        {
-          "ticker": "118066",
-          "name": "统联转债",
+          "ticker": "110095",
+          "name": "双良转债",
           "rating": "AA-",
           "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 113.58,
-          "last_price": 118.09
-        },
-        {
-          "ticker": "123216",
-          "name": "科顺转债",
-          "rating": "AA-",
-          "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 105.88,
-          "last_price": 110.23
-        },
-        {
-          "ticker": "118042",
-          "name": "奥维转债",
-          "rating": "AA-",
-          "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 113.99,
-          "last_price": 118.75
-        },
-        {
-          "ticker": "123262",
-          "name": "神宇转债",
-          "rating": "AA-",
-          "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 116.28,
-          "last_price": 127.7
+          "entry_date": "2026-12-03",
+          "entry_price": 103.66,
+          "last_price": 103.66
         },
         {
           "ticker": "110085",
           "name": "通22转债",
           "rating": "AAA",
           "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 98.25,
-          "last_price": 98.99
+          "entry_date": "2026-12-03",
+          "entry_price": 98.54,
+          "last_price": 98.54
         },
         {
-          "ticker": "127103",
-          "name": "东南转债",
+          "ticker": "110100",
+          "name": "龙建转债",
           "rating": "AA",
           "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 107.69,
-          "last_price": 112.9
+          "entry_date": "2026-12-03",
+          "entry_price": 116.72,
+          "last_price": 116.72
         },
         {
-          "ticker": "113700",
-          "name": "海天转债",
-          "rating": "AA",
-          "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 111.91,
-          "last_price": 116.08
-        },
-        {
-          "ticker": "113679",
-          "name": "芯能转债",
+          "ticker": "118066",
+          "name": "统联转债",
           "rating": "AA-",
           "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 115.58,
-          "last_price": 121.88
+          "entry_date": "2026-12-03",
+          "entry_price": 118.17,
+          "last_price": 118.17
         },
         {
-          "ticker": "113648",
-          "name": "巨星转债",
+          "ticker": "118042",
+          "name": "奥维转债",
           "rating": "AA-",
           "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 103.52,
-          "last_price": 108.48
+          "entry_date": "2026-12-03",
+          "entry_price": 118.68,
+          "last_price": 118.68
         },
         {
-          "ticker": "118065",
-          "name": "艾为转债",
-          "rating": "AA+",
+          "ticker": "123216",
+          "name": "科顺转债",
+          "rating": "AA-",
           "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 119.81,
-          "last_price": 136.48
+          "entry_date": "2026-12-03",
+          "entry_price": 111.0,
+          "last_price": 111.0
         },
         {
           "ticker": "118068",
           "name": "迪威转债",
           "rating": "AA-",
           "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 113.1,
-          "last_price": 115.32
+          "entry_date": "2026-12-03",
+          "entry_price": 116.08,
+          "last_price": 116.08
         },
         {
-          "ticker": "123193",
-          "name": "海能转债",
+          "ticker": "127103",
+          "name": "东南转债",
+          "rating": "AA",
+          "weight": 0.022222,
+          "entry_date": "2026-12-03",
+          "entry_price": 112.32,
+          "last_price": 112.32
+        },
+        {
+          "ticker": "113648",
+          "name": "巨星转债",
           "rating": "AA-",
           "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 115.29,
-          "last_price": 127.33
+          "entry_date": "2026-12-03",
+          "entry_price": 106.95,
+          "last_price": 106.95
         },
         {
-          "ticker": "118034",
-          "name": "晶能转债",
-          "rating": "AA+",
-          "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 104.19,
-          "last_price": 107.25
-        },
-        {
-          "ticker": "118060",
-          "name": "瑞可转债",
+          "ticker": "113679",
+          "name": "芯能转债",
           "rating": "AA-",
           "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 120.81,
-          "last_price": 136.14
-        },
-        {
-          "ticker": "123172",
-          "name": "漱玉转债",
-          "rating": "AA-",
-          "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 114.79,
-          "last_price": 119.9
-        },
-        {
-          "ticker": "123288",
-          "name": "隆新转债",
-          "rating": "AA",
-          "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 117.93,
-          "last_price": 124.15
-        },
-        {
-          "ticker": "113692",
-          "name": "保隆转债",
-          "rating": "AA",
-          "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 117.28,
-          "last_price": 121.64
-        },
-        {
-          "ticker": "118024",
-          "name": "冠宇转债",
-          "rating": "AA",
-          "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 113.82,
-          "last_price": 119.33
-        },
-        {
-          "ticker": "127112",
-          "name": "尚太转债",
-          "rating": "AA+",
-          "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 120.18,
-          "last_price": 127.64
-        },
-        {
-          "ticker": "118073",
-          "name": "赛斯转债",
-          "rating": "AA",
-          "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 119.63,
-          "last_price": 129.16
+          "entry_date": "2026-12-03",
+          "entry_price": 121.35,
+          "last_price": 121.35
         },
         {
           "ticker": "110093",
           "name": "神马转债",
           "rating": "AAA",
           "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 106.05,
-          "last_price": 108.44
-        },
-        {
-          "ticker": "113693",
-          "name": "志邦转债",
-          "rating": "AA",
-          "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 109.4,
-          "last_price": 113.19
+          "entry_date": "2026-12-03",
+          "entry_price": 109.65,
+          "last_price": 109.65
         },
         {
           "ticker": "127049",
           "name": "希望转2",
           "rating": "AAA",
           "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 102.67,
+          "entry_date": "2026-12-03",
+          "entry_price": 103.16,
           "last_price": 103.16
         },
         {
-          "ticker": "123271",
-          "name": "通合转债",
+          "ticker": "118034",
+          "name": "晶能转债",
+          "rating": "AA+",
+          "weight": 0.022222,
+          "entry_date": "2026-12-03",
+          "entry_price": 107.15,
+          "last_price": 107.15
+        },
+        {
+          "ticker": "113700",
+          "name": "海天转债",
           "rating": "AA",
           "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 123.5,
-          "last_price": 132.4
+          "entry_date": "2026-12-03",
+          "entry_price": 116.88,
+          "last_price": 116.88
         },
         {
           "ticker": "111018",
           "name": "华康转债",
           "rating": "AA-",
           "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 115.79,
-          "last_price": 118.01
-        },
-        {
-          "ticker": "123252",
-          "name": "银邦转债",
-          "rating": "AA-",
-          "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 114.2,
-          "last_price": 119.5
-        },
-        {
-          "ticker": "111025",
-          "name": "圣泉转债",
-          "rating": "AA+",
-          "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 122.16,
-          "last_price": 131.92
-        },
-        {
-          "ticker": "127068",
-          "name": "顺博转债",
-          "rating": "AA-",
-          "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 102.32,
-          "last_price": 105.53
-        },
-        {
-          "ticker": "110087",
-          "name": "天业转债",
-          "rating": "AA+",
-          "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 107.83,
-          "last_price": 109.05
-        },
-        {
-          "ticker": "111009",
-          "name": "盛泰转债",
-          "rating": "AA",
-          "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 107.67,
-          "last_price": 109.0
+          "entry_date": "2026-12-03",
+          "entry_price": 117.51,
+          "last_price": 117.51
         },
         {
           "ticker": "118022",
           "name": "锂科转债",
           "rating": "AA",
           "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 108.64,
-          "last_price": 109.55
+          "entry_date": "2026-12-03",
+          "entry_price": 109.6,
+          "last_price": 109.6
         },
         {
-          "ticker": "113703",
-          "name": "翔26转债",
+          "ticker": "123262",
+          "name": "神宇转债",
           "rating": "AA-",
           "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 123.98,
-          "last_price": 129.82
+          "entry_date": "2026-12-03",
+          "entry_price": 125.89,
+          "last_price": 125.89
         },
         {
-          "ticker": "118063",
-          "name": "金05转债",
+          "ticker": "113633",
+          "name": "科沃转债",
+          "rating": "AA",
+          "weight": 0.022222,
+          "entry_date": "2026-12-03",
+          "entry_price": 109.2,
+          "last_price": 109.2
+        },
+        {
+          "ticker": "113693",
+          "name": "志邦转债",
+          "rating": "AA",
+          "weight": 0.022222,
+          "entry_date": "2026-12-03",
+          "entry_price": 112.96,
+          "last_price": 112.96
+        },
+        {
+          "ticker": "113692",
+          "name": "保隆转债",
+          "rating": "AA",
+          "weight": 0.022222,
+          "entry_date": "2026-12-03",
+          "entry_price": 122.3,
+          "last_price": 122.3
+        },
+        {
+          "ticker": "127068",
+          "name": "顺博转债",
+          "rating": "AA-",
+          "weight": 0.022222,
+          "entry_date": "2026-12-03",
+          "entry_price": 105.94,
+          "last_price": 105.94
+        },
+        {
+          "ticker": "110087",
+          "name": "天业转债",
           "rating": "AA+",
           "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 124.24,
-          "last_price": 130.62
+          "entry_date": "2026-12-03",
+          "entry_price": 108.65,
+          "last_price": 108.65
+        },
+        {
+          "ticker": "118024",
+          "name": "冠宇转债",
+          "rating": "AA",
+          "weight": 0.022222,
+          "entry_date": "2026-12-03",
+          "entry_price": 119.33,
+          "last_price": 119.33
+        },
+        {
+          "ticker": "111009",
+          "name": "盛泰转债",
+          "rating": "AA",
+          "weight": 0.022222,
+          "entry_date": "2026-12-03",
+          "entry_price": 108.9,
+          "last_price": 108.9
+        },
+        {
+          "ticker": "123172",
+          "name": "漱玉转债",
+          "rating": "AA-",
+          "weight": 0.022222,
+          "entry_date": "2026-12-03",
+          "entry_price": 119.84,
+          "last_price": 119.84
+        },
+        {
+          "ticker": "123252",
+          "name": "银邦转债",
+          "rating": "AA-",
+          "weight": 0.022222,
+          "entry_date": "2026-12-03",
+          "entry_price": 119.31,
+          "last_price": 119.31
+        },
+        {
+          "ticker": "127112",
+          "name": "尚太转债",
+          "rating": "AA+",
+          "weight": 0.022222,
+          "entry_date": "2026-12-03",
+          "entry_price": 126.53,
+          "last_price": 126.53
         },
         {
           "ticker": "127044",
           "name": "蒙娜转债",
           "rating": "AA-",
           "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 110.15,
+          "entry_date": "2026-12-03",
+          "entry_price": 110.8,
           "last_price": 110.8
+        },
+        {
+          "ticker": "113059",
+          "name": "福莱转债",
+          "rating": "AA",
+          "weight": 0.022222,
+          "entry_date": "2026-12-03",
+          "entry_price": 108.95,
+          "last_price": 108.95
         },
         {
           "ticker": "127114",
           "name": "宜化转债",
           "rating": "AA+",
           "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 116.4,
-          "last_price": 118.5
+          "entry_date": "2026-12-03",
+          "entry_price": 118.3,
+          "last_price": 118.3
+        },
+        {
+          "ticker": "123288",
+          "name": "隆新转债",
+          "rating": "AA",
+          "weight": 0.022222,
+          "entry_date": "2026-12-03",
+          "entry_price": 125.81,
+          "last_price": 125.81
         },
         {
           "ticker": "113666",
           "name": "爱玛转债",
           "rating": "AA",
           "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 113.72,
-          "last_price": 117.37
+          "entry_date": "2026-12-03",
+          "entry_price": 116.5,
+          "last_price": 116.5
         },
         {
-          "ticker": "123194",
-          "name": "百洋转债",
-          "rating": "AA-",
-          "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 123.5,
-          "last_price": 136.36
-        },
-        {
-          "ticker": "113709",
-          "name": "振26转债",
-          "rating": "AA",
-          "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 127.29,
-          "last_price": 141.71
-        },
-        {
-          "ticker": "127105",
-          "name": "龙星转债",
-          "rating": "AA-",
-          "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 116.33,
-          "last_price": 119.8
-        },
-        {
-          "ticker": "118070",
-          "name": "南芯转债",
+          "ticker": "127038",
+          "name": "国微转债",
           "rating": "AA+",
           "weight": 0.022222,
-          "entry_date": "2026-11-26",
-          "entry_price": 124.62,
-          "last_price": 131.97
+          "entry_date": "2026-12-03",
+          "entry_price": 109.44,
+          "last_price": 109.44
+        },
+        {
+          "ticker": "113048",
+          "name": "晶科转债",
+          "rating": "AA",
+          "weight": 0.022222,
+          "entry_date": "2026-12-03",
+          "entry_price": 109.36,
+          "last_price": 109.36
+        },
+        {
+          "ticker": "123193",
+          "name": "海能转债",
+          "rating": "AA-",
+          "weight": 0.022222,
+          "entry_date": "2026-12-03",
+          "entry_price": 126.47,
+          "last_price": 126.47
+        },
+        {
+          "ticker": "123271",
+          "name": "通合转债",
+          "rating": "AA",
+          "weight": 0.022222,
+          "entry_date": "2026-12-03",
+          "entry_price": 131.3,
+          "last_price": 131.3
+        },
+        {
+          "ticker": "113670",
+          "name": "金23转债",
+          "rating": "AA",
+          "weight": 0.022222,
+          "entry_date": "2026-12-03",
+          "entry_price": 114.4,
+          "last_price": 114.4
+        },
+        {
+          "ticker": "113703",
+          "name": "翔26转债",
+          "rating": "AA-",
+          "weight": 0.022222,
+          "entry_date": "2026-12-03",
+          "entry_price": 129.63,
+          "last_price": 129.63
+        },
+        {
+          "ticker": "118073",
+          "name": "赛斯转债",
+          "rating": "AA",
+          "weight": 0.022222,
+          "entry_date": "2026-12-03",
+          "entry_price": 130.07,
+          "last_price": 130.07
+        },
+        {
+          "ticker": "113671",
+          "name": "武进转债",
+          "rating": "AA",
+          "weight": 0.022222,
+          "entry_date": "2026-12-03",
+          "entry_price": 114.8,
+          "last_price": 114.8
+        },
+        {
+          "ticker": "123117",
+          "name": "健帆转债",
+          "rating": "AA",
+          "weight": 0.022222,
+          "entry_date": "2026-12-03",
+          "entry_price": 109.46,
+          "last_price": 109.46
+        },
+        {
+          "ticker": "127083",
+          "name": "山路转债",
+          "rating": "AAA",
+          "weight": 0.022222,
+          "entry_date": "2026-12-03",
+          "entry_price": 116.26,
+          "last_price": 116.26
         }
       ],
       "history": [
@@ -19022,6 +21810,13 @@
           "holdings_count": 45,
           "delisted_exits": 0,
           "rebalanced": 0
+        },
+        {
+          "date": "2026-12-03",
+          "nav_net": 0.9932,
+          "holdings_count": 45,
+          "delisted_exits": 0,
+          "rebalanced": 1
         }
       ],
       "frozen_since": "2026-11-26"
@@ -19029,251 +21824,260 @@
     "aa": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 0.996,
-      "last_rebal_date": "2026-11-26",
+      "nav_net": 0.9947,
+      "last_rebal_date": "2026-12-03",
       "holdings": [
         {
           "ticker": "127089",
           "name": "晶澳转债",
           "rating": "AA+",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 92.2,
-          "last_price": 97.0
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 96.98,
+          "last_price": 96.98
         },
         {
           "ticker": "118031",
           "name": "天23转债",
           "rating": "AA",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 97.12,
-          "last_price": 99.53
-        },
-        {
-          "ticker": "110100",
-          "name": "龙建转债",
-          "rating": "AA",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 112.37,
-          "last_price": 117.18
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 99.27,
+          "last_price": 99.27
         },
         {
           "ticker": "110085",
           "name": "通22转债",
           "rating": "AAA",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 98.25,
-          "last_price": 98.99
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 98.54,
+          "last_price": 98.54
+        },
+        {
+          "ticker": "110100",
+          "name": "龙建转债",
+          "rating": "AA",
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 116.72,
+          "last_price": 116.72
         },
         {
           "ticker": "127103",
           "name": "东南转债",
           "rating": "AA",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 107.69,
-          "last_price": 112.9
-        },
-        {
-          "ticker": "113700",
-          "name": "海天转债",
-          "rating": "AA",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 111.91,
-          "last_price": 116.08
-        },
-        {
-          "ticker": "118065",
-          "name": "艾为转债",
-          "rating": "AA+",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 119.81,
-          "last_price": 136.48
-        },
-        {
-          "ticker": "118034",
-          "name": "晶能转债",
-          "rating": "AA+",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 104.19,
-          "last_price": 107.25
-        },
-        {
-          "ticker": "123288",
-          "name": "隆新转债",
-          "rating": "AA",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 117.93,
-          "last_price": 124.15
-        },
-        {
-          "ticker": "113692",
-          "name": "保隆转债",
-          "rating": "AA",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 117.28,
-          "last_price": 121.64
-        },
-        {
-          "ticker": "118024",
-          "name": "冠宇转债",
-          "rating": "AA",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 113.82,
-          "last_price": 119.33
-        },
-        {
-          "ticker": "127112",
-          "name": "尚太转债",
-          "rating": "AA+",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 120.18,
-          "last_price": 127.64
-        },
-        {
-          "ticker": "118073",
-          "name": "赛斯转债",
-          "rating": "AA",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 119.63,
-          "last_price": 129.16
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 112.32,
+          "last_price": 112.32
         },
         {
           "ticker": "110093",
           "name": "神马转债",
           "rating": "AAA",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 106.05,
-          "last_price": 108.44
-        },
-        {
-          "ticker": "113693",
-          "name": "志邦转债",
-          "rating": "AA",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 109.4,
-          "last_price": 113.19
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 109.65,
+          "last_price": 109.65
         },
         {
           "ticker": "127049",
           "name": "希望转2",
           "rating": "AAA",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 102.67,
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 103.16,
           "last_price": 103.16
         },
         {
-          "ticker": "123271",
-          "name": "通合转债",
-          "rating": "AA",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 123.5,
-          "last_price": 132.4
-        },
-        {
-          "ticker": "111025",
-          "name": "圣泉转债",
+          "ticker": "118034",
+          "name": "晶能转债",
           "rating": "AA+",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 122.16,
-          "last_price": 131.92
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 107.15,
+          "last_price": 107.15
         },
         {
-          "ticker": "110087",
-          "name": "天业转债",
-          "rating": "AA+",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 107.83,
-          "last_price": 109.05
-        },
-        {
-          "ticker": "111009",
-          "name": "盛泰转债",
+          "ticker": "113700",
+          "name": "海天转债",
           "rating": "AA",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 107.67,
-          "last_price": 109.0
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 116.88,
+          "last_price": 116.88
         },
         {
           "ticker": "118022",
           "name": "锂科转债",
           "rating": "AA",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 108.64,
-          "last_price": 109.55
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 109.6,
+          "last_price": 109.6
         },
         {
-          "ticker": "118063",
-          "name": "金05转债",
+          "ticker": "113633",
+          "name": "科沃转债",
+          "rating": "AA",
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 109.2,
+          "last_price": 109.2
+        },
+        {
+          "ticker": "113693",
+          "name": "志邦转债",
+          "rating": "AA",
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 112.96,
+          "last_price": 112.96
+        },
+        {
+          "ticker": "113692",
+          "name": "保隆转债",
+          "rating": "AA",
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 122.3,
+          "last_price": 122.3
+        },
+        {
+          "ticker": "110087",
+          "name": "天业转债",
           "rating": "AA+",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 124.24,
-          "last_price": 130.62
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 108.65,
+          "last_price": 108.65
+        },
+        {
+          "ticker": "118024",
+          "name": "冠宇转债",
+          "rating": "AA",
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 119.33,
+          "last_price": 119.33
+        },
+        {
+          "ticker": "111009",
+          "name": "盛泰转债",
+          "rating": "AA",
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 108.9,
+          "last_price": 108.9
+        },
+        {
+          "ticker": "127112",
+          "name": "尚太转债",
+          "rating": "AA+",
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 126.53,
+          "last_price": 126.53
+        },
+        {
+          "ticker": "113059",
+          "name": "福莱转债",
+          "rating": "AA",
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 108.95,
+          "last_price": 108.95
         },
         {
           "ticker": "127114",
           "name": "宜化转债",
           "rating": "AA+",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 116.4,
-          "last_price": 118.5
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 118.3,
+          "last_price": 118.3
+        },
+        {
+          "ticker": "123288",
+          "name": "隆新转债",
+          "rating": "AA",
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 125.81,
+          "last_price": 125.81
         },
         {
           "ticker": "113666",
           "name": "爱玛转债",
           "rating": "AA",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 113.72,
-          "last_price": 117.37
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 116.5,
+          "last_price": 116.5
         },
         {
-          "ticker": "113709",
-          "name": "振26转债",
+          "ticker": "127038",
+          "name": "国微转债",
+          "rating": "AA+",
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 109.44,
+          "last_price": 109.44
+        },
+        {
+          "ticker": "113048",
+          "name": "晶科转债",
           "rating": "AA",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 127.29,
-          "last_price": 141.71
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 109.36,
+          "last_price": 109.36
         },
         {
-          "ticker": "118070",
-          "name": "南芯转债",
-          "rating": "AA+",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 124.62,
-          "last_price": 131.97
+          "ticker": "123271",
+          "name": "通合转债",
+          "rating": "AA",
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 131.3,
+          "last_price": 131.3
         },
         {
-          "ticker": "110102",
-          "name": "江农转债",
-          "rating": "AA+",
-          "weight": 0.037037,
-          "entry_date": "2026-11-26",
-          "entry_price": 119.79,
-          "last_price": 125.24
+          "ticker": "113670",
+          "name": "金23转债",
+          "rating": "AA",
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 114.4,
+          "last_price": 114.4
+        },
+        {
+          "ticker": "118073",
+          "name": "赛斯转债",
+          "rating": "AA",
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 130.07,
+          "last_price": 130.07
+        },
+        {
+          "ticker": "113671",
+          "name": "武进转债",
+          "rating": "AA",
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 114.8,
+          "last_price": 114.8
+        },
+        {
+          "ticker": "123117",
+          "name": "健帆转债",
+          "rating": "AA",
+          "weight": 0.035714,
+          "entry_date": "2026-12-03",
+          "entry_price": 109.46,
+          "last_price": 109.46
         }
       ],
       "history": [
@@ -19318,6 +22122,13 @@
           "holdings_count": 27,
           "delisted_exits": 0,
           "rebalanced": 0
+        },
+        {
+          "date": "2026-12-03",
+          "nav_net": 0.9947,
+          "holdings_count": 28,
+          "delisted_exits": 0,
+          "rebalanced": 1
         }
       ],
       "frozen_since": "2026-11-26"
