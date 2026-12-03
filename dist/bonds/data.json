@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-03 17:13:44 CST",
+  "updated_at": "2026-12-03 18:15:50 CST",
   "date": "2026-12-03",
   "session": {
     "market_date": "2026-12-03",
     "today_cst": "2026-12-03",
-    "updated_at": "2026-12-03 17:13:44 CST",
+    "updated_at": "2026-12-03 18:15:50 CST",
     "phase": "EOD_CONFIRMED",
     "trade_dates_tail": [
       "2026-11-27",
@@ -120953,7 +120953,7 @@
     "session": {
       "market_date": "2026-12-03",
       "today_cst": "2026-12-03",
-      "updated_at": "2026-12-03 17:13:44 CST",
+      "updated_at": "2026-12-03 18:15:50 CST",
       "phase": "EOD_CONFIRMED",
       "trade_dates_tail": [
         "2026-11-27",
@@ -135038,7 +135038,7 @@
     "portfolio": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 0.9965,
+      "nav_net": 0.9975,
       "last_rebal_date": "2026-12-02",
       "holdings": [
         {
@@ -135636,7 +135636,7 @@
         },
         {
           "date": "2026-12-03",
-          "nav_net": 0.9965,
+          "nav_net": 0.9975,
           "holdings_count": 61,
           "delisted_exits": 0,
           "rebalanced": 0
@@ -135648,7 +135648,7 @@
       "all": {
         "rebalance_freq_days": 5,
         "one_way_cost": 0.001,
-        "nav_net": 0.9965,
+        "nav_net": 0.9975,
         "last_rebal_date": "2026-12-02",
         "holdings": [
           {
@@ -136246,7 +136246,7 @@
           },
           {
             "date": "2026-12-03",
-            "nav_net": 0.9965,
+            "nav_net": 0.9975,
             "holdings_count": 61,
             "delisted_exits": 0,
             "rebalanced": 0
@@ -136257,7 +136257,7 @@
       "aa_minus": {
         "rebalance_freq_days": 5,
         "one_way_cost": 0.001,
-        "nav_net": 0.9932,
+        "nav_net": 0.9956,
         "last_rebal_date": "2026-12-03",
         "holdings": [
           {
@@ -136711,10 +136711,10 @@
           },
           {
             "date": "2026-12-03",
-            "nav_net": 0.9932,
+            "nav_net": 0.9956,
             "holdings_count": 45,
             "delisted_exits": 0,
-            "rebalanced": 1
+            "rebalanced": 0
           }
         ],
         "frozen_since": "2026-11-26"
@@ -136722,7 +136722,7 @@
       "aa": {
         "rebalance_freq_days": 5,
         "one_way_cost": 0.001,
-        "nav_net": 0.9947,
+        "nav_net": 0.996,
         "last_rebal_date": "2026-12-03",
         "holdings": [
           {
@@ -137023,10 +137023,10 @@
           },
           {
             "date": "2026-12-03",
-            "nav_net": 0.9947,
+            "nav_net": 0.996,
             "holdings_count": 28,
             "delisted_exits": 0,
-            "rebalanced": 1
+            "rebalanced": 0
           }
         ],
         "frozen_since": "2026-11-26"
@@ -137034,7 +137034,7 @@
       "aa_plus": {
         "rebalance_freq_days": 5,
         "one_way_cost": 0.001,
-        "nav_net": 0.9898,
+        "nav_net": 0.9919,
         "last_rebal_date": "2026-12-03",
         "holdings": [
           {
@@ -137182,10 +137182,10 @@
           },
           {
             "date": "2026-12-03",
-            "nav_net": 0.9898,
+            "nav_net": 0.9919,
             "holdings_count": 11,
             "delisted_exits": 0,
-            "rebalanced": 1
+            "rebalanced": 0
           }
         ],
         "frozen_since": "2026-11-26"
@@ -137193,7 +137193,7 @@
       "aaa": {
         "rebalance_freq_days": 5,
         "one_way_cost": 0.001,
-        "nav_net": 0.9932,
+        "nav_net": 0.9943,
         "last_rebal_date": "2026-12-03",
         "holdings": [
           {
@@ -137287,10 +137287,10 @@
           },
           {
             "date": "2026-12-03",
-            "nav_net": 0.9932,
+            "nav_net": 0.9943,
             "holdings_count": 5,
             "delisted_exits": 0,
-            "rebalanced": 1
+            "rebalanced": 0
           }
         ],
         "frozen_since": "2026-11-26"
