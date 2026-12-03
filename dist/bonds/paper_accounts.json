@@ -3,14 +3,10 @@
   "data_status": "OK",
   "session": {
     "market_date": "2026-12-02",
-    "today_cst": "2026-12-02",
-    "updated_at": "2026-12-02 16:13:39 CST",
+    "today_cst": "2026-12-03",
+    "updated_at": "2026-12-03 08:21:04 CST",
     "phase": "EOD_CONFIRMED",
     "trade_dates_tail": [
-      "2026-11-26",
-      "2026-11-27",
-      "2026-11-30",
-      "2026-12-01",
       "2026-12-02"
     ]
   },
@@ -18,7 +14,7 @@
     "med_price": 125.69,
     "med_prem": 64.14,
     "comp_pct": 85.8,
-    "under_pct": 50.4
+    "under_pct": 50.0
   },
   "execution_rules": {
     "initial_capital": 100000.0,
