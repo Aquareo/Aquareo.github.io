@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-07T03:17:11.686865+08:00",
+  "checkedAt": "2026-12-07T16:08:00.367594+08:00",
   "sources": [
     {
       "id": "csrc",
       "name": "证监会",
       "status": "ok",
-      "matched": 4,
-      "dated": 3,
-      "checkedAt": "2026-12-07T03:17:11.686865+08:00"
+      "matched": 5,
+      "dated": 4,
+      "checkedAt": "2026-12-07T16:08:00.367594+08:00"
     },
     {
       "id": "sse",
@@ -16,7 +16,7 @@
       "status": "ok",
       "matched": 1,
       "dated": 1,
-      "checkedAt": "2026-12-07T03:17:11.686865+08:00"
+      "checkedAt": "2026-12-07T16:08:00.367594+08:00"
     },
     {
       "id": "mof",
@@ -24,7 +24,7 @@
       "status": "no_matches",
       "matched": 0,
       "dated": 0,
-      "checkedAt": "2026-12-07T03:17:11.686865+08:00"
+      "checkedAt": "2026-12-07T16:08:00.367594+08:00"
     },
     {
       "id": "pbc",
@@ -32,7 +32,7 @@
       "status": "ok",
       "matched": 11,
       "dated": 5,
-      "checkedAt": "2026-12-07T03:17:11.686865+08:00"
+      "checkedAt": "2026-12-07T16:08:00.367594+08:00"
     },
     {
       "id": "gov",
@@ -40,10 +40,20 @@
       "status": "no_matches",
       "matched": 0,
       "dated": 0,
-      "checkedAt": "2026-12-07T03:17:11.686865+08:00"
+      "checkedAt": "2026-12-07T16:08:00.367594+08:00"
     }
   ],
   "items": [
+    {
+      "title": "山东证监局联合北交所举办资本市场服务周山东行系列活动",
+      "url": "https://www.csrc.gov.cn/shandong/c100809/c7675624/content.shtml",
+      "date": "2026-12-07",
+      "source": "证监会",
+      "category": "资本市场",
+      "stage": "unreviewed",
+      "direction": "unknown",
+      "detectedAt": "2026-12-07T16:08:00.367594+08:00"
+    },
     {
       "title": "2026年10月吉林辖区资本市场概况",
       "url": "https://www.csrc.gov.cn/jilin/c100505/c7674564/content.shtml",
