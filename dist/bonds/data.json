@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-07 19:27:04 CST",
+  "updated_at": "2026-12-08 04:54:07 CST",
   "date": "2026-12-07",
   "session": {
     "market_date": "2026-12-07",
-    "today_cst": "2026-12-07",
-    "updated_at": "2026-12-07 19:27:04 CST",
+    "today_cst": "2026-12-08",
+    "updated_at": "2026-12-08 04:54:07 CST",
     "phase": "EOD_CONFIRMED",
     "trade_dates_tail": [
       "2026-12-01",
@@ -120952,8 +120952,8 @@
     "data_status": "OK",
     "session": {
       "market_date": "2026-12-07",
-      "today_cst": "2026-12-07",
-      "updated_at": "2026-12-07 19:27:04 CST",
+      "today_cst": "2026-12-08",
+      "updated_at": "2026-12-08 04:54:07 CST",
       "phase": "EOD_CONFIRMED",
       "trade_dates_tail": [
         "2026-12-01",
@@ -135230,7 +135230,7 @@
     "portfolio": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 0.9944,
+      "nav_net": 0.9975,
       "last_rebal_date": "2026-12-02",
       "holdings": [
         {
@@ -135842,7 +135842,7 @@
         },
         {
           "date": "2026-12-07",
-          "nav_net": 0.9944,
+          "nav_net": 0.9975,
           "holdings_count": 61,
           "delisted_exits": 0,
           "rebalanced": 0
@@ -135854,7 +135854,7 @@
       "all": {
         "rebalance_freq_days": 5,
         "one_way_cost": 0.001,
-        "nav_net": 0.9944,
+        "nav_net": 0.9975,
         "last_rebal_date": "2026-12-02",
         "holdings": [
           {
@@ -136466,7 +136466,7 @@
           },
           {
             "date": "2026-12-07",
-            "nav_net": 0.9944,
+            "nav_net": 0.9975,
             "holdings_count": 61,
             "delisted_exits": 0,
             "rebalanced": 0
@@ -136477,7 +136477,7 @@
       "aa_minus": {
         "rebalance_freq_days": 5,
         "one_way_cost": 0.001,
-        "nav_net": 0.9938,
+        "nav_net": 0.9956,
         "last_rebal_date": "2026-12-03",
         "holdings": [
           {
@@ -136945,7 +136945,7 @@
           },
           {
             "date": "2026-12-07",
-            "nav_net": 0.9938,
+            "nav_net": 0.9956,
             "holdings_count": 45,
             "delisted_exits": 0,
             "rebalanced": 0
@@ -136956,7 +136956,7 @@
       "aa": {
         "rebalance_freq_days": 5,
         "one_way_cost": 0.001,
-        "nav_net": 0.9927,
+        "nav_net": 0.996,
         "last_rebal_date": "2026-12-03",
         "holdings": [
           {
@@ -137271,7 +137271,7 @@
           },
           {
             "date": "2026-12-07",
-            "nav_net": 0.9927,
+            "nav_net": 0.996,
             "holdings_count": 28,
             "delisted_exits": 0,
             "rebalanced": 0
@@ -137282,7 +137282,7 @@
       "aa_plus": {
         "rebalance_freq_days": 5,
         "one_way_cost": 0.001,
-        "nav_net": 0.9879,
+        "nav_net": 0.9919,
         "last_rebal_date": "2026-12-03",
         "holdings": [
           {
@@ -137444,7 +137444,7 @@
           },
           {
             "date": "2026-12-07",
-            "nav_net": 0.9879,
+            "nav_net": 0.9919,
             "holdings_count": 11,
             "delisted_exits": 0,
             "rebalanced": 0
@@ -137455,7 +137455,7 @@
       "aaa": {
         "rebalance_freq_days": 5,
         "one_way_cost": 0.001,
-        "nav_net": 0.9958,
+        "nav_net": 0.9943,
         "last_rebal_date": "2026-12-03",
         "holdings": [
           {
@@ -137563,7 +137563,7 @@
           },
           {
             "date": "2026-12-07",
-            "nav_net": 0.9958,
+            "nav_net": 0.9943,
             "holdings_count": 5,
             "delisted_exits": 0,
             "rebalanced": 0
@@ -144176,7 +144176,7 @@
       "bond_price": 135.67,
       "open_price": 131.782,
       "volume": 9477390.0,
-      "rem_scale": 16.64,
+      "rem_scale": 11.41,
       "model_price": 136.04,
       "undervaluation": 0.27,
       "pure_debt_val": null,
