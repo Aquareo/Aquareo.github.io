@@ -1,14 +1,13 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-07T16:08:00.367594+08:00",
+  "checkedAt": "2026-12-08T08:30:58.725473+08:00",
   "sources": [
     {
       "id": "csrc",
       "name": "证监会",
-      "status": "ok",
-      "matched": 5,
-      "dated": 4,
-      "checkedAt": "2026-12-07T16:08:00.367594+08:00"
+      "status": "error",
+      "message": "HTTPSConnectionPool(host='www.csrc.gov.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.csrc.gov.cn', port=443) at 0x77eeb",
+      "checkedAt": "2026-12-08T08:30:58.725473+08:00"
     },
     {
       "id": "sse",
@@ -16,7 +15,7 @@
       "status": "ok",
       "matched": 1,
       "dated": 1,
-      "checkedAt": "2026-12-07T16:08:00.367594+08:00"
+      "checkedAt": "2026-12-08T08:30:58.725473+08:00"
     },
     {
       "id": "mof",
@@ -24,7 +23,7 @@
       "status": "no_matches",
       "matched": 0,
       "dated": 0,
-      "checkedAt": "2026-12-07T16:08:00.367594+08:00"
+      "checkedAt": "2026-12-08T08:30:58.725473+08:00"
     },
     {
       "id": "pbc",
@@ -32,15 +31,15 @@
       "status": "ok",
       "matched": 11,
       "dated": 5,
-      "checkedAt": "2026-12-07T16:08:00.367594+08:00"
+      "checkedAt": "2026-12-08T08:30:58.725473+08:00"
     },
     {
       "id": "gov",
       "name": "中国政府网",
-      "status": "no_matches",
-      "matched": 0,
+      "status": "ok",
+      "matched": 1,
       "dated": 0,
-      "checkedAt": "2026-12-07T16:08:00.367594+08:00"
+      "checkedAt": "2026-12-08T08:30:58.725473+08:00"
     }
   ],
   "items": [
