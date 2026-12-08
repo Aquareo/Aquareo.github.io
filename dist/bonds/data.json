@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-08 05:53:25 CST",
+  "updated_at": "2026-12-08 08:00:08 CST",
   "date": "2026-12-07",
   "session": {
     "market_date": "2026-12-07",
     "today_cst": "2026-12-08",
-    "updated_at": "2026-12-08 05:53:25 CST",
+    "updated_at": "2026-12-08 08:00:08 CST",
     "phase": "EOD_CONFIRMED",
     "trade_dates_tail": [
       "2026-12-01",
@@ -30,7 +30,7 @@
     "M": 1200,
     "seed": 42
   },
-  "pool_size": 306,
+  "pool_size": 308,
   "research": {
     "universe": {
       "total_bonds": 939,
@@ -120953,7 +120953,7 @@
     "session": {
       "market_date": "2026-12-07",
       "today_cst": "2026-12-08",
-      "updated_at": "2026-12-08 05:53:25 CST",
+      "updated_at": "2026-12-08 08:00:08 CST",
       "phase": "EOD_CONFIRMED",
       "trade_dates_tail": [
         "2026-12-01",
@@ -120964,10 +120964,10 @@
       ]
     },
     "valuation_signal_diag": {
-      "med_price": 123.11,
-      "med_prem": 66.17,
-      "comp_pct": 81.6,
-      "under_pct": 58.0
+      "med_price": 123.49,
+      "med_prem": 65.27,
+      "comp_pct": 82.5,
+      "under_pct": 57.5
     },
     "execution_rules": {
       "initial_capital": 100000.0,
@@ -135219,11 +135219,11 @@
   "live_ledger": {
     "tracked_days": 9,
     "frozen_since": "2026-11-25",
-    "pool_size_today": 306,
+    "pool_size_today": 308,
     "pool_sizes_today": {
-      "all": 306,
-      "aa_minus": 226,
-      "aa": 138,
+      "all": 308,
+      "aa_minus": 228,
+      "aa": 140,
       "aa_plus": 55,
       "aaa": 23
     },
@@ -138345,8 +138345,8 @@
       "open_price": 93.77,
       "volume": 1299840.0,
       "rem_scale": 89.58,
-      "model_price": 124.47,
-      "undervaluation": 35.37,
+      "model_price": 124.44,
+      "undervaluation": 35.33,
       "pure_debt_val": 101.1,
       "double_low": 154.64,
       "conv_val": 56.52,
@@ -138360,7 +138360,7 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 2.66,
+      "maturity_years": 2.65,
       "lsm_rank": 8,
       "dl_rank": 50
     },
@@ -138424,7 +138424,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 2.27,
       "lsm_rank": 10,
-      "dl_rank": 124
+      "dl_rank": 126
     }
   ],
   "double_low_top10": [
@@ -138969,8 +138969,8 @@
       "open_price": 93.77,
       "volume": 1299840.0,
       "rem_scale": 89.58,
-      "model_price": 124.47,
-      "undervaluation": 35.37,
+      "model_price": 124.44,
+      "undervaluation": 35.33,
       "pure_debt_val": 101.1,
       "double_low": 154.64,
       "conv_val": 56.52,
@@ -138984,7 +138984,7 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 2.66,
+      "maturity_years": 2.65,
       "lsm_rank": 8,
       "dl_rank": 50
     },
@@ -139048,7 +139048,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 2.27,
       "lsm_rank": 10,
-      "dl_rank": 124
+      "dl_rank": 126
     },
     {
       "ticker": "123264",
@@ -139079,7 +139079,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.11,
       "lsm_rank": 11,
-      "dl_rank": 245
+      "dl_rank": 247
     },
     {
       "ticker": "118066",
@@ -139110,7 +139110,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.28,
       "lsm_rank": 12,
-      "dl_rank": 287
+      "dl_rank": 289
     },
     {
       "ticker": "110100",
@@ -139141,7 +139141,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.18,
       "lsm_rank": 13,
-      "dl_rank": 143
+      "dl_rank": 145
     },
     {
       "ticker": "110085",
@@ -139155,8 +139155,8 @@
       "open_price": 97.585,
       "volume": 1255180.0,
       "rem_scale": 119.83,
-      "model_price": 118.2,
-      "undervaluation": 21.41,
+      "model_price": 118.18,
+      "undervaluation": 21.39,
       "pure_debt_val": 104.6,
       "double_low": 296.55,
       "conv_val": 32.54,
@@ -139170,9 +139170,9 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 1.28,
+      "maturity_years": 1.27,
       "lsm_rank": 14,
-      "dl_rank": 276
+      "dl_rank": 278
     },
     {
       "ticker": "111015",
@@ -139234,7 +139234,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 2.73,
       "lsm_rank": 16,
-      "dl_rank": 280
+      "dl_rank": 282
     },
     {
       "ticker": "123250",
@@ -139265,7 +139265,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 3.97,
       "lsm_rank": 17,
-      "dl_rank": 292
+      "dl_rank": 294
     },
     {
       "ticker": "127103",
@@ -139296,7 +139296,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 3.13,
       "lsm_rank": 18,
-      "dl_rank": 78
+      "dl_rank": 79
     },
     {
       "ticker": "118068",
@@ -139327,7 +139327,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.56,
       "lsm_rank": 19,
-      "dl_rank": 284
+      "dl_rank": 286
     },
     {
       "ticker": "123216",
@@ -139358,7 +139358,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 2.71,
       "lsm_rank": 20,
-      "dl_rank": 184
+      "dl_rank": 186
     },
     {
       "ticker": "127098",
@@ -139389,7 +139389,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 3.02,
       "lsm_rank": 21,
-      "dl_rank": 291
+      "dl_rank": 293
     },
     {
       "ticker": "123142",
@@ -139420,38 +139420,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 1.34,
       "lsm_rank": 22,
-      "dl_rank": 85
-    },
-    {
-      "ticker": "118034",
-      "name": "晶能转债",
-      "rating": "AA+",
-      "stock_code": "688223",
-      "stock_name": "晶科能源",
-      "stock_price": 3.64,
-      "conv_price": 4.34,
-      "bond_price": 104.07,
-      "open_price": 106.299,
-      "volume": 1370130.0,
-      "rem_scale": 83.22,
-      "model_price": 121.36,
-      "undervaluation": 16.62,
-      "pure_debt_val": 101.6,
-      "double_low": 128.15,
-      "conv_val": 83.87,
-      "premium_rate": 24.08,
-      "sigma": 35.0,
-      "amt_wan": 14350.4,
-      "is_st": 0,
-      "has_spec_rat": 0,
-      "is_low_liq": 0,
-      "is_risk_excluded": 0,
-      "region_name": "平衡抗跌区",
-      "region_code": "R3",
-      "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 2.45,
-      "lsm_rank": 23,
-      "dl_rank": 17
+      "dl_rank": 86
     },
     {
       "ticker": "118039",
@@ -139465,8 +139434,8 @@
       "open_price": 115.842,
       "volume": 152780.0,
       "rem_scale": 4.1,
-      "model_price": 134.37,
-      "undervaluation": 16.57,
+      "model_price": 134.38,
+      "undervaluation": 16.58,
       "pure_debt_val": 101.0,
       "double_low": 203.93,
       "conv_val": 61.1,
@@ -139480,9 +139449,40 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 2.69,
+      "maturity_years": 2.68,
+      "lsm_rank": 23,
+      "dl_rank": 173
+    },
+    {
+      "ticker": "118034",
+      "name": "晶能转债",
+      "rating": "AA+",
+      "stock_code": "688223",
+      "stock_name": "晶科能源",
+      "stock_price": 3.64,
+      "conv_price": 4.34,
+      "bond_price": 104.07,
+      "open_price": 106.299,
+      "volume": 1370130.0,
+      "rem_scale": 83.22,
+      "model_price": 121.31,
+      "undervaluation": 16.57,
+      "pure_debt_val": 101.6,
+      "double_low": 128.15,
+      "conv_val": 83.87,
+      "premium_rate": 24.08,
+      "sigma": 35.0,
+      "amt_wan": 14350.4,
+      "is_st": 0,
+      "has_spec_rat": 0,
+      "is_low_liq": 0,
+      "is_risk_excluded": 0,
+      "region_name": "平衡抗跌区",
+      "region_code": "R3",
+      "region_desc": "兼顾纯债底与转股期权",
+      "maturity_years": 2.44,
       "lsm_rank": 24,
-      "dl_rank": 171
+      "dl_rank": 17
     },
     {
       "ticker": "113700",
@@ -139513,7 +139513,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.26,
       "lsm_rank": 25,
-      "dl_rank": 221
+      "dl_rank": 223
     },
     {
       "ticker": "118010",
@@ -139544,7 +139544,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 1.65,
       "lsm_rank": 26,
-      "dl_rank": 281
+      "dl_rank": 283
     },
     {
       "ticker": "123262",
@@ -139575,7 +139575,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.06,
       "lsm_rank": 27,
-      "dl_rank": 240
+      "dl_rank": 242
     },
     {
       "ticker": "113679",
@@ -139606,7 +139606,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 2.96,
       "lsm_rank": 28,
-      "dl_rank": 167
+      "dl_rank": 169
     },
     {
       "ticker": "110093",
@@ -139620,8 +139620,8 @@
       "open_price": 108.303,
       "volume": 654330.0,
       "rem_scale": 22.2,
-      "model_price": 125.17,
-      "undervaluation": 15.33,
+      "model_price": 125.12,
+      "undervaluation": 15.28,
       "pure_debt_val": 101.8,
       "double_low": 193.14,
       "conv_val": 58.79,
@@ -139635,9 +139635,9 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 2.37,
+      "maturity_years": 2.36,
       "lsm_rank": 29,
-      "dl_rank": 138
+      "dl_rank": 140
     },
     {
       "ticker": "118024",
@@ -139651,8 +139651,8 @@
       "open_price": 116.606,
       "volume": 415370.0,
       "rem_scale": 30.89,
-      "model_price": 133.09,
-      "undervaluation": 14.73,
+      "model_price": 133.05,
+      "undervaluation": 14.7,
       "pure_debt_val": 102.9,
       "double_low": 204.13,
       "conv_val": 61.66,
@@ -139666,9 +139666,9 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 1.95,
+      "maturity_years": 1.94,
       "lsm_rank": 30,
-      "dl_rank": 173
+      "dl_rank": 175
     },
     {
       "ticker": "118015",
@@ -139682,8 +139682,8 @@
       "open_price": 119.148,
       "volume": 86980.0,
       "rem_scale": 4.1,
-      "model_price": 135.58,
-      "undervaluation": 14.51,
+      "model_price": 135.5,
+      "undervaluation": 14.44,
       "pure_debt_val": 103.5,
       "double_low": 316.49,
       "conv_val": 39.72,
@@ -139697,9 +139697,9 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 1.7,
+      "maturity_years": 1.69,
       "lsm_rank": 31,
-      "dl_rank": 283
+      "dl_rank": 285
     },
     {
       "ticker": "127068",
@@ -139730,7 +139730,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 1.75,
       "lsm_rank": 32,
-      "dl_rank": 153
+      "dl_rank": 155
     },
     {
       "ticker": "111018",
@@ -139744,8 +139744,8 @@
       "open_price": 116.023,
       "volume": 192720.0,
       "rem_scale": 13.02,
-      "model_price": 132.85,
-      "undervaluation": 14.1,
+      "model_price": 132.78,
+      "undervaluation": 14.04,
       "pure_debt_val": 99.9,
       "double_low": 227.26,
       "conv_val": 55.23,
@@ -139759,9 +139759,9 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 3.11,
+      "maturity_years": 3.1,
       "lsm_rank": 33,
-      "dl_rank": 218
+      "dl_rank": 220
     },
     {
       "ticker": "123252",
@@ -139792,7 +139792,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 4.13,
       "lsm_rank": 34,
-      "dl_rank": 209
+      "dl_rank": 211
     },
     {
       "ticker": "113648",
@@ -139823,7 +139823,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 1.44,
       "lsm_rank": 35,
-      "dl_rank": 103
+      "dl_rank": 105
     },
     {
       "ticker": "123144",
@@ -139837,8 +139837,8 @@
       "open_price": 112.0,
       "volume": 152196.0,
       "rem_scale": 6.0,
-      "model_price": 126.81,
-      "undervaluation": 13.47,
+      "model_price": 126.75,
+      "undervaluation": 13.42,
       "pure_debt_val": 104.3,
       "double_low": 189.53,
       "conv_val": 62.86,
@@ -139852,40 +139852,9 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 1.39,
+      "maturity_years": 1.38,
       "lsm_rank": 36,
-      "dl_rank": 133
-    },
-    {
-      "ticker": "123157",
-      "name": "科蓝转债",
-      "rating": "A-",
-      "stock_code": "300663",
-      "stock_name": "ST科蓝",
-      "stock_price": 4.56,
-      "conv_price": 8.8,
-      "bond_price": 120.3,
-      "open_price": 123.97,
-      "volume": 1669826.0,
-      "rem_scale": 2.34,
-      "model_price": 136.34,
-      "undervaluation": 13.33,
-      "pure_debt_val": 103.3,
-      "double_low": 252.45,
-      "conv_val": 51.82,
-      "premium_rate": 132.15,
-      "sigma": 70.0,
-      "amt_wan": 20262.0,
-      "is_st": 1,
-      "has_spec_rat": 0,
-      "is_low_liq": 0,
-      "is_risk_excluded": 1,
-      "region_name": "下修博弈区",
-      "region_code": "R4",
-      "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 1.79,
-      "lsm_rank": 37,
-      "dl_rank": 244
+      "dl_rank": 135
     },
     {
       "ticker": "118022",
@@ -139915,8 +139884,39 @@
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 1.92,
+      "lsm_rank": 37,
+      "dl_rank": 276
+    },
+    {
+      "ticker": "123157",
+      "name": "科蓝转债",
+      "rating": "A-",
+      "stock_code": "300663",
+      "stock_name": "ST科蓝",
+      "stock_price": 4.56,
+      "conv_price": 8.8,
+      "bond_price": 120.3,
+      "open_price": 123.97,
+      "volume": 1669826.0,
+      "rem_scale": 2.34,
+      "model_price": 136.31,
+      "undervaluation": 13.31,
+      "pure_debt_val": 103.3,
+      "double_low": 252.45,
+      "conv_val": 51.82,
+      "premium_rate": 132.15,
+      "sigma": 70.0,
+      "amt_wan": 20262.0,
+      "is_st": 1,
+      "has_spec_rat": 0,
+      "is_low_liq": 0,
+      "is_risk_excluded": 1,
+      "region_name": "下修博弈区",
+      "region_code": "R4",
+      "region_desc": "低于 70% 回售线，博弈下修",
+      "maturity_years": 1.78,
       "lsm_rank": 38,
-      "dl_rank": 274
+      "dl_rank": 246
     },
     {
       "ticker": "113692",
@@ -139947,7 +139947,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 3.97,
       "lsm_rank": 39,
-      "dl_rank": 213
+      "dl_rank": 215
     },
     {
       "ticker": "127114",
@@ -139978,7 +139978,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.6,
       "lsm_rank": 40,
-      "dl_rank": 185
+      "dl_rank": 187
     },
     {
       "ticker": "123288",
@@ -140007,9 +140007,9 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 5.87,
+      "maturity_years": 5.86,
       "lsm_rank": 41,
-      "dl_rank": 202
+      "dl_rank": 204
     },
     {
       "ticker": "118073",
@@ -140040,7 +140040,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.68,
       "lsm_rank": 42,
-      "dl_rank": 270
+      "dl_rank": 272
     },
     {
       "ticker": "127112",
@@ -140071,7 +140071,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.16,
       "lsm_rank": 43,
-      "dl_rank": 176
+      "dl_rank": 178
     },
     {
       "ticker": "113694",
@@ -140102,7 +140102,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 4.38,
       "lsm_rank": 44,
-      "dl_rank": 118
+      "dl_rank": 120
     },
     {
       "ticker": "113633",
@@ -140133,7 +140133,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 1.06,
       "lsm_rank": 45,
-      "dl_rank": 296
+      "dl_rank": 298
     },
     {
       "ticker": "123265",
@@ -140164,7 +140164,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.15,
       "lsm_rank": 46,
-      "dl_rank": 268
+      "dl_rank": 270
     },
     {
       "ticker": "118072",
@@ -140195,7 +140195,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.61,
       "lsm_rank": 47,
-      "dl_rank": 295
+      "dl_rank": 297
     },
     {
       "ticker": "113693",
@@ -140224,9 +140224,9 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 4.34,
+      "maturity_years": 4.33,
       "lsm_rank": 48,
-      "dl_rank": 265
+      "dl_rank": 267
     },
     {
       "ticker": "123155",
@@ -140257,7 +140257,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 1.73,
       "lsm_rank": 49,
-      "dl_rank": 223
+      "dl_rank": 225
     },
     {
       "ticker": "110087",
@@ -140288,7 +140288,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 1.61,
       "lsm_rank": 50,
-      "dl_rank": 113
+      "dl_rank": 115
     },
     {
       "ticker": "118060",
@@ -140319,7 +140319,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.01,
       "lsm_rank": 51,
-      "dl_rank": 233
+      "dl_rank": 235
     },
     {
       "ticker": "111009",
@@ -140350,7 +140350,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 1.98,
       "lsm_rank": 52,
-      "dl_rank": 238
+      "dl_rank": 240
     },
     {
       "ticker": "123172",
@@ -140381,7 +140381,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 2.08,
       "lsm_rank": 53,
-      "dl_rank": 129
+      "dl_rank": 131
     },
     {
       "ticker": "127049",
@@ -140443,7 +140443,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.71,
       "lsm_rank": 55,
-      "dl_rank": 200
+      "dl_rank": 202
     },
     {
       "ticker": "118067",
@@ -140474,38 +140474,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.35,
       "lsm_rank": 56,
-      "dl_rank": 258
-    },
-    {
-      "ticker": "127044",
-      "name": "蒙娜转债",
-      "rating": "AA-",
-      "stock_code": "002918",
-      "stock_name": "蒙娜丽莎",
-      "stock_price": 8.05,
-      "conv_price": 19.76,
-      "bond_price": 110.69,
-      "open_price": 110.403,
-      "volume": 273930.0,
-      "rem_scale": 3.37,
-      "model_price": 122.07,
-      "undervaluation": 10.28,
-      "pure_debt_val": 105.9,
-      "double_low": 282.38,
-      "conv_val": 40.74,
-      "premium_rate": 171.69,
-      "sigma": 48.7,
-      "amt_wan": 3031.1,
-      "is_st": 0,
-      "has_spec_rat": 0,
-      "is_low_liq": 0,
-      "is_risk_excluded": 0,
-      "region_name": "下修博弈区",
-      "region_code": "R4",
-      "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 0.78,
-      "lsm_rank": 57,
-      "dl_rank": 271
+      "dl_rank": 260
     },
     {
       "ticker": "123193",
@@ -140535,8 +140504,39 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 2.42,
+      "lsm_rank": 57,
+      "dl_rank": 85
+    },
+    {
+      "ticker": "127044",
+      "name": "蒙娜转债",
+      "rating": "AA-",
+      "stock_code": "002918",
+      "stock_name": "蒙娜丽莎",
+      "stock_price": 8.05,
+      "conv_price": 19.76,
+      "bond_price": 110.69,
+      "open_price": 110.403,
+      "volume": 273930.0,
+      "rem_scale": 3.37,
+      "model_price": 121.99,
+      "undervaluation": 10.21,
+      "pure_debt_val": 105.9,
+      "double_low": 282.38,
+      "conv_val": 40.74,
+      "premium_rate": 171.69,
+      "sigma": 48.7,
+      "amt_wan": 3031.1,
+      "is_st": 0,
+      "has_spec_rat": 0,
+      "is_low_liq": 0,
+      "is_risk_excluded": 0,
+      "region_name": "下修博弈区",
+      "region_code": "R4",
+      "region_desc": "低于 70% 回售线，博弈下修",
+      "maturity_years": 0.77,
       "lsm_rank": 58,
-      "dl_rank": 84
+      "dl_rank": 273
     },
     {
       "ticker": "123215",
@@ -140567,7 +140567,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 2.71,
       "lsm_rank": 59,
-      "dl_rank": 112
+      "dl_rank": 114
     },
     {
       "ticker": "123271",
@@ -140581,7 +140581,7 @@
       "open_price": 128.0,
       "volume": 325802.0,
       "rem_scale": 5.22,
-      "model_price": 140.59,
+      "model_price": 140.58,
       "undervaluation": 9.78,
       "pure_debt_val": 94.1,
       "double_low": 256.86,
@@ -140596,9 +140596,9 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 5.53,
+      "maturity_years": 5.52,
       "lsm_rank": 60,
-      "dl_rank": 250
+      "dl_rank": 252
     },
     {
       "ticker": "113059",
@@ -140612,8 +140612,8 @@
       "open_price": 107.975,
       "volume": 706050.0,
       "rem_scale": 40.0,
-      "model_price": 119.06,
-      "undervaluation": 9.77,
+      "model_price": 119.03,
+      "undervaluation": 9.74,
       "pure_debt_val": 104.0,
       "double_low": 610.37,
       "conv_val": 18.02,
@@ -140627,9 +140627,9 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 1.52,
+      "maturity_years": 1.51,
       "lsm_rank": 61,
-      "dl_rank": 304
+      "dl_rank": 306
     },
     {
       "ticker": "118065",
@@ -140660,7 +140660,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.22,
       "lsm_rank": 62,
-      "dl_rank": 201
+      "dl_rank": 203
     },
     {
       "ticker": "118052",
@@ -140691,7 +140691,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 4.33,
       "lsm_rank": 63,
-      "dl_rank": 211
+      "dl_rank": 213
     },
     {
       "ticker": "111025",
@@ -140722,38 +140722,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.62,
       "lsm_rank": 64,
-      "dl_rank": 228
-    },
-    {
-      "ticker": "123253",
-      "name": "永贵转债",
-      "rating": "AA-",
-      "stock_code": "300351",
-      "stock_name": "永贵智能",
-      "stock_price": 11.72,
-      "conv_price": 18.19,
-      "bond_price": 122.3,
-      "open_price": 122.96,
-      "volume": 282676.0,
-      "rem_scale": 9.8,
-      "model_price": 133.5,
-      "undervaluation": 9.16,
-      "pure_debt_val": 97.0,
-      "double_low": 212.12,
-      "conv_val": 64.43,
-      "premium_rate": 89.82,
-      "sigma": 46.0,
-      "amt_wan": 3468.0,
-      "is_st": 0,
-      "has_spec_rat": 0,
-      "is_low_liq": 0,
-      "is_risk_excluded": 0,
-      "region_name": "下修博弈区",
-      "region_code": "R4",
-      "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 4.31,
-      "lsm_rank": 65,
-      "dl_rank": 192
+      "dl_rank": 230
     },
     {
       "ticker": "113048",
@@ -140783,8 +140752,39 @@
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 0.48,
+      "lsm_rank": 65,
+      "dl_rank": 90
+    },
+    {
+      "ticker": "123253",
+      "name": "永贵转债",
+      "rating": "AA-",
+      "stock_code": "300351",
+      "stock_name": "永贵智能",
+      "stock_price": 11.72,
+      "conv_price": 18.19,
+      "bond_price": 122.3,
+      "open_price": 122.96,
+      "volume": 282676.0,
+      "rem_scale": 9.8,
+      "model_price": 133.46,
+      "undervaluation": 9.12,
+      "pure_debt_val": 97.0,
+      "double_low": 212.12,
+      "conv_val": 64.43,
+      "premium_rate": 89.82,
+      "sigma": 46.0,
+      "amt_wan": 3468.0,
+      "is_st": 0,
+      "has_spec_rat": 0,
+      "is_low_liq": 0,
+      "is_risk_excluded": 0,
+      "region_name": "下修博弈区",
+      "region_code": "R4",
+      "region_desc": "低于 70% 回售线，博弈下修",
+      "maturity_years": 4.3,
       "lsm_rank": 66,
-      "dl_rank": 89
+      "dl_rank": 194
     },
     {
       "ticker": "113671",
@@ -140815,7 +140815,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 2.65,
       "lsm_rank": 67,
-      "dl_rank": 267
+      "dl_rank": 269
     },
     {
       "ticker": "123171",
@@ -140846,7 +140846,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 2.02,
       "lsm_rank": 68,
-      "dl_rank": 123
+      "dl_rank": 125
     },
     {
       "ticker": "127105",
@@ -140860,8 +140860,8 @@
       "open_price": 117.934,
       "volume": 264228.0,
       "rem_scale": 7.53,
-      "model_price": 129.13,
-      "undervaluation": 8.92,
+      "model_price": 129.07,
+      "undervaluation": 8.87,
       "pure_debt_val": 99.6,
       "double_low": 190.03,
       "conv_val": 69.14,
@@ -140875,9 +140875,9 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 3.25,
+      "maturity_years": 3.24,
       "lsm_rank": 69,
-      "dl_rank": 134
+      "dl_rank": 136
     },
     {
       "ticker": "118063",
@@ -140908,7 +140908,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.1,
       "lsm_rank": 70,
-      "dl_rank": 252
+      "dl_rank": 254
     },
     {
       "ticker": "118037",
@@ -140939,7 +140939,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 2.65,
       "lsm_rank": 71,
-      "dl_rank": 219
+      "dl_rank": 221
     },
     {
       "ticker": "113666",
@@ -140970,7 +140970,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 2.28,
       "lsm_rank": 72,
-      "dl_rank": 177
+      "dl_rank": 179
     },
     {
       "ticker": "111020",
@@ -141001,7 +141001,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 3.69,
       "lsm_rank": 73,
-      "dl_rank": 172
+      "dl_rank": 174
     },
     {
       "ticker": "123229",
@@ -141032,69 +141032,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 2.95,
       "lsm_rank": 74,
-      "dl_rank": 227
-    },
-    {
-      "ticker": "113656",
-      "name": "嘉诚转债",
-      "rating": "A+",
-      "stock_code": "603535",
-      "stock_name": "嘉诚国际",
-      "stock_price": 4.8,
-      "conv_price": 10.33,
-      "bond_price": 115.39,
-      "open_price": 115.267,
-      "volume": 139080.0,
-      "rem_scale": 8.0,
-      "model_price": 125.12,
-      "undervaluation": 8.43,
-      "pure_debt_val": 103.1,
-      "double_low": 263.71,
-      "conv_val": 46.47,
-      "premium_rate": 148.32,
-      "sigma": 42.1,
-      "amt_wan": 1603.1,
-      "is_st": 0,
-      "has_spec_rat": 0,
-      "is_low_liq": 0,
-      "is_risk_excluded": 0,
-      "region_name": "下修博弈区",
-      "region_code": "R4",
-      "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 1.85,
-      "lsm_rank": 75,
-      "dl_rank": 260
-    },
-    {
-      "ticker": "123214",
-      "name": "东宝转债",
-      "rating": "A+",
-      "stock_code": "300239",
-      "stock_name": "东宝生物",
-      "stock_price": 4.21,
-      "conv_price": 6.62,
-      "bond_price": 115.43,
-      "open_price": 115.92,
-      "volume": 255773.0,
-      "rem_scale": 4.55,
-      "model_price": 125.07,
-      "undervaluation": 8.35,
-      "pure_debt_val": 101.0,
-      "double_low": 196.93,
-      "conv_val": 63.6,
-      "premium_rate": 81.5,
-      "sigma": 37.3,
-      "amt_wan": 2962.2,
-      "is_st": 0,
-      "has_spec_rat": 0,
-      "is_low_liq": 0,
-      "is_risk_excluded": 0,
-      "region_name": "下修博弈区",
-      "region_code": "R4",
-      "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 2.7,
-      "lsm_rank": 76,
-      "dl_rank": 150
+      "dl_rank": 229
     },
     {
       "ticker": "123224",
@@ -141124,8 +141062,70 @@
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 2.86,
+      "lsm_rank": 75,
+      "dl_rank": 216
+    },
+    {
+      "ticker": "113656",
+      "name": "嘉诚转债",
+      "rating": "A+",
+      "stock_code": "603535",
+      "stock_name": "嘉诚国际",
+      "stock_price": 4.8,
+      "conv_price": 10.33,
+      "bond_price": 115.39,
+      "open_price": 115.267,
+      "volume": 139080.0,
+      "rem_scale": 8.0,
+      "model_price": 125.02,
+      "undervaluation": 8.34,
+      "pure_debt_val": 103.1,
+      "double_low": 263.71,
+      "conv_val": 46.47,
+      "premium_rate": 148.32,
+      "sigma": 42.1,
+      "amt_wan": 1603.1,
+      "is_st": 0,
+      "has_spec_rat": 0,
+      "is_low_liq": 0,
+      "is_risk_excluded": 0,
+      "region_name": "下修博弈区",
+      "region_code": "R4",
+      "region_desc": "低于 70% 回售线，博弈下修",
+      "maturity_years": 1.84,
+      "lsm_rank": 76,
+      "dl_rank": 262
+    },
+    {
+      "ticker": "123214",
+      "name": "东宝转债",
+      "rating": "A+",
+      "stock_code": "300239",
+      "stock_name": "东宝生物",
+      "stock_price": 4.21,
+      "conv_price": 6.62,
+      "bond_price": 115.43,
+      "open_price": 115.92,
+      "volume": 255773.0,
+      "rem_scale": 4.55,
+      "model_price": 125.04,
+      "undervaluation": 8.32,
+      "pure_debt_val": 101.0,
+      "double_low": 196.93,
+      "conv_val": 63.6,
+      "premium_rate": 81.5,
+      "sigma": 37.3,
+      "amt_wan": 2962.2,
+      "is_st": 0,
+      "has_spec_rat": 0,
+      "is_low_liq": 0,
+      "is_risk_excluded": 0,
+      "region_name": "下修博弈区",
+      "region_code": "R4",
+      "region_desc": "低于 70% 回售线，博弈下修",
+      "maturity_years": 2.69,
       "lsm_rank": 77,
-      "dl_rank": 214
+      "dl_rank": 152
     },
     {
       "ticker": "113691",
@@ -141187,7 +141187,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 2.44,
       "lsm_rank": 79,
-      "dl_rank": 294
+      "dl_rank": 296
     },
     {
       "ticker": "118070",
@@ -141218,7 +141218,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.59,
       "lsm_rank": 80,
-      "dl_rank": 229
+      "dl_rank": 231
     },
     {
       "ticker": "113702",
@@ -141232,8 +141232,8 @@
       "open_price": 126.61,
       "volume": 853560.0,
       "rem_scale": 15.0,
-      "model_price": 136.68,
-      "undervaluation": 7.91,
+      "model_price": 136.62,
+      "undervaluation": 7.86,
       "pure_debt_val": 94.3,
       "double_low": 237.71,
       "conv_val": 60.02,
@@ -141247,9 +141247,9 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 5.43,
+      "maturity_years": 5.42,
       "lsm_rank": 81,
-      "dl_rank": 234
+      "dl_rank": 236
     },
     {
       "ticker": "113680",
@@ -141280,7 +141280,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 2.99,
       "lsm_rank": 82,
-      "dl_rank": 174
+      "dl_rank": 176
     },
     {
       "ticker": "123180",
@@ -141311,7 +141311,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 2.3,
       "lsm_rank": 83,
-      "dl_rank": 298
+      "dl_rank": 300
     },
     {
       "ticker": "127038",
@@ -141342,7 +141342,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 0.6,
       "lsm_rank": 84,
-      "dl_rank": 204
+      "dl_rank": 206
     },
     {
       "ticker": "113711",
@@ -141358,7 +141358,7 @@
       "rem_scale": 8.0,
       "model_price": 137.34,
       "undervaluation": 7.45,
-      "pure_debt_val": 93.2,
+      "pure_debt_val": 93.3,
       "double_low": 233.24,
       "conv_val": 62.22,
       "premium_rate": 105.42,
@@ -141371,9 +141371,9 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 5.88,
+      "maturity_years": 5.87,
       "lsm_rank": 85,
-      "dl_rank": 224
+      "dl_rank": 226
     },
     {
       "ticker": "110102",
@@ -141404,7 +141404,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.66,
       "lsm_rank": 86,
-      "dl_rank": 181
+      "dl_rank": 183
     },
     {
       "ticker": "113705",
@@ -141435,7 +141435,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.59,
       "lsm_rank": 87,
-      "dl_rank": 159
+      "dl_rank": 161
     },
     {
       "ticker": "123194",
@@ -141497,7 +141497,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 2.3,
       "lsm_rank": 89,
-      "dl_rank": 302
+      "dl_rank": 304
     },
     {
       "ticker": "113655",
@@ -141528,7 +141528,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 1.73,
       "lsm_rank": 90,
-      "dl_rank": 183
+      "dl_rank": 185
     },
     {
       "ticker": "127083",
@@ -141635,8 +141635,8 @@
       "open_price": 109.253,
       "volume": 198920.0,
       "rem_scale": 10.0,
-      "model_price": 116.44,
-      "undervaluation": 6.53,
+      "model_price": 116.29,
+      "undervaluation": 6.4,
       "pure_debt_val": 106.4,
       "double_low": 236.77,
       "conv_val": 48.05,
@@ -141650,9 +141650,9 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 0.6,
+      "maturity_years": 0.59,
       "lsm_rank": 94,
-      "dl_rank": 232
+      "dl_rank": 234
     },
     {
       "ticker": "123220",
@@ -141666,8 +141666,8 @@
       "open_price": 118.58,
       "volume": 124920.0,
       "rem_scale": 2.9,
-      "model_price": 125.82,
-      "undervaluation": 6.36,
+      "model_price": 125.78,
+      "undervaluation": 6.33,
       "pure_debt_val": 100.8,
       "double_low": 200.53,
       "conv_val": 64.91,
@@ -141681,9 +141681,9 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 2.75,
+      "maturity_years": 2.74,
       "lsm_rank": 95,
-      "dl_rank": 161
+      "dl_rank": 163
     },
     {
       "ticker": "118032",
@@ -141714,7 +141714,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 2.33,
       "lsm_rank": 96,
-      "dl_rank": 297
+      "dl_rank": 299
     },
     {
       "ticker": "127085",
@@ -141728,8 +141728,8 @@
       "open_price": 110.633,
       "volume": 533925.0,
       "rem_scale": 24.5,
-      "model_price": 117.16,
-      "undervaluation": 6.03,
+      "model_price": 117.14,
+      "undervaluation": 6.01,
       "pure_debt_val": 101.6,
       "double_low": 225.36,
       "conv_val": 51.43,
@@ -141743,9 +141743,9 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 2.46,
+      "maturity_years": 2.45,
       "lsm_rank": 97,
-      "dl_rank": 217
+      "dl_rank": 219
     },
     {
       "ticker": "123124",
@@ -141807,7 +141807,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.33,
       "lsm_rank": 99,
-      "dl_rank": 206
+      "dl_rank": 208
     },
     {
       "ticker": "123196",
@@ -141821,8 +141821,8 @@
       "open_price": 122.405,
       "volume": 105466.0,
       "rem_scale": 3.5,
-      "model_price": 130.94,
-      "undervaluation": 5.85,
+      "model_price": 130.87,
+      "undervaluation": 5.8,
       "pure_debt_val": 101.6,
       "double_low": 258.96,
       "conv_val": 52.58,
@@ -141836,9 +141836,9 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 2.45,
+      "maturity_years": 2.44,
       "lsm_rank": 100,
-      "dl_rank": 255
+      "dl_rank": 257
     },
     {
       "ticker": "113665",
@@ -141852,8 +141852,8 @@
       "open_price": 117.06,
       "volume": 108930.0,
       "rem_scale": 3.6,
-      "model_price": 123.64,
-      "undervaluation": 5.77,
+      "model_price": 123.66,
+      "undervaluation": 5.79,
       "pure_debt_val": 102.5,
       "double_low": 187.63,
       "conv_val": 68.46,
@@ -141867,9 +141867,9 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 2.1,
+      "maturity_years": 2.09,
       "lsm_rank": 101,
-      "dl_rank": 126
+      "dl_rank": 128
     },
     {
       "ticker": "113647",
@@ -141900,7 +141900,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 1.44,
       "lsm_rank": 102,
-      "dl_rank": 136
+      "dl_rank": 138
     },
     {
       "ticker": "113627",
@@ -141931,7 +141931,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 0.66,
       "lsm_rank": 103,
-      "dl_rank": 198
+      "dl_rank": 200
     },
     {
       "ticker": "111014",
@@ -141945,8 +141945,8 @@
       "open_price": 114.184,
       "volume": 159780.0,
       "rem_scale": 6.0,
-      "model_price": 120.87,
-      "undervaluation": 5.64,
+      "model_price": 120.85,
+      "undervaluation": 5.63,
       "pure_debt_val": 101.2,
       "double_low": 267.31,
       "conv_val": 45.24,
@@ -141960,40 +141960,9 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 2.6,
+      "maturity_years": 2.59,
       "lsm_rank": 104,
-      "dl_rank": 264
-    },
-    {
-      "ticker": "127108",
-      "name": "太能转债",
-      "rating": "AA+",
-      "stock_code": "000591",
-      "stock_name": "太阳能",
-      "stock_price": 4.09,
-      "conv_price": 5.54,
-      "bond_price": 117.0,
-      "open_price": 116.81,
-      "volume": 385065.0,
-      "rem_scale": 29.5,
-      "model_price": 123.54,
-      "undervaluation": 5.59,
-      "pure_debt_val": 96.8,
-      "double_low": 175.47,
-      "conv_val": 73.83,
-      "premium_rate": 58.47,
-      "sigma": 33.7,
-      "amt_wan": 4502.4,
-      "is_st": 0,
-      "has_spec_rat": 0,
-      "is_low_liq": 0,
-      "is_risk_excluded": 0,
-      "region_name": "平衡抗跌区",
-      "region_code": "R3",
-      "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 4.36,
-      "lsm_rank": 105,
-      "dl_rank": 90
+      "dl_rank": 266
     },
     {
       "ticker": "123168",
@@ -142023,8 +141992,39 @@
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 2.02,
+      "lsm_rank": 105,
+      "dl_rank": 253
+    },
+    {
+      "ticker": "127108",
+      "name": "太能转债",
+      "rating": "AA+",
+      "stock_code": "000591",
+      "stock_name": "太阳能",
+      "stock_price": 4.09,
+      "conv_price": 5.54,
+      "bond_price": 117.0,
+      "open_price": 116.81,
+      "volume": 385065.0,
+      "rem_scale": 29.5,
+      "model_price": 123.51,
+      "undervaluation": 5.56,
+      "pure_debt_val": 96.9,
+      "double_low": 175.47,
+      "conv_val": 73.83,
+      "premium_rate": 58.47,
+      "sigma": 33.7,
+      "amt_wan": 4502.4,
+      "is_st": 0,
+      "has_spec_rat": 0,
+      "is_low_liq": 0,
+      "is_risk_excluded": 0,
+      "region_name": "平衡抗跌区",
+      "region_code": "R3",
+      "region_desc": "兼顾纯债底与转股期权",
+      "maturity_years": 4.35,
       "lsm_rank": 106,
-      "dl_rank": 251
+      "dl_rank": 91
     },
     {
       "ticker": "123183",
@@ -142038,8 +142038,8 @@
       "open_price": 126.5,
       "volume": 294564.0,
       "rem_scale": 6.33,
-      "model_price": 132.94,
-      "undervaluation": 5.45,
+      "model_price": 132.93,
+      "undervaluation": 5.44,
       "pure_debt_val": 101.8,
       "double_low": 164.12,
       "conv_val": 91.32,
@@ -142053,7 +142053,7 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 2.37,
+      "maturity_years": 2.36,
       "lsm_rank": 107,
       "dl_rank": 65
     },
@@ -142086,7 +142086,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 1.29,
       "lsm_rank": 108,
-      "dl_rank": 191
+      "dl_rank": 193
     },
     {
       "ticker": "113709",
@@ -142117,7 +142117,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.69,
       "lsm_rank": 109,
-      "dl_rank": 278
+      "dl_rank": 280
     },
     {
       "ticker": "113695",
@@ -142179,7 +142179,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 1.62,
       "lsm_rank": 111,
-      "dl_rank": 160
+      "dl_rank": 162
     },
     {
       "ticker": "113688",
@@ -142210,7 +142210,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 3.93,
       "lsm_rank": 112,
-      "dl_rank": 148
+      "dl_rank": 150
     },
     {
       "ticker": "127102",
@@ -142241,38 +142241,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 3.11,
       "lsm_rank": 113,
-      "dl_rank": 128
-    },
-    {
-      "ticker": "113625",
-      "name": "江山转债",
-      "rating": "A",
-      "stock_code": "603208",
-      "stock_name": "江山欧派",
-      "stock_price": 8.04,
-      "conv_price": 19.84,
-      "bond_price": 112.38,
-      "open_price": 112.25,
-      "volume": 79030.0,
-      "rem_scale": 5.83,
-      "model_price": 118.01,
-      "undervaluation": 5.01,
-      "pure_debt_val": 106.5,
-      "double_low": 289.73,
-      "conv_val": 40.52,
-      "premium_rate": 177.35,
-      "sigma": 42.4,
-      "amt_wan": 887.8,
-      "is_st": 0,
-      "has_spec_rat": 0,
-      "is_low_liq": 0,
-      "is_risk_excluded": 0,
-      "region_name": "下修博弈区",
-      "region_code": "R4",
-      "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 0.57,
-      "lsm_rank": 114,
-      "dl_rank": 273
+      "dl_rank": 130
     },
     {
       "ticker": "118005",
@@ -142302,8 +142271,39 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 1.23,
+      "lsm_rank": 114,
+      "dl_rank": 83
+    },
+    {
+      "ticker": "113625",
+      "name": "江山转债",
+      "rating": "A",
+      "stock_code": "603208",
+      "stock_name": "江山欧派",
+      "stock_price": 8.04,
+      "conv_price": 19.84,
+      "bond_price": 112.38,
+      "open_price": 112.25,
+      "volume": 79030.0,
+      "rem_scale": 5.83,
+      "model_price": 117.89,
+      "undervaluation": 4.9,
+      "pure_debt_val": 106.5,
+      "double_low": 289.73,
+      "conv_val": 40.52,
+      "premium_rate": 177.35,
+      "sigma": 42.4,
+      "amt_wan": 887.8,
+      "is_st": 0,
+      "has_spec_rat": 0,
+      "is_low_liq": 0,
+      "is_risk_excluded": 0,
+      "region_name": "下修博弈区",
+      "region_code": "R4",
+      "region_desc": "低于 70% 回售线，博弈下修",
+      "maturity_years": 0.56,
       "lsm_rank": 115,
-      "dl_rank": 82
+      "dl_rank": 275
     },
     {
       "ticker": "113049",
@@ -142334,7 +142334,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 0.58,
       "lsm_rank": 116,
-      "dl_rank": 288
+      "dl_rank": 290
     },
     {
       "ticker": "113660",
@@ -142365,7 +142365,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 2.01,
       "lsm_rank": 117,
-      "dl_rank": 293
+      "dl_rank": 295
     },
     {
       "ticker": "113650",
@@ -142396,7 +142396,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 1.64,
       "lsm_rank": 118,
-      "dl_rank": 290
+      "dl_rank": 292
     },
     {
       "ticker": "127030",
@@ -142458,7 +142458,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.81,
       "lsm_rank": 120,
-      "dl_rank": 237
+      "dl_rank": 239
     },
     {
       "ticker": "127069",
@@ -142520,7 +142520,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 1.46,
       "lsm_rank": 122,
-      "dl_rank": 127
+      "dl_rank": 129
     },
     {
       "ticker": "113638",
@@ -142551,7 +142551,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 1.12,
       "lsm_rank": 123,
-      "dl_rank": 247
+      "dl_rank": 249
     },
     {
       "ticker": "113053",
@@ -142582,7 +142582,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 1.2,
       "lsm_rank": 124,
-      "dl_rank": 139
+      "dl_rank": 141
     },
     {
       "ticker": "113616",
@@ -142613,7 +142613,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 0.3,
       "lsm_rank": 125,
-      "dl_rank": 230
+      "dl_rank": 232
     },
     {
       "ticker": "123274",
@@ -142644,7 +142644,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.59,
       "lsm_rank": 126,
-      "dl_rank": 261
+      "dl_rank": 263
     },
     {
       "ticker": "123091",
@@ -142706,38 +142706,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 4.75,
       "lsm_rank": 128,
-      "dl_rank": 102
-    },
-    {
-      "ticker": "113636",
-      "name": "甬金转债",
-      "rating": "AA-",
-      "stock_code": "603995",
-      "stock_name": "甬金股份",
-      "stock_price": 19.75,
-      "conv_price": 25.92,
-      "bond_price": 117.25,
-      "open_price": 116.518,
-      "volume": 634320.0,
-      "rem_scale": 9.99,
-      "model_price": 121.42,
-      "undervaluation": 3.56,
-      "pure_debt_val": 105.1,
-      "double_low": 171.12,
-      "conv_val": 76.2,
-      "premium_rate": 53.87,
-      "sigma": 47.3,
-      "amt_wan": 7408.2,
-      "is_st": 0,
-      "has_spec_rat": 0,
-      "is_low_liq": 0,
-      "is_risk_excluded": 0,
-      "region_name": "平衡抗跌区",
-      "region_code": "R3",
-      "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 1.07,
-      "lsm_rank": 129,
-      "dl_rank": 79
+      "dl_rank": 104
     },
     {
       "ticker": "111004",
@@ -142767,29 +142736,29 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 1.38,
-      "lsm_rank": 130,
-      "dl_rank": 86
+      "lsm_rank": 129,
+      "dl_rank": 87
     },
     {
-      "ticker": "110084",
-      "name": "贵燃转债",
-      "rating": "AA",
-      "stock_code": "600903",
-      "stock_name": "贵州燃气",
-      "stock_price": 5.2,
-      "conv_price": 6.41,
-      "bond_price": 116.65,
-      "open_price": 116.998,
-      "volume": 326110.0,
-      "rem_scale": 8.16,
-      "model_price": 120.55,
-      "undervaluation": 3.34,
-      "pure_debt_val": 105.0,
-      "double_low": 160.45,
-      "conv_val": 81.12,
-      "premium_rate": 43.8,
-      "sigma": 44.8,
-      "amt_wan": 3806.1,
+      "ticker": "113636",
+      "name": "甬金转债",
+      "rating": "AA-",
+      "stock_code": "603995",
+      "stock_name": "甬金股份",
+      "stock_price": 19.75,
+      "conv_price": 25.92,
+      "bond_price": 117.25,
+      "open_price": 116.518,
+      "volume": 634320.0,
+      "rem_scale": 9.99,
+      "model_price": 121.27,
+      "undervaluation": 3.43,
+      "pure_debt_val": 105.2,
+      "double_low": 171.12,
+      "conv_val": 76.2,
+      "premium_rate": 53.87,
+      "sigma": 47.3,
+      "amt_wan": 7408.2,
       "is_st": 0,
       "has_spec_rat": 0,
       "is_low_liq": 0,
@@ -142797,9 +142766,9 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 1.12,
-      "lsm_rank": 131,
-      "dl_rank": 57
+      "maturity_years": 1.06,
+      "lsm_rank": 130,
+      "dl_rank": 80
     },
     {
       "ticker": "127062",
@@ -142829,8 +142798,8 @@
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 1.45,
-      "lsm_rank": 132,
-      "dl_rank": 241
+      "lsm_rank": 131,
+      "dl_rank": 243
     },
     {
       "ticker": "111000",
@@ -142860,8 +142829,39 @@
       "region_code": "R2",
       "region_desc": "正股高于转股价，股性凸显",
       "maturity_years": 0.46,
-      "lsm_rank": 133,
+      "lsm_rank": 132,
       "dl_rank": 18
+    },
+    {
+      "ticker": "110084",
+      "name": "贵燃转债",
+      "rating": "AA",
+      "stock_code": "600903",
+      "stock_name": "贵州燃气",
+      "stock_price": 5.2,
+      "conv_price": 6.41,
+      "bond_price": 116.65,
+      "open_price": 116.998,
+      "volume": 326110.0,
+      "rem_scale": 8.16,
+      "model_price": 120.48,
+      "undervaluation": 3.28,
+      "pure_debt_val": 105.0,
+      "double_low": 160.45,
+      "conv_val": 81.12,
+      "premium_rate": 43.8,
+      "sigma": 44.8,
+      "amt_wan": 3806.1,
+      "is_st": 0,
+      "has_spec_rat": 0,
+      "is_low_liq": 0,
+      "is_risk_excluded": 0,
+      "region_name": "平衡抗跌区",
+      "region_code": "R3",
+      "region_desc": "兼顾纯债底与转股期权",
+      "maturity_years": 1.11,
+      "lsm_rank": 133,
+      "dl_rank": 57
     },
     {
       "ticker": "113698",
@@ -142892,7 +142892,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 4.76,
       "lsm_rank": 134,
-      "dl_rank": 179
+      "dl_rank": 181
     },
     {
       "ticker": "113056",
@@ -142954,7 +142954,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 2.88,
       "lsm_rank": 136,
-      "dl_rank": 107
+      "dl_rank": 109
     },
     {
       "ticker": "123133",
@@ -142985,7 +142985,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 1.12,
       "lsm_rank": 137,
-      "dl_rank": 135
+      "dl_rank": 137
     },
     {
       "ticker": "123154",
@@ -143047,7 +143047,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.58,
       "lsm_rank": 139,
-      "dl_rank": 152
+      "dl_rank": 154
     },
     {
       "ticker": "127045",
@@ -143171,7 +143171,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 4.64,
       "lsm_rank": 143,
-      "dl_rank": 142
+      "dl_rank": 144
     },
     {
       "ticker": "118012",
@@ -143202,7 +143202,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 1.64,
       "lsm_rank": 144,
-      "dl_rank": 180
+      "dl_rank": 182
     },
     {
       "ticker": "127119",
@@ -143233,7 +143233,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.93,
       "lsm_rank": 145,
-      "dl_rank": 164
+      "dl_rank": 166
     },
     {
       "ticker": "123107",
@@ -143267,37 +143267,6 @@
       "dl_rank": 4
     },
     {
-      "ticker": "123277",
-      "name": "玉禾转债",
-      "rating": "AA",
-      "stock_code": "300815",
-      "stock_name": "玉禾田",
-      "stock_price": 15.16,
-      "conv_price": 16.15,
-      "bond_price": 134.0,
-      "open_price": 135.007,
-      "volume": 544002.0,
-      "rem_scale": 15.0,
-      "model_price": 137.19,
-      "undervaluation": 2.38,
-      "pure_debt_val": 93.7,
-      "double_low": 176.75,
-      "conv_val": 93.87,
-      "premium_rate": 42.75,
-      "sigma": 52.8,
-      "amt_wan": 7325.8,
-      "is_st": 0,
-      "has_spec_rat": 0,
-      "is_low_liq": 0,
-      "is_risk_excluded": 0,
-      "region_name": "平衡抗跌区",
-      "region_code": "R3",
-      "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 5.69,
-      "lsm_rank": 147,
-      "dl_rank": 93
-    },
-    {
       "ticker": "113699",
       "name": "金25转债",
       "rating": "AA",
@@ -143325,8 +143294,39 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 4.89,
+      "lsm_rank": 147,
+      "dl_rank": 196
+    },
+    {
+      "ticker": "123277",
+      "name": "玉禾转债",
+      "rating": "AA",
+      "stock_code": "300815",
+      "stock_name": "玉禾田",
+      "stock_price": 15.16,
+      "conv_price": 16.15,
+      "bond_price": 134.0,
+      "open_price": 135.007,
+      "volume": 544002.0,
+      "rem_scale": 15.0,
+      "model_price": 137.16,
+      "undervaluation": 2.36,
+      "pure_debt_val": 93.7,
+      "double_low": 176.75,
+      "conv_val": 93.87,
+      "premium_rate": 42.75,
+      "sigma": 52.8,
+      "amt_wan": 7325.8,
+      "is_st": 0,
+      "has_spec_rat": 0,
+      "is_low_liq": 0,
+      "is_risk_excluded": 0,
+      "region_name": "平衡抗跌区",
+      "region_code": "R3",
+      "region_desc": "兼顾纯债底与转股期权",
+      "maturity_years": 5.68,
       "lsm_rank": 148,
-      "dl_rank": 194
+      "dl_rank": 94
     },
     {
       "ticker": "123122",
@@ -143419,7 +143419,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 2.29,
       "lsm_rank": 151,
-      "dl_rank": 87
+      "dl_rank": 88
     },
     {
       "ticker": "113678",
@@ -143433,8 +143433,8 @@
       "open_price": 131.701,
       "volume": 4808040.0,
       "rem_scale": 5.11,
-      "model_price": 134.06,
-      "undervaluation": 2.02,
+      "model_price": 134.11,
+      "undervaluation": 2.06,
       "pure_debt_val": 100.3,
       "double_low": 201.45,
       "conv_val": 77.28,
@@ -143448,9 +143448,9 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 2.96,
+      "maturity_years": 2.95,
       "lsm_rank": 152,
-      "dl_rank": 163
+      "dl_rank": 165
     },
     {
       "ticker": "127060",
@@ -143464,8 +143464,8 @@
       "open_price": 116.422,
       "volume": 215948.0,
       "rem_scale": 6.4,
-      "model_price": 119.73,
-      "undervaluation": 2.02,
+      "model_price": 119.68,
+      "undervaluation": 1.98,
       "pure_debt_val": 104.0,
       "double_low": 145.38,
       "conv_val": 91.67,
@@ -143479,40 +143479,9 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 1.51,
+      "maturity_years": 1.5,
       "lsm_rank": 153,
       "dl_rank": 36
-    },
-    {
-      "ticker": "123269",
-      "name": "金杨转债",
-      "rating": "AA-",
-      "stock_code": "301210",
-      "stock_name": "金杨精密",
-      "stock_price": 26.49,
-      "conv_price": 28.24,
-      "bond_price": 137.96,
-      "open_price": 141.5,
-      "volume": 420750.0,
-      "rem_scale": 9.8,
-      "model_price": 140.7,
-      "undervaluation": 1.99,
-      "pure_debt_val": 94.3,
-      "double_low": 185.04,
-      "conv_val": 93.8,
-      "premium_rate": 47.08,
-      "sigma": 70.0,
-      "amt_wan": 5871.1,
-      "is_st": 0,
-      "has_spec_rat": 0,
-      "is_low_liq": 0,
-      "is_risk_excluded": 0,
-      "region_name": "平衡抗跌区",
-      "region_code": "R3",
-      "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 5.43,
-      "lsm_rank": 154,
-      "dl_rank": 117
     },
     {
       "ticker": "127116",
@@ -143542,8 +143511,39 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.85,
+      "lsm_rank": 154,
+      "dl_rank": 172
+    },
+    {
+      "ticker": "123269",
+      "name": "金杨转债",
+      "rating": "AA-",
+      "stock_code": "301210",
+      "stock_name": "金杨精密",
+      "stock_price": 26.49,
+      "conv_price": 28.24,
+      "bond_price": 137.96,
+      "open_price": 141.5,
+      "volume": 420750.0,
+      "rem_scale": 9.8,
+      "model_price": 140.67,
+      "undervaluation": 1.96,
+      "pure_debt_val": 94.3,
+      "double_low": 185.04,
+      "conv_val": 93.8,
+      "premium_rate": 47.08,
+      "sigma": 70.0,
+      "amt_wan": 5871.1,
+      "is_st": 0,
+      "has_spec_rat": 0,
+      "is_low_liq": 0,
+      "is_risk_excluded": 0,
+      "region_name": "平衡抗跌区",
+      "region_code": "R3",
+      "region_desc": "兼顾纯债底与转股期权",
+      "maturity_years": 5.42,
       "lsm_rank": 155,
-      "dl_rank": 170
+      "dl_rank": 119
     },
     {
       "ticker": "113043",
@@ -143605,7 +143605,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 1.89,
       "lsm_rank": 157,
-      "dl_rank": 110
+      "dl_rank": 112
     },
     {
       "ticker": "123192",
@@ -143636,7 +143636,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 2.42,
       "lsm_rank": 158,
-      "dl_rank": 215
+      "dl_rank": 217
     },
     {
       "ticker": "123173",
@@ -143667,7 +143667,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 2.17,
       "lsm_rank": 159,
-      "dl_rank": 132
+      "dl_rank": 134
     },
     {
       "ticker": "111022",
@@ -143698,7 +143698,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 4.6,
       "lsm_rank": 160,
-      "dl_rank": 158
+      "dl_rank": 160
     },
     {
       "ticker": "113659",
@@ -143743,8 +143743,8 @@
       "open_price": 139.62,
       "volume": 641030.0,
       "rem_scale": 4.42,
-      "model_price": 138.65,
-      "undervaluation": 1.4,
+      "model_price": 138.64,
+      "undervaluation": 1.39,
       "pure_debt_val": 100.6,
       "double_low": 176.95,
       "conv_val": 97.51,
@@ -143758,40 +143758,9 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 2.85,
+      "maturity_years": 2.84,
       "lsm_rank": 162,
-      "dl_rank": 94
-    },
-    {
-      "ticker": "127072",
-      "name": "博实转债",
-      "rating": "AA",
-      "stock_code": "002698",
-      "stock_name": "博实股份",
-      "stock_price": 9.61,
-      "conv_price": 14.81,
-      "bond_price": 121.25,
-      "open_price": 121.891,
-      "volume": 107592.0,
-      "rem_scale": 4.5,
-      "model_price": 122.85,
-      "undervaluation": 1.32,
-      "pure_debt_val": 103.0,
-      "double_low": 208.11,
-      "conv_val": 64.89,
-      "premium_rate": 86.86,
-      "sigma": 36.8,
-      "amt_wan": 1310.4,
-      "is_st": 0,
-      "has_spec_rat": 0,
-      "is_low_liq": 0,
-      "is_risk_excluded": 0,
-      "region_name": "下修博弈区",
-      "region_code": "R4",
-      "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 1.91,
-      "lsm_rank": 163,
-      "dl_rank": 182
+      "dl_rank": 95
     },
     {
       "ticker": "123090",
@@ -143821,8 +143790,39 @@
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 0.3,
+      "lsm_rank": 163,
+      "dl_rank": 233
+    },
+    {
+      "ticker": "127072",
+      "name": "博实转债",
+      "rating": "AA",
+      "stock_code": "002698",
+      "stock_name": "博实股份",
+      "stock_price": 9.61,
+      "conv_price": 14.81,
+      "bond_price": 121.25,
+      "open_price": 121.891,
+      "volume": 107592.0,
+      "rem_scale": 4.5,
+      "model_price": 122.84,
+      "undervaluation": 1.31,
+      "pure_debt_val": 103.0,
+      "double_low": 208.11,
+      "conv_val": 64.89,
+      "premium_rate": 86.86,
+      "sigma": 36.8,
+      "amt_wan": 1310.4,
+      "is_st": 0,
+      "has_spec_rat": 0,
+      "is_low_liq": 0,
+      "is_risk_excluded": 0,
+      "region_name": "下修博弈区",
+      "region_code": "R4",
+      "region_desc": "低于 70% 回售线，博弈下修",
+      "maturity_years": 1.9,
       "lsm_rank": 164,
-      "dl_rank": 231
+      "dl_rank": 184
     },
     {
       "ticker": "123113",
@@ -143853,7 +143853,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 0.43,
       "lsm_rank": 165,
-      "dl_rank": 236
+      "dl_rank": 238
     },
     {
       "ticker": "111021",
@@ -143884,7 +143884,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 3.69,
       "lsm_rank": 166,
-      "dl_rank": 189
+      "dl_rank": 191
     },
     {
       "ticker": "127046",
@@ -143898,8 +143898,8 @@
       "open_price": 113.563,
       "volume": 5085029.0,
       "rem_scale": 11.27,
-      "model_price": 117.84,
-      "undervaluation": 1.03,
+      "model_price": 117.8,
+      "undervaluation": 1.0,
       "pure_debt_val": 105.6,
       "double_low": 141.98,
       "conv_val": 93.06,
@@ -143913,7 +143913,7 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 0.91,
+      "maturity_years": 0.9,
       "lsm_rank": 167,
       "dl_rank": 31
     },
@@ -143929,9 +143929,9 @@
       "open_price": 143.98,
       "volume": 693790.0,
       "rem_scale": 19.64,
-      "model_price": 144.65,
-      "undervaluation": 0.98,
-      "pure_debt_val": 98.3,
+      "model_price": 144.61,
+      "undervaluation": 0.95,
+      "pure_debt_val": 98.4,
       "double_low": 166.31,
       "conv_val": 116.41,
       "premium_rate": 23.06,
@@ -143944,9 +143944,40 @@
       "region_name": "高弹性转股区",
       "region_code": "R2",
       "region_desc": "正股高于转股价，股性凸显",
-      "maturity_years": 3.75,
+      "maturity_years": 3.74,
       "lsm_rank": 168,
       "dl_rank": 67
+    },
+    {
+      "ticker": "123278",
+      "name": "合金转债",
+      "rating": "AA-",
+      "stock_code": "300697",
+      "stock_name": "电工合金",
+      "stock_price": 11.46,
+      "conv_price": 13.98,
+      "bond_price": 132.15,
+      "open_price": 136.2,
+      "volume": 295528.0,
+      "rem_scale": 5.45,
+      "model_price": 133.35,
+      "undervaluation": 0.91,
+      "pure_debt_val": 93.7,
+      "double_low": 193.37,
+      "conv_val": 81.97,
+      "premium_rate": 61.22,
+      "sigma": 45.9,
+      "amt_wan": 3959.3,
+      "is_st": 0,
+      "has_spec_rat": 0,
+      "is_low_liq": 0,
+      "is_risk_excluded": 0,
+      "region_name": "平衡抗跌区",
+      "region_code": "R3",
+      "region_desc": "兼顾纯债底与转股期权",
+      "maturity_years": 5.69,
+      "lsm_rank": 169,
+      "dl_rank": 143
     },
     {
       "ticker": "113710",
@@ -143976,39 +144007,8 @@
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.79,
-      "lsm_rank": 169,
-      "dl_rank": 188
-    },
-    {
-      "ticker": "123278",
-      "name": "合金转债",
-      "rating": "AA-",
-      "stock_code": "300697",
-      "stock_name": "电工合金",
-      "stock_price": 11.46,
-      "conv_price": 13.98,
-      "bond_price": 132.15,
-      "open_price": 136.2,
-      "volume": 295528.0,
-      "rem_scale": 5.45,
-      "model_price": 133.33,
-      "undervaluation": 0.89,
-      "pure_debt_val": 93.7,
-      "double_low": 193.37,
-      "conv_val": 81.97,
-      "premium_rate": 61.22,
-      "sigma": 45.9,
-      "amt_wan": 3959.3,
-      "is_st": 0,
-      "has_spec_rat": 0,
-      "is_low_liq": 0,
-      "is_risk_excluded": 0,
-      "region_name": "平衡抗跌区",
-      "region_code": "R3",
-      "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 5.7,
       "lsm_rank": 170,
-      "dl_rank": 141
+      "dl_rank": 190
     },
     {
       "ticker": "127054",
@@ -144039,7 +144039,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 1.27,
       "lsm_rank": 171,
-      "dl_rank": 99
+      "dl_rank": 101
     },
     {
       "ticker": "127047",
@@ -144099,7 +144099,7 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 1.26,
+      "maturity_years": 1.25,
       "lsm_rank": 173,
       "dl_rank": 75
     },
@@ -144146,7 +144146,7 @@
       "open_price": 132.802,
       "volume": 407770.0,
       "rem_scale": 16.76,
-      "model_price": 131.58,
+      "model_price": 131.57,
       "undervaluation": 0.44,
       "pure_debt_val": 95.5,
       "double_low": 214.04,
@@ -144161,9 +144161,9 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 4.92,
+      "maturity_years": 4.91,
       "lsm_rank": 175,
-      "dl_rank": 199
+      "dl_rank": 201
     },
     {
       "ticker": "127110",
@@ -144223,40 +144223,9 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 1.62,
+      "maturity_years": 1.61,
       "lsm_rank": 177,
       "dl_rank": 45
-    },
-    {
-      "ticker": "118035",
-      "name": "国力转债",
-      "rating": "A+",
-      "stock_code": "688103",
-      "stock_name": "国力电子",
-      "stock_price": 66.75,
-      "conv_price": 62.31,
-      "bond_price": 140.86,
-      "open_price": 140.8,
-      "volume": 1130290.0,
-      "rem_scale": 4.8,
-      "model_price": 141.1,
-      "undervaluation": 0.17,
-      "pure_debt_val": 101.3,
-      "double_low": 172.35,
-      "conv_val": 107.13,
-      "premium_rate": 31.49,
-      "sigma": 69.3,
-      "amt_wan": 16025.5,
-      "is_st": 0,
-      "has_spec_rat": 0,
-      "is_low_liq": 0,
-      "is_risk_excluded": 0,
-      "region_name": "高弹性转股区",
-      "region_code": "R2",
-      "region_desc": "正股高于转股价，股性凸显",
-      "maturity_years": 2.58,
-      "lsm_rank": 178,
-      "dl_rank": 83
     },
     {
       "ticker": "113681",
@@ -144286,39 +144255,8 @@
       "region_code": "R1",
       "region_desc": "正股超 130% 强赎触发线",
       "maturity_years": 3.06,
-      "lsm_rank": 179,
+      "lsm_rank": 178,
       "dl_rank": 22
-    },
-    {
-      "ticker": "118036",
-      "name": "力合转债",
-      "rating": "AA-",
-      "stock_code": "688589",
-      "stock_name": "力合微",
-      "stock_price": 15.15,
-      "conv_price": 18.5,
-      "bond_price": 129.41,
-      "open_price": 130.614,
-      "volume": 219470.0,
-      "rem_scale": 3.8,
-      "model_price": 129.6,
-      "undervaluation": 0.15,
-      "pure_debt_val": 101.2,
-      "double_low": 187.44,
-      "conv_val": 81.89,
-      "premium_rate": 58.03,
-      "sigma": 49.9,
-      "amt_wan": 2853.9,
-      "is_st": 0,
-      "has_spec_rat": 0,
-      "is_low_liq": 0,
-      "is_risk_excluded": 0,
-      "region_name": "平衡抗跌区",
-      "region_code": "R3",
-      "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 2.62,
-      "lsm_rank": 180,
-      "dl_rank": 125
     },
     {
       "ticker": "118074",
@@ -144348,8 +144286,70 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.68,
+      "lsm_rank": 179,
+      "dl_rank": 177
+    },
+    {
+      "ticker": "118036",
+      "name": "力合转债",
+      "rating": "AA-",
+      "stock_code": "688589",
+      "stock_name": "力合微",
+      "stock_price": 15.15,
+      "conv_price": 18.5,
+      "bond_price": 129.41,
+      "open_price": 130.614,
+      "volume": 219470.0,
+      "rem_scale": 3.8,
+      "model_price": 129.57,
+      "undervaluation": 0.13,
+      "pure_debt_val": 101.2,
+      "double_low": 187.44,
+      "conv_val": 81.89,
+      "premium_rate": 58.03,
+      "sigma": 49.9,
+      "amt_wan": 2853.9,
+      "is_st": 0,
+      "has_spec_rat": 0,
+      "is_low_liq": 0,
+      "is_risk_excluded": 0,
+      "region_name": "平衡抗跌区",
+      "region_code": "R3",
+      "region_desc": "兼顾纯债底与转股期权",
+      "maturity_years": 2.61,
+      "lsm_rank": 180,
+      "dl_rank": 127
+    },
+    {
+      "ticker": "118035",
+      "name": "国力转债",
+      "rating": "A+",
+      "stock_code": "688103",
+      "stock_name": "国力电子",
+      "stock_price": 66.75,
+      "conv_price": 62.31,
+      "bond_price": 140.86,
+      "open_price": 140.8,
+      "volume": 1130290.0,
+      "rem_scale": 4.8,
+      "model_price": 141.05,
+      "undervaluation": 0.13,
+      "pure_debt_val": 101.3,
+      "double_low": 172.35,
+      "conv_val": 107.13,
+      "premium_rate": 31.49,
+      "sigma": 69.3,
+      "amt_wan": 16025.5,
+      "is_st": 0,
+      "has_spec_rat": 0,
+      "is_low_liq": 0,
+      "is_risk_excluded": 0,
+      "region_name": "高弹性转股区",
+      "region_code": "R2",
+      "region_desc": "正股高于转股价，股性凸显",
+      "maturity_years": 2.57,
       "lsm_rank": 181,
-      "dl_rank": 175
+      "dl_rank": 84
     },
     {
       "ticker": "113701",
@@ -144380,7 +144380,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.3,
       "lsm_rank": 182,
-      "dl_rank": 165
+      "dl_rank": 167
     },
     {
       "ticker": "113615",
@@ -144411,7 +144411,7 @@
       "region_desc": "正股超 130% 强赎触发线",
       "maturity_years": 0.3,
       "lsm_rank": 183,
-      "dl_rank": 300
+      "dl_rank": 302
     },
     {
       "ticker": "127059",
@@ -144442,7 +144442,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 1.44,
       "lsm_rank": 184,
-      "dl_rank": 106
+      "dl_rank": 108
     },
     {
       "ticker": "123267",
@@ -144473,7 +144473,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.43,
       "lsm_rank": 185,
-      "dl_rank": 243
+      "dl_rank": 245
     },
     {
       "ticker": "127040",
@@ -144566,7 +144566,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 0.3,
       "lsm_rank": 188,
-      "dl_rank": 156
+      "dl_rank": 158
     },
     {
       "ticker": "113708",
@@ -144597,7 +144597,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.66,
       "lsm_rank": 189,
-      "dl_rank": 193
+      "dl_rank": 195
     },
     {
       "ticker": "127034",
@@ -144642,8 +144642,8 @@
       "open_price": 135.036,
       "volume": 253886.0,
       "rem_scale": 5.75,
-      "model_price": 132.95,
-      "undervaluation": -0.62,
+      "model_price": 132.93,
+      "undervaluation": -0.63,
       "pure_debt_val": 93.2,
       "double_low": 220.65,
       "conv_val": 71.59,
@@ -144657,9 +144657,9 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 5.91,
+      "maturity_years": 5.9,
       "lsm_rank": 191,
-      "dl_rank": 210
+      "dl_rank": 212
     },
     {
       "ticker": "113661",
@@ -144690,7 +144690,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 2.04,
       "lsm_rank": 192,
-      "dl_rank": 119
+      "dl_rank": 121
     },
     {
       "ticker": "123237",
@@ -144721,7 +144721,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 3.13,
       "lsm_rank": 193,
-      "dl_rank": 115
+      "dl_rank": 117
     },
     {
       "ticker": "123149",
@@ -144766,8 +144766,8 @@
       "open_price": 117.083,
       "volume": 364710.0,
       "rem_scale": 7.51,
-      "model_price": 117.42,
-      "undervaluation": -0.8,
+      "model_price": 117.41,
+      "undervaluation": -0.81,
       "pure_debt_val": 105.1,
       "double_low": 251.56,
       "conv_val": 50.76,
@@ -144781,9 +144781,9 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 1.08,
+      "maturity_years": 1.07,
       "lsm_rank": 195,
-      "dl_rank": 242
+      "dl_rank": 244
     },
     {
       "ticker": "113631",
@@ -144828,8 +144828,8 @@
       "open_price": 117.494,
       "volume": 154540.0,
       "rem_scale": 4.0,
-      "model_price": 116.33,
-      "undervaluation": -1.03,
+      "model_price": 116.32,
+      "undervaluation": -1.04,
       "pure_debt_val": 101.0,
       "double_low": 196.04,
       "conv_val": 65.85,
@@ -144843,9 +144843,9 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 2.69,
+      "maturity_years": 2.68,
       "lsm_rank": 197,
-      "dl_rank": 147
+      "dl_rank": 149
     },
     {
       "ticker": "111002",
@@ -144938,7 +144938,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 1.64,
       "lsm_rank": 200,
-      "dl_rank": 121
+      "dl_rank": 123
     },
     {
       "ticker": "123286",
@@ -144952,8 +144952,8 @@
       "open_price": 144.0,
       "volume": 688364.0,
       "rem_scale": 8.49,
-      "model_price": 136.57,
-      "undervaluation": -1.4,
+      "model_price": 136.62,
+      "undervaluation": -1.36,
       "pure_debt_val": 93.3,
       "double_low": 212.89,
       "conv_val": 79.42,
@@ -144967,9 +144967,9 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 5.87,
+      "maturity_years": 5.86,
       "lsm_rank": 201,
-      "dl_rank": 195
+      "dl_rank": 197
     },
     {
       "ticker": "113652",
@@ -145000,38 +145000,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 1.68,
       "lsm_rank": 202,
-      "dl_rank": 151
-    },
-    {
-      "ticker": "127064",
-      "name": "杭氧转债",
-      "rating": "AA+",
-      "stock_code": "002430",
-      "stock_name": "杭氧股份",
-      "stock_price": 24.84,
-      "conv_price": 25.47,
-      "bond_price": 129.4,
-      "open_price": 129.001,
-      "volume": 469794.0,
-      "rem_scale": 11.36,
-      "model_price": 127.15,
-      "undervaluation": -1.74,
-      "pure_debt_val": 103.8,
-      "double_low": 162.08,
-      "conv_val": 97.53,
-      "premium_rate": 32.68,
-      "sigma": 48.6,
-      "amt_wan": 6100.9,
-      "is_st": 0,
-      "has_spec_rat": 0,
-      "is_low_liq": 0,
-      "is_risk_excluded": 0,
-      "region_name": "平衡抗跌区",
-      "region_code": "R3",
-      "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 1.58,
-      "lsm_rank": 203,
-      "dl_rank": 63
+      "dl_rank": 153
     },
     {
       "ticker": "127104",
@@ -145061,8 +145030,8 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 3.22,
-      "lsm_rank": 204,
-      "dl_rank": 140
+      "lsm_rank": 203,
+      "dl_rank": 142
     },
     {
       "ticker": "113042",
@@ -145092,8 +145061,39 @@
       "region_code": "R2",
       "region_desc": "正股高于转股价，股性凸显",
       "maturity_years": 0.13,
-      "lsm_rank": 205,
+      "lsm_rank": 204,
       "dl_rank": 11
+    },
+    {
+      "ticker": "127064",
+      "name": "杭氧转债",
+      "rating": "AA+",
+      "stock_code": "002430",
+      "stock_name": "杭氧股份",
+      "stock_price": 24.84,
+      "conv_price": 25.47,
+      "bond_price": 129.4,
+      "open_price": 129.001,
+      "volume": 469794.0,
+      "rem_scale": 11.36,
+      "model_price": 127.08,
+      "undervaluation": -1.79,
+      "pure_debt_val": 103.8,
+      "double_low": 162.08,
+      "conv_val": 97.53,
+      "premium_rate": 32.68,
+      "sigma": 48.6,
+      "amt_wan": 6100.9,
+      "is_st": 0,
+      "has_spec_rat": 0,
+      "is_low_liq": 0,
+      "is_risk_excluded": 0,
+      "region_name": "平衡抗跌区",
+      "region_code": "R3",
+      "region_desc": "兼顾纯债底与转股期权",
+      "maturity_years": 1.57,
+      "lsm_rank": 205,
+      "dl_rank": 63
     },
     {
       "ticker": "123189",
@@ -145169,9 +145169,9 @@
       "open_price": 118.222,
       "volume": 350480.0,
       "rem_scale": 4.54,
-      "model_price": 116.19,
-      "undervaluation": -1.98,
-      "pure_debt_val": 100.0,
+      "model_price": 116.2,
+      "undervaluation": -1.97,
+      "pure_debt_val": 100.1,
       "double_low": 181.08,
       "conv_val": 72.93,
       "premium_rate": 62.54,
@@ -145184,9 +145184,9 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 3.06,
+      "maturity_years": 3.05,
       "lsm_rank": 208,
-      "dl_rank": 105
+      "dl_rank": 107
     },
     {
       "ticker": "123160",
@@ -145217,7 +145217,7 @@
       "region_desc": "正股高于转股价，股性凸显",
       "maturity_years": 1.88,
       "lsm_rank": 209,
-      "dl_rank": 95
+      "dl_rank": 96
     },
     {
       "ticker": "113643",
@@ -145279,7 +145279,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 3.1,
       "lsm_rank": 211,
-      "dl_rank": 187
+      "dl_rank": 189
     },
     {
       "ticker": "111003",
@@ -145310,7 +145310,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 1.36,
       "lsm_rank": 212,
-      "dl_rank": 108
+      "dl_rank": 110
     },
     {
       "ticker": "123165",
@@ -145341,7 +145341,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 1.94,
       "lsm_rank": 213,
-      "dl_rank": 97
+      "dl_rank": 99
     },
     {
       "ticker": "127084",
@@ -145434,7 +145434,7 @@
       "region_desc": "正股超 130% 强赎触发线",
       "maturity_years": 3.59,
       "lsm_rank": 216,
-      "dl_rank": 154
+      "dl_rank": 156
     },
     {
       "ticker": "123223",
@@ -145465,7 +145465,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 2.85,
       "lsm_rank": 217,
-      "dl_rank": 205
+      "dl_rank": 207
     },
     {
       "ticker": "113051",
@@ -145527,7 +145527,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.04,
       "lsm_rank": 219,
-      "dl_rank": 216
+      "dl_rank": 218
     },
     {
       "ticker": "123263",
@@ -145541,9 +145541,9 @@
       "open_price": 141.657,
       "volume": 466400.0,
       "rem_scale": 8.28,
-      "model_price": 137.04,
-      "undervaluation": -2.41,
-      "pure_debt_val": 95.1,
+      "model_price": 136.99,
+      "undervaluation": -2.44,
+      "pure_debt_val": 95.2,
       "double_low": 232.52,
       "conv_val": 73.1,
       "premium_rate": 92.1,
@@ -145556,9 +145556,9 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 5.07,
+      "maturity_years": 5.06,
       "lsm_rank": 220,
-      "dl_rank": 222
+      "dl_rank": 224
     },
     {
       "ticker": "111026",
@@ -145572,8 +145572,8 @@
       "open_price": 141.6,
       "volume": 505520.0,
       "rem_scale": 15.8,
-      "model_price": 133.4,
-      "undervaluation": -2.51,
+      "model_price": 133.36,
+      "undervaluation": -2.54,
       "pure_debt_val": 93.6,
       "double_low": 219.03,
       "conv_val": 75.1,
@@ -145587,9 +145587,9 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 5.72,
+      "maturity_years": 5.71,
       "lsm_rank": 221,
-      "dl_rank": 207
+      "dl_rank": 209
     },
     {
       "ticker": "113054",
@@ -145696,9 +145696,9 @@
       "open_price": 148.479,
       "volume": 1607810.0,
       "rem_scale": 8.72,
-      "model_price": 142.26,
-      "undervaluation": -2.91,
-      "pure_debt_val": 95.1,
+      "model_price": 142.21,
+      "undervaluation": -2.95,
+      "pure_debt_val": 95.2,
       "double_low": 194.24,
       "conv_val": 99.2,
       "premium_rate": 47.71,
@@ -145711,9 +145711,9 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 5.07,
+      "maturity_years": 5.06,
       "lsm_rank": 225,
-      "dl_rank": 144
+      "dl_rank": 146
     },
     {
       "ticker": "118016",
@@ -145727,8 +145727,8 @@
       "open_price": 135.0,
       "volume": 541480.0,
       "rem_scale": 1.68,
-      "model_price": 131.33,
-      "undervaluation": -3.15,
+      "model_price": 131.23,
+      "undervaluation": -3.23,
       "pure_debt_val": 103.5,
       "double_low": 200.87,
       "conv_val": 82.05,
@@ -145742,9 +145742,9 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 1.72,
+      "maturity_years": 1.71,
       "lsm_rank": 226,
-      "dl_rank": 162
+      "dl_rank": 164
     },
     {
       "ticker": "127078",
@@ -145789,9 +145789,9 @@
       "open_price": 120.5,
       "volume": 387413.0,
       "rem_scale": 11.59,
-      "model_price": 115.87,
+      "model_price": 115.86,
       "undervaluation": -3.59,
-      "pure_debt_val": 101.7,
+      "pure_debt_val": 101.8,
       "double_low": 160.07,
       "conv_val": 85.91,
       "premium_rate": 39.89,
@@ -145804,7 +145804,7 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 2.39,
+      "maturity_years": 2.38,
       "lsm_rank": 228,
       "dl_rank": 56
     },
@@ -145820,9 +145820,9 @@
       "open_price": 142.003,
       "volume": 1303937.0,
       "rem_scale": 10.0,
-      "model_price": 135.95,
-      "undervaluation": -3.72,
-      "pure_debt_val": 93.1,
+      "model_price": 135.94,
+      "undervaluation": -3.73,
+      "pure_debt_val": 93.2,
       "double_low": 238.4,
       "conv_val": 71.61,
       "premium_rate": 97.19,
@@ -145835,9 +145835,9 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 5.92,
+      "maturity_years": 5.91,
       "lsm_rank": 229,
-      "dl_rank": 235
+      "dl_rank": 237
     },
     {
       "ticker": "113058",
@@ -145930,7 +145930,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 2.69,
       "lsm_rank": 232,
-      "dl_rank": 137
+      "dl_rank": 139
     },
     {
       "ticker": "127031",
@@ -145944,8 +145944,8 @@
       "open_price": 112.261,
       "volume": 338735.0,
       "rem_scale": 10.0,
-      "model_price": 108.69,
-      "undervaluation": -4.11,
+      "model_price": 108.67,
+      "undervaluation": -4.12,
       "pure_debt_val": 107.0,
       "double_low": 140.29,
       "conv_val": 89.28,
@@ -145959,7 +145959,7 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 0.38,
+      "maturity_years": 0.37,
       "lsm_rank": 233,
       "dl_rank": 30
     },
@@ -145975,7 +145975,7 @@
       "open_price": 129.396,
       "volume": 442920.0,
       "rem_scale": 35.0,
-      "model_price": 123.15,
+      "model_price": 123.16,
       "undervaluation": -4.2,
       "pure_debt_val": 93.9,
       "double_low": 207.22,
@@ -145990,9 +145990,9 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 5.61,
+      "maturity_years": 5.6,
       "lsm_rank": 234,
-      "dl_rank": 178
+      "dl_rank": 180
     },
     {
       "ticker": "113067",
@@ -146006,8 +146006,8 @@
       "open_price": 118.673,
       "volume": 575860.0,
       "rem_scale": 30.0,
-      "model_price": 113.98,
-      "undervaluation": -4.31,
+      "model_price": 114.0,
+      "undervaluation": -4.3,
       "pure_debt_val": 101.0,
       "double_low": 154.51,
       "conv_val": 87.98,
@@ -146021,7 +146021,7 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 2.7,
+      "maturity_years": 2.69,
       "lsm_rank": 235,
       "dl_rank": 48
     },
@@ -146037,8 +146037,8 @@
       "open_price": 146.918,
       "volume": 893026.0,
       "rem_scale": 4.5,
-      "model_price": 139.78,
-      "undervaluation": -4.59,
+      "model_price": 139.83,
+      "undervaluation": -4.55,
       "pure_debt_val": 95.4,
       "double_low": 211.55,
       "conv_val": 88.76,
@@ -146052,9 +146052,9 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 4.97,
+      "maturity_years": 4.96,
       "lsm_rank": 236,
-      "dl_rank": 190
+      "dl_rank": 192
     },
     {
       "ticker": "127050",
@@ -146150,6 +146150,37 @@
       "dl_rank": 40
     },
     {
+      "ticker": "123291",
+      "name": "佐力转债",
+      "rating": "AA",
+      "stock_code": "300181",
+      "stock_name": "佐力药业",
+      "stock_price": 12.28,
+      "conv_price": 13.13,
+      "bond_price": 130.53,
+      "open_price": 129.84,
+      "volume": 531926.0,
+      "rem_scale": 13.71,
+      "model_price": 124.04,
+      "undervaluation": -4.97,
+      "pure_debt_val": 93.1,
+      "double_low": 170.09,
+      "conv_val": 93.53,
+      "premium_rate": 39.56,
+      "sigma": 29.6,
+      "amt_wan": 6954.9,
+      "is_st": 0,
+      "has_spec_rat": 0,
+      "is_low_liq": 0,
+      "is_risk_excluded": 0,
+      "region_name": "平衡抗跌区",
+      "region_code": "R3",
+      "region_desc": "兼顾纯债底与转股期权",
+      "maturity_years": 5.93,
+      "lsm_rank": 240,
+      "dl_rank": 78
+    },
+    {
       "ticker": "127113",
       "name": "长高转债",
       "rating": "AA-",
@@ -146177,8 +146208,8 @@
       "region_code": "R2",
       "region_desc": "正股高于转股价，股性凸显",
       "maturity_years": 5.31,
-      "lsm_rank": 240,
-      "dl_rank": 98
+      "lsm_rank": 241,
+      "dl_rank": 100
     },
     {
       "ticker": "123211",
@@ -146208,8 +146239,8 @@
       "region_code": "R2",
       "region_desc": "正股高于转股价，股性凸显",
       "maturity_years": 2.68,
-      "lsm_rank": 241,
-      "dl_rank": 96
+      "lsm_rank": 242,
+      "dl_rank": 97
     },
     {
       "ticker": "127095",
@@ -146223,8 +146254,8 @@
       "open_price": 126.456,
       "volume": 328168.0,
       "rem_scale": 6.93,
-      "model_price": 119.29,
-      "undervaluation": -5.47,
+      "model_price": 119.32,
+      "undervaluation": -5.45,
       "pure_debt_val": 100.4,
       "double_low": 175.83,
       "conv_val": 84.33,
@@ -146238,9 +146269,9 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 2.93,
-      "lsm_rank": 242,
-      "dl_rank": 91
+      "maturity_years": 2.92,
+      "lsm_rank": 243,
+      "dl_rank": 92
     },
     {
       "ticker": "127093",
@@ -146254,8 +146285,8 @@
       "open_price": 122.226,
       "volume": 27870.0,
       "rem_scale": 2.42,
-      "model_price": 115.51,
-      "undervaluation": -5.47,
+      "model_price": 115.49,
+      "undervaluation": -5.49,
       "pure_debt_val": 100.4,
       "double_low": 182.42,
       "conv_val": 76.27,
@@ -146269,9 +146300,9 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 2.91,
-      "lsm_rank": 243,
-      "dl_rank": 109
+      "maturity_years": 2.9,
+      "lsm_rank": 244,
+      "dl_rank": 111
     },
     {
       "ticker": "111017",
@@ -146301,7 +146332,7 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 2.75,
-      "lsm_rank": 244,
+      "lsm_rank": 245,
       "dl_rank": 38
     },
     {
@@ -146316,8 +146347,8 @@
       "open_price": 154.0,
       "volume": 1917423.0,
       "rem_scale": 18.8,
-      "model_price": 141.84,
-      "undervaluation": -5.75,
+      "model_price": 141.88,
+      "undervaluation": -5.73,
       "pure_debt_val": 93.6,
       "double_low": 203.67,
       "conv_val": 98.26,
@@ -146331,9 +146362,9 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 5.74,
-      "lsm_rank": 245,
-      "dl_rank": 169
+      "maturity_years": 5.73,
+      "lsm_rank": 246,
+      "dl_rank": 171
     },
     {
       "ticker": "123222",
@@ -146347,8 +146378,8 @@
       "open_price": 129.01,
       "volume": 119735.0,
       "rem_scale": 2.44,
-      "model_price": 121.15,
-      "undervaluation": -5.78,
+      "model_price": 121.17,
+      "undervaluation": -5.77,
       "pure_debt_val": 100.7,
       "double_low": 184.45,
       "conv_val": 82.5,
@@ -146362,9 +146393,9 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 2.81,
-      "lsm_rank": 246,
-      "dl_rank": 116
+      "maturity_years": 2.8,
+      "lsm_rank": 247,
+      "dl_rank": 118
     },
     {
       "ticker": "123207",
@@ -146394,8 +146425,8 @@
       "region_code": "R2",
       "region_desc": "正股高于转股价，股性凸显",
       "maturity_years": 2.67,
-      "lsm_rank": 247,
-      "dl_rank": 111
+      "lsm_rank": 248,
+      "dl_rank": 113
     },
     {
       "ticker": "113706",
@@ -146425,8 +146456,8 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.59,
-      "lsm_rank": 248,
-      "dl_rank": 203
+      "lsm_rank": 249,
+      "dl_rank": 205
     },
     {
       "ticker": "113066",
@@ -146456,7 +146487,7 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 2.34,
-      "lsm_rank": 249,
+      "lsm_rank": 250,
       "dl_rank": 44
     },
     {
@@ -146487,8 +146518,8 @@
       "region_code": "R2",
       "region_desc": "正股高于转股价，股性凸显",
       "maturity_years": 2.38,
-      "lsm_rank": 250,
-      "dl_rank": 81
+      "lsm_rank": 251,
+      "dl_rank": 82
     },
     {
       "ticker": "123199",
@@ -146518,7 +146549,7 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 2.58,
-      "lsm_rank": 251,
+      "lsm_rank": 252,
       "dl_rank": 74
     },
     {
@@ -146549,7 +146580,7 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 0.31,
-      "lsm_rank": 252,
+      "lsm_rank": 253,
       "dl_rank": 53
     },
     {
@@ -146580,7 +146611,7 @@
       "region_code": "R2",
       "region_desc": "正股高于转股价，股性凸显",
       "maturity_years": 4.12,
-      "lsm_rank": 253,
+      "lsm_rank": 254,
       "dl_rank": 43
     },
     {
@@ -146611,8 +146642,8 @@
       "region_code": "R2",
       "region_desc": "正股高于转股价，股性凸显",
       "maturity_years": 1.37,
-      "lsm_rank": 254,
-      "dl_rank": 92
+      "lsm_rank": 255,
+      "dl_rank": 93
     },
     {
       "ticker": "118077",
@@ -146642,8 +146673,8 @@
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.89,
-      "lsm_rank": 255,
-      "dl_rank": 285
+      "lsm_rank": 256,
+      "dl_rank": 287
     },
     {
       "ticker": "127109",
@@ -146673,8 +146704,8 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 4.57,
-      "lsm_rank": 256,
-      "dl_rank": 100
+      "lsm_rank": 257,
+      "dl_rank": 102
     },
     {
       "ticker": "123272",
@@ -146704,8 +146735,8 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.56,
-      "lsm_rank": 257,
-      "dl_rank": 130
+      "lsm_rank": 258,
+      "dl_rank": 132
     },
     {
       "ticker": "123276",
@@ -146735,8 +146766,8 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.66,
-      "lsm_rank": 258,
-      "dl_rank": 226
+      "lsm_rank": 259,
+      "dl_rank": 228
     },
     {
       "ticker": "123284",
@@ -146766,8 +146797,8 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.74,
-      "lsm_rank": 259,
-      "dl_rank": 212
+      "lsm_rank": 260,
+      "dl_rank": 214
     },
     {
       "ticker": "123268",
@@ -146797,8 +146828,8 @@
       "region_code": "R2",
       "region_desc": "正股高于转股价，股性凸显",
       "maturity_years": 5.41,
-      "lsm_rank": 260,
-      "dl_rank": 168
+      "lsm_rank": 261,
+      "dl_rank": 170
     },
     {
       "ticker": "113070",
@@ -146827,8 +146858,8 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 4.19,
-      "lsm_rank": 261,
+      "maturity_years": 4.18,
+      "lsm_rank": 262,
       "dl_rank": 41
     },
     {
@@ -146843,7 +146874,7 @@
       "open_price": 162.303,
       "volume": 2316010.0,
       "rem_scale": 8.5,
-      "model_price": 146.04,
+      "model_price": 146.03,
       "undervaluation": -7.64,
       "pure_debt_val": 95.4,
       "double_low": 203.02,
@@ -146858,9 +146889,9 @@
       "region_name": "高弹性转股区",
       "region_code": "R2",
       "region_desc": "正股高于转股价，股性凸显",
-      "maturity_years": 4.96,
-      "lsm_rank": 262,
-      "dl_rank": 166
+      "maturity_years": 4.95,
+      "lsm_rank": 263,
+      "dl_rank": 168
     },
     {
       "ticker": "123279",
@@ -146889,9 +146920,40 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 5.7,
-      "lsm_rank": 263,
-      "dl_rank": 249
+      "maturity_years": 5.69,
+      "lsm_rank": 264,
+      "dl_rank": 251
+    },
+    {
+      "ticker": "127120",
+      "name": "千红转债",
+      "rating": "AA",
+      "stock_code": "002550",
+      "stock_name": "千红制药",
+      "stock_price": 6.42,
+      "conv_price": 6.42,
+      "bond_price": 138.85,
+      "open_price": 138.349,
+      "volume": 359377.0,
+      "rem_scale": 10.0,
+      "model_price": 127.51,
+      "undervaluation": -8.17,
+      "pure_debt_val": 93.1,
+      "double_low": 177.7,
+      "conv_val": 100.0,
+      "premium_rate": 38.85,
+      "sigma": 32.6,
+      "amt_wan": 5020.5,
+      "is_st": 0,
+      "has_spec_rat": 0,
+      "is_low_liq": 0,
+      "is_risk_excluded": 0,
+      "region_name": "平衡抗跌区",
+      "region_code": "R3",
+      "region_desc": "兼顾纯债底与转股期权",
+      "maturity_years": 5.93,
+      "lsm_rank": 265,
+      "dl_rank": 98
     },
     {
       "ticker": "118076",
@@ -146921,8 +146983,8 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.72,
-      "lsm_rank": 264,
-      "dl_rank": 254
+      "lsm_rank": 266,
+      "dl_rank": 256
     },
     {
       "ticker": "123289",
@@ -146952,8 +147014,8 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.9,
-      "lsm_rank": 265,
-      "dl_rank": 80
+      "lsm_rank": 267,
+      "dl_rank": 81
     },
     {
       "ticker": "113673",
@@ -146983,8 +147045,8 @@
       "region_code": "R2",
       "region_desc": "正股高于转股价，股性凸显",
       "maturity_years": 2.67,
-      "lsm_rank": 266,
-      "dl_rank": 146
+      "lsm_rank": 268,
+      "dl_rank": 148
     },
     {
       "ticker": "127055",
@@ -147014,8 +147076,8 @@
       "region_code": "R2",
       "region_desc": "正股高于转股价，股性凸显",
       "maturity_years": 1.29,
-      "lsm_rank": 267,
-      "dl_rank": 131
+      "lsm_rank": 269,
+      "dl_rank": 133
     },
     {
       "ticker": "113646",
@@ -147045,8 +147107,8 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 1.44,
-      "lsm_rank": 268,
-      "dl_rank": 220
+      "lsm_rank": 270,
+      "dl_rank": 222
     },
     {
       "ticker": "113677",
@@ -147060,8 +147122,8 @@
       "open_price": 173.971,
       "volume": 3509640.0,
       "rem_scale": 10.49,
-      "model_price": 148.11,
-      "undervaluation": -10.27,
+      "model_price": 148.06,
+      "undervaluation": -10.3,
       "pure_debt_val": 100.6,
       "double_low": 198.2,
       "conv_val": 123.98,
@@ -147075,9 +147137,9 @@
       "region_name": "高弹性转股区",
       "region_code": "R2",
       "region_desc": "正股高于转股价，股性凸显",
-      "maturity_years": 2.85,
-      "lsm_rank": 269,
-      "dl_rank": 155
+      "maturity_years": 2.84,
+      "lsm_rank": 271,
+      "dl_rank": 157
     },
     {
       "ticker": "123195",
@@ -147091,8 +147153,8 @@
       "open_price": 146.0,
       "volume": 5570589.0,
       "rem_scale": 5.46,
-      "model_price": 129.27,
-      "undervaluation": -10.54,
+      "model_price": 129.25,
+      "undervaluation": -10.55,
       "pure_debt_val": 101.7,
       "double_low": 186.74,
       "conv_val": 101.59,
@@ -147106,9 +147168,9 @@
       "region_name": "高弹性转股区",
       "region_code": "R2",
       "region_desc": "正股高于转股价，股性凸显",
-      "maturity_years": 2.42,
-      "lsm_rank": 270,
-      "dl_rank": 122
+      "maturity_years": 2.41,
+      "lsm_rank": 272,
+      "dl_rank": 124
     },
     {
       "ticker": "123158",
@@ -147138,8 +147200,8 @@
       "region_code": "R2",
       "region_desc": "正股高于转股价，股性凸显",
       "maturity_years": 1.87,
-      "lsm_rank": 271,
-      "dl_rank": 145
+      "lsm_rank": 273,
+      "dl_rank": 147
     },
     {
       "ticker": "118061",
@@ -147169,8 +147231,8 @@
       "region_code": "R2",
       "region_desc": "正股高于转股价，股性凸显",
       "maturity_years": 5.01,
-      "lsm_rank": 272,
-      "dl_rank": 196
+      "lsm_rank": 274,
+      "dl_rank": 198
     },
     {
       "ticker": "127053",
@@ -147200,8 +147262,8 @@
       "region_code": "R1",
       "region_desc": "正股超 130% 强赎触发线",
       "maturity_years": 1.13,
-      "lsm_rank": 273,
-      "dl_rank": 157
+      "lsm_rank": 275,
+      "dl_rank": 159
     },
     {
       "ticker": "123287",
@@ -147231,8 +147293,8 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.87,
-      "lsm_rank": 274,
-      "dl_rank": 253
+      "lsm_rank": 276,
+      "dl_rank": 255
     },
     {
       "ticker": "123131",
@@ -147262,8 +147324,8 @@
       "region_code": "R1",
       "region_desc": "正股超 130% 强赎触发线",
       "maturity_years": 0.99,
-      "lsm_rank": 275,
-      "dl_rank": 120
+      "lsm_rank": 277,
+      "dl_rank": 122
     },
     {
       "ticker": "111024",
@@ -147293,8 +147355,8 @@
       "region_code": "R2",
       "region_desc": "正股高于转股价，股性凸显",
       "maturity_years": 5.11,
-      "lsm_rank": 276,
-      "dl_rank": 208
+      "lsm_rank": 278,
+      "dl_rank": 210
     },
     {
       "ticker": "127117",
@@ -147324,8 +147386,8 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.87,
-      "lsm_rank": 277,
-      "dl_rank": 248
+      "lsm_rank": 279,
+      "dl_rank": 250
     },
     {
       "ticker": "123275",
@@ -147339,8 +147401,8 @@
       "open_price": 160.4,
       "volume": 8953395.0,
       "rem_scale": 5.9,
-      "model_price": 141.1,
-      "undervaluation": -13.44,
+      "model_price": 141.07,
+      "undervaluation": -13.45,
       "pure_debt_val": 93.8,
       "double_low": 233.27,
       "conv_val": 95.73,
@@ -147354,9 +147416,9 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 5.63,
-      "lsm_rank": 278,
-      "dl_rank": 225
+      "maturity_years": 5.62,
+      "lsm_rank": 280,
+      "dl_rank": 227
     },
     {
       "ticker": "118071",
@@ -147386,8 +147448,8 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.61,
-      "lsm_rank": 279,
-      "dl_rank": 266
+      "lsm_rank": 281,
+      "dl_rank": 268
     },
     {
       "ticker": "118069",
@@ -147401,8 +147463,8 @@
       "open_price": 166.8,
       "volume": 3893790.0,
       "rem_scale": 2.67,
-      "model_price": 138.74,
-      "undervaluation": -14.3,
+      "model_price": 138.72,
+      "undervaluation": -14.31,
       "pure_debt_val": 93.9,
       "double_low": 308.09,
       "conv_val": 65.75,
@@ -147416,9 +147478,9 @@
       "region_name": "下修博弈区",
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 5.59,
-      "lsm_rank": 280,
-      "dl_rank": 279
+      "maturity_years": 5.58,
+      "lsm_rank": 282,
+      "dl_rank": 281
     },
     {
       "ticker": "127070",
@@ -147448,8 +147510,8 @@
       "region_code": "R1",
       "region_desc": "正股超 130% 强赎触发线",
       "maturity_years": 1.7,
-      "lsm_rank": 281,
-      "dl_rank": 101
+      "lsm_rank": 283,
+      "dl_rank": 103
     },
     {
       "ticker": "123280",
@@ -147479,8 +147541,8 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.7,
-      "lsm_rank": 282,
-      "dl_rank": 104
+      "lsm_rank": 284,
+      "dl_rank": 106
     },
     {
       "ticker": "110103",
@@ -147510,8 +147572,8 @@
       "region_code": "R2",
       "region_desc": "正股高于转股价，股性凸显",
       "maturity_years": 5.68,
-      "lsm_rank": 283,
-      "dl_rank": 88
+      "lsm_rank": 285,
+      "dl_rank": 89
     },
     {
       "ticker": "118030",
@@ -147541,8 +147603,8 @@
       "region_code": "R1",
       "region_desc": "正股超 130% 强赎触发线",
       "maturity_years": 2.18,
-      "lsm_rank": 284,
-      "dl_rank": 299
+      "lsm_rank": 286,
+      "dl_rank": 301
     },
     {
       "ticker": "118075",
@@ -147572,8 +147634,8 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.7,
-      "lsm_rank": 285,
-      "dl_rank": 246
+      "lsm_rank": 287,
+      "dl_rank": 248
     },
     {
       "ticker": "127092",
@@ -147603,8 +147665,8 @@
       "region_code": "R1",
       "region_desc": "正股超 130% 强赎触发线",
       "maturity_years": 2.87,
-      "lsm_rank": 286,
-      "dl_rank": 239
+      "lsm_rank": 288,
+      "dl_rank": 241
     },
     {
       "ticker": "113704",
@@ -147634,8 +147696,8 @@
       "region_code": "R1",
       "region_desc": "正股超 130% 强赎触发线",
       "maturity_years": 5.58,
-      "lsm_rank": 287,
-      "dl_rank": 114
+      "lsm_rank": 289,
+      "dl_rank": 116
     },
     {
       "ticker": "113707",
@@ -147664,9 +147726,9 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 5.65,
-      "lsm_rank": 288,
-      "dl_rank": 257
+      "maturity_years": 5.64,
+      "lsm_rank": 290,
+      "dl_rank": 259
     },
     {
       "ticker": "123213",
@@ -147696,8 +147758,8 @@
       "region_code": "R1",
       "region_desc": "正股超 130% 强赎触发线",
       "maturity_years": 2.69,
-      "lsm_rank": 289,
-      "dl_rank": 149
+      "lsm_rank": 291,
+      "dl_rank": 151
     },
     {
       "ticker": "127096",
@@ -147727,8 +147789,8 @@
       "region_code": "R1",
       "region_desc": "正股超 130% 强赎触发线",
       "maturity_years": 2.94,
-      "lsm_rank": 290,
-      "dl_rank": 259
+      "lsm_rank": 292,
+      "dl_rank": 261
     },
     {
       "ticker": "127037",
@@ -147757,9 +147819,9 @@
       "region_name": "强赎提示区",
       "region_code": "R1",
       "region_desc": "正股超 130% 强赎触发线",
-      "maturity_years": 0.59,
-      "lsm_rank": 291,
-      "dl_rank": 282
+      "maturity_years": 0.58,
+      "lsm_rank": 293,
+      "dl_rank": 284
     },
     {
       "ticker": "127115",
@@ -147789,8 +147851,8 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.68,
-      "lsm_rank": 292,
-      "dl_rank": 262
+      "lsm_rank": 294,
+      "dl_rank": 264
     },
     {
       "ticker": "118051",
@@ -147820,8 +147882,8 @@
       "region_code": "R1",
       "region_desc": "正股超 130% 强赎触发线",
       "maturity_years": 4.03,
-      "lsm_rank": 293,
-      "dl_rank": 275
+      "lsm_rank": 295,
+      "dl_rank": 277
     },
     {
       "ticker": "123176",
@@ -147850,9 +147912,9 @@
       "region_name": "强赎提示区",
       "region_code": "R1",
       "region_desc": "正股超 130% 强赎触发线",
-      "maturity_years": 2.29,
-      "lsm_rank": 294,
-      "dl_rank": 256
+      "maturity_years": 2.28,
+      "lsm_rank": 296,
+      "dl_rank": 258
     },
     {
       "ticker": "118056",
@@ -147882,8 +147944,8 @@
       "region_code": "R1",
       "region_desc": "正股超 130% 强赎触发线",
       "maturity_years": 4.59,
-      "lsm_rank": 295,
-      "dl_rank": 186
+      "lsm_rank": 297,
+      "dl_rank": 188
     },
     {
       "ticker": "118050",
@@ -147913,8 +147975,8 @@
       "region_code": "R1",
       "region_desc": "正股超 130% 强赎触发线",
       "maturity_years": 3.76,
-      "lsm_rank": 296,
-      "dl_rank": 197
+      "lsm_rank": 298,
+      "dl_rank": 199
     },
     {
       "ticker": "118058",
@@ -147944,8 +148006,8 @@
       "region_code": "R1",
       "region_desc": "正股超 130% 强赎触发线",
       "maturity_years": 4.72,
-      "lsm_rank": 297,
-      "dl_rank": 277
+      "lsm_rank": 299,
+      "dl_rank": 279
     },
     {
       "ticker": "123241",
@@ -147975,8 +148037,8 @@
       "region_code": "R1",
       "region_desc": "正股超 130% 强赎触发线",
       "maturity_years": 3.63,
-      "lsm_rank": 298,
-      "dl_rank": 301
+      "lsm_rank": 300,
+      "dl_rank": 303
     },
     {
       "ticker": "123245",
@@ -148006,8 +148068,8 @@
       "region_code": "R1",
       "region_desc": "正股超 130% 强赎触发线",
       "maturity_years": 3.72,
-      "lsm_rank": 299,
-      "dl_rank": 263
+      "lsm_rank": 301,
+      "dl_rank": 265
     },
     {
       "ticker": "123283",
@@ -148036,9 +148098,9 @@
       "region_name": "平衡抗跌区",
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 5.76,
-      "lsm_rank": 300,
-      "dl_rank": 269
+      "maturity_years": 5.75,
+      "lsm_rank": 302,
+      "dl_rank": 271
     },
     {
       "ticker": "123255",
@@ -148067,9 +148129,9 @@
       "region_name": "强赎提示区",
       "region_code": "R1",
       "region_desc": "正股超 130% 强赎触发线",
-      "maturity_years": 4.38,
-      "lsm_rank": 301,
-      "dl_rank": 289
+      "maturity_years": 4.37,
+      "lsm_rank": 303,
+      "dl_rank": 291
     },
     {
       "ticker": "118064",
@@ -148099,8 +148161,8 @@
       "region_code": "R1",
       "region_desc": "正股超 130% 强赎触发线",
       "maturity_years": 5.14,
-      "lsm_rank": 302,
-      "dl_rank": 272
+      "lsm_rank": 304,
+      "dl_rank": 274
     },
     {
       "ticker": "127080",
@@ -148130,8 +148192,8 @@
       "region_code": "R2",
       "region_desc": "正股高于转股价，股性凸显",
       "maturity_years": 2.18,
-      "lsm_rank": 303,
-      "dl_rank": 286
+      "lsm_rank": 305,
+      "dl_rank": 288
     },
     {
       "ticker": "123270",
@@ -148161,8 +148223,8 @@
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.51,
-      "lsm_rank": 304,
-      "dl_rank": 305
+      "lsm_rank": 306,
+      "dl_rank": 307
     },
     {
       "ticker": "123118",
@@ -148192,8 +148254,8 @@
       "region_code": "R1",
       "region_desc": "正股超 130% 强赎触发线",
       "maturity_years": 0.63,
-      "lsm_rank": 305,
-      "dl_rank": 303
+      "lsm_rank": 307,
+      "dl_rank": 305
     },
     {
       "ticker": "123273",
@@ -148223,8 +148285,8 @@
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 5.57,
-      "lsm_rank": 306,
-      "dl_rank": 306
+      "lsm_rank": 308,
+      "dl_rank": 308
     }
   ]
 }

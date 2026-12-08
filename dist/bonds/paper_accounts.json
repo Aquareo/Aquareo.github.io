@@ -4,7 +4,7 @@
   "session": {
     "market_date": "2026-12-07",
     "today_cst": "2026-12-08",
-    "updated_at": "2026-12-08 05:53:25 CST",
+    "updated_at": "2026-12-08 08:00:08 CST",
     "phase": "EOD_CONFIRMED",
     "trade_dates_tail": [
       "2026-12-01",
@@ -15,10 +15,10 @@
     ]
   },
   "valuation_signal_diag": {
-    "med_price": 123.11,
-    "med_prem": 66.17,
-    "comp_pct": 81.6,
-    "under_pct": 58.0
+    "med_price": 123.49,
+    "med_prem": 65.27,
+    "comp_pct": 82.5,
+    "under_pct": 57.5
   },
   "execution_rules": {
     "initial_capital": 100000.0,
