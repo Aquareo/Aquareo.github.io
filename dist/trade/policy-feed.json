@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-08T22:25:10.352255+08:00",
+  "checkedAt": "2026-12-09T19:20:34.316351+08:00",
   "sources": [
     {
       "id": "csrc",
       "name": "证监会",
       "status": "ok",
-      "matched": 4,
-      "dated": 3,
-      "checkedAt": "2026-12-08T22:25:10.352255+08:00"
+      "matched": 6,
+      "dated": 5,
+      "checkedAt": "2026-12-09T19:20:34.316351+08:00"
     },
     {
       "id": "sse",
@@ -16,7 +16,7 @@
       "status": "ok",
       "matched": 1,
       "dated": 1,
-      "checkedAt": "2026-12-08T22:25:10.352255+08:00"
+      "checkedAt": "2026-12-09T19:20:34.316351+08:00"
     },
     {
       "id": "mof",
@@ -24,7 +24,7 @@
       "status": "no_matches",
       "matched": 0,
       "dated": 0,
-      "checkedAt": "2026-12-08T22:25:10.352255+08:00"
+      "checkedAt": "2026-12-09T19:20:34.316351+08:00"
     },
     {
       "id": "pbc",
@@ -32,7 +32,7 @@
       "status": "ok",
       "matched": 10,
       "dated": 4,
-      "checkedAt": "2026-12-08T22:25:10.352255+08:00"
+      "checkedAt": "2026-12-09T19:20:34.316351+08:00"
     },
     {
       "id": "gov",
@@ -40,10 +40,30 @@
       "status": "ok",
       "matched": 1,
       "dated": 0,
-      "checkedAt": "2026-12-08T22:25:10.352255+08:00"
+      "checkedAt": "2026-12-09T19:20:34.316351+08:00"
     }
   ],
   "items": [
+    {
+      "title": "四川局多措并举大力推动辖区中长期资金入市",
+      "url": "https://www.csrc.gov.cn/sichuan/c101113/c7676280/content.shtml",
+      "date": "2026-12-09",
+      "source": "证监会",
+      "category": "资本市场",
+      "stage": "unreviewed",
+      "direction": "unknown",
+      "detectedAt": "2026-12-09T19:20:34.316351+08:00"
+    },
+    {
+      "title": "内蒙古辖区资本市场月度统计（2026年8月）",
+      "url": "https://www.csrc.gov.cn/neimenggu/c103721/c7676236/content.shtml",
+      "date": "2026-12-09",
+      "source": "证监会",
+      "category": "资本市场",
+      "stage": "unreviewed",
+      "direction": "unknown",
+      "detectedAt": "2026-12-09T19:20:34.316351+08:00"
+    },
     {
       "title": "山东证监局联合北交所举办资本市场服务周山东行系列活动",
       "url": "https://www.csrc.gov.cn/shandong/c100809/c7675624/content.shtml",
