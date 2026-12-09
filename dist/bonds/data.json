@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-09 22:43:26 CST",
+  "updated_at": "2026-12-10 06:36:05 CST",
   "date": "2026-12-09",
   "session": {
     "market_date": "2026-12-09",
-    "today_cst": "2026-12-09",
-    "updated_at": "2026-12-09 22:43:26 CST",
+    "today_cst": "2026-12-10",
+    "updated_at": "2026-12-10 06:36:05 CST",
     "phase": "EOD_CONFIRMED",
     "trade_dates_tail": [
       "2026-12-03",
@@ -120952,8 +120952,8 @@
     "data_status": "OK",
     "session": {
       "market_date": "2026-12-09",
-      "today_cst": "2026-12-09",
-      "updated_at": "2026-12-09 22:43:26 CST",
+      "today_cst": "2026-12-10",
+      "updated_at": "2026-12-10 06:36:05 CST",
       "phase": "EOD_CONFIRMED",
       "trade_dates_tail": [
         "2026-12-03",
@@ -135472,7 +135472,7 @@
     "portfolio": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 0.9918,
+      "nav_net": 0.9975,
       "last_rebal_date": "2026-12-09",
       "holdings": [
         {
@@ -136107,10 +136107,10 @@
         },
         {
           "date": "2026-12-09",
-          "nav_net": 0.9918,
+          "nav_net": 0.9975,
           "holdings_count": 62,
           "delisted_exits": 0,
-          "rebalanced": 1
+          "rebalanced": 0
         }
       ],
       "frozen_since": "2026-11-25"
@@ -136119,7 +136119,7 @@
       "all": {
         "rebalance_freq_days": 5,
         "one_way_cost": 0.001,
-        "nav_net": 0.9918,
+        "nav_net": 0.9975,
         "last_rebal_date": "2026-12-09",
         "holdings": [
           {
@@ -136754,10 +136754,10 @@
           },
           {
             "date": "2026-12-09",
-            "nav_net": 0.9918,
+            "nav_net": 0.9975,
             "holdings_count": 62,
             "delisted_exits": 0,
-            "rebalanced": 1
+            "rebalanced": 0
           }
         ],
         "frozen_since": "2026-11-25"
@@ -136765,7 +136765,7 @@
       "aa_minus": {
         "rebalance_freq_days": 5,
         "one_way_cost": 0.001,
-        "nav_net": 0.991,
+        "nav_net": 0.9956,
         "last_rebal_date": "2026-12-03",
         "holdings": [
           {
@@ -137247,7 +137247,7 @@
           },
           {
             "date": "2026-12-09",
-            "nav_net": 0.991,
+            "nav_net": 0.9956,
             "holdings_count": 45,
             "delisted_exits": 0,
             "rebalanced": 0
@@ -137258,7 +137258,7 @@
       "aa": {
         "rebalance_freq_days": 5,
         "one_way_cost": 0.001,
-        "nav_net": 0.9904,
+        "nav_net": 0.996,
         "last_rebal_date": "2026-12-03",
         "holdings": [
           {
@@ -137587,7 +137587,7 @@
           },
           {
             "date": "2026-12-09",
-            "nav_net": 0.9904,
+            "nav_net": 0.996,
             "holdings_count": 28,
             "delisted_exits": 0,
             "rebalanced": 0
@@ -137598,7 +137598,7 @@
       "aa_plus": {
         "rebalance_freq_days": 5,
         "one_way_cost": 0.001,
-        "nav_net": 0.9859,
+        "nav_net": 0.9919,
         "last_rebal_date": "2026-12-03",
         "holdings": [
           {
@@ -137774,7 +137774,7 @@
           },
           {
             "date": "2026-12-09",
-            "nav_net": 0.9859,
+            "nav_net": 0.9919,
             "holdings_count": 11,
             "delisted_exits": 0,
             "rebalanced": 0
@@ -137785,7 +137785,7 @@
       "aaa": {
         "rebalance_freq_days": 5,
         "one_way_cost": 0.001,
-        "nav_net": 0.9907,
+        "nav_net": 0.9943,
         "last_rebal_date": "2026-12-03",
         "holdings": [
           {
@@ -137907,7 +137907,7 @@
           },
           {
             "date": "2026-12-09",
-            "nav_net": 0.9907,
+            "nav_net": 0.9943,
             "holdings_count": 5,
             "delisted_exits": 0,
             "rebalanced": 0
@@ -146812,37 +146812,6 @@
       "dl_rank": 43
     },
     {
-      "ticker": "113066",
-      "name": "平煤转债",
-      "rating": "AAA",
-      "stock_code": "601666",
-      "stock_name": "平煤股份",
-      "stock_price": 7.31,
-      "conv_price": 7.46,
-      "bond_price": 125.75,
-      "open_price": 126.3,
-      "volume": 304620.0,
-      "rem_scale": 14.27,
-      "model_price": 117.83,
-      "undervaluation": -6.3,
-      "pure_debt_val": 101.9,
-      "double_low": 154.08,
-      "conv_val": 97.99,
-      "premium_rate": 28.33,
-      "sigma": 26.1,
-      "amt_wan": 3829.8,
-      "is_st": 0,
-      "has_spec_rat": 0,
-      "is_low_liq": 0,
-      "is_risk_excluded": 0,
-      "region_name": "平衡抗跌区",
-      "region_code": "R3",
-      "region_desc": "兼顾纯债底与转股期权",
-      "maturity_years": 2.33,
-      "lsm_rank": 246,
-      "dl_rank": 48
-    },
-    {
       "ticker": "123267",
       "name": "珂玛转债",
       "rating": "AA",
@@ -146870,8 +146839,39 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.43,
-      "lsm_rank": 247,
+      "lsm_rank": 246,
       "dl_rank": 243
+    },
+    {
+      "ticker": "113066",
+      "name": "平煤转债",
+      "rating": "AAA",
+      "stock_code": "601666",
+      "stock_name": "平煤股份",
+      "stock_price": 7.31,
+      "conv_price": 7.46,
+      "bond_price": 125.75,
+      "open_price": 126.3,
+      "volume": 304620.0,
+      "rem_scale": 14.27,
+      "model_price": 117.43,
+      "undervaluation": -6.61,
+      "pure_debt_val": 101.9,
+      "double_low": 154.08,
+      "conv_val": 97.99,
+      "premium_rate": 28.33,
+      "sigma": 25.5,
+      "amt_wan": 3829.8,
+      "is_st": 0,
+      "has_spec_rat": 0,
+      "is_low_liq": 0,
+      "is_risk_excluded": 0,
+      "region_name": "平衡抗跌区",
+      "region_code": "R3",
+      "region_desc": "兼顾纯债底与转股期权",
+      "maturity_years": 2.33,
+      "lsm_rank": 247,
+      "dl_rank": 48
     },
     {
       "ticker": "127113",

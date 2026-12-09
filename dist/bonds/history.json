@@ -29823,15 +29823,6 @@
           "double_low": 151.84,
           "region_code": "R2"
         },
-        "113066": {
-          "name": "平煤转债",
-          "rating": "AAA",
-          "bond_price": 125.75,
-          "model_price": 117.83,
-          "undervaluation": -6.3,
-          "double_low": 154.08,
-          "region_code": "R3"
-        },
         "123267": {
           "name": "珂玛转债",
           "rating": "AA",
@@ -29839,6 +29830,15 @@
           "model_price": 136.29,
           "undervaluation": -6.52,
           "double_low": 245.5,
+          "region_code": "R3"
+        },
+        "113066": {
+          "name": "平煤转债",
+          "rating": "AAA",
+          "bond_price": 125.75,
+          "model_price": 117.43,
+          "undervaluation": -6.61,
+          "double_low": 154.08,
           "region_code": "R3"
         },
         "127113": {
@@ -30396,7 +30396,7 @@
   "portfolio_ledger": {
     "rebalance_freq_days": 5,
     "one_way_cost": 0.001,
-    "nav_net": 0.9918,
+    "nav_net": 0.9975,
     "last_rebal_date": "2026-12-09",
     "holdings": [
       {
@@ -31031,10 +31031,10 @@
       },
       {
         "date": "2026-12-09",
-        "nav_net": 0.9918,
+        "nav_net": 0.9975,
         "holdings_count": 62,
         "delisted_exits": 0,
-        "rebalanced": 1
+        "rebalanced": 0
       }
     ],
     "frozen_since": "2026-11-25"
@@ -31617,7 +31617,7 @@
     "aa_plus": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 0.9859,
+      "nav_net": 0.9919,
       "last_rebal_date": "2026-12-03",
       "holdings": [
         {
@@ -31793,7 +31793,7 @@
         },
         {
           "date": "2026-12-09",
-          "nav_net": 0.9859,
+          "nav_net": 0.9919,
           "holdings_count": 11,
           "delisted_exits": 0,
           "rebalanced": 0
@@ -31804,7 +31804,7 @@
     "aaa": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 0.9907,
+      "nav_net": 0.9943,
       "last_rebal_date": "2026-12-03",
       "holdings": [
         {
@@ -31926,7 +31926,7 @@
         },
         {
           "date": "2026-12-09",
-          "nav_net": 0.9907,
+          "nav_net": 0.9943,
           "holdings_count": 5,
           "delisted_exits": 0,
           "rebalanced": 0
@@ -31937,7 +31937,7 @@
     "all": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 0.9918,
+      "nav_net": 0.9975,
       "last_rebal_date": "2026-12-09",
       "holdings": [
         {
@@ -32572,10 +32572,10 @@
         },
         {
           "date": "2026-12-09",
-          "nav_net": 0.9918,
+          "nav_net": 0.9975,
           "holdings_count": 62,
           "delisted_exits": 0,
-          "rebalanced": 1
+          "rebalanced": 0
         }
       ],
       "frozen_since": "2026-11-25"
@@ -32583,7 +32583,7 @@
     "aa_minus": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 0.991,
+      "nav_net": 0.9956,
       "last_rebal_date": "2026-12-03",
       "holdings": [
         {
@@ -33065,7 +33065,7 @@
         },
         {
           "date": "2026-12-09",
-          "nav_net": 0.991,
+          "nav_net": 0.9956,
           "holdings_count": 45,
           "delisted_exits": 0,
           "rebalanced": 0
@@ -33076,7 +33076,7 @@
     "aa": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 0.9904,
+      "nav_net": 0.996,
       "last_rebal_date": "2026-12-03",
       "holdings": [
         {
@@ -33405,7 +33405,7 @@
         },
         {
           "date": "2026-12-09",
-          "nav_net": 0.9904,
+          "nav_net": 0.996,
           "holdings_count": 28,
           "delisted_exits": 0,
           "rebalanced": 0
