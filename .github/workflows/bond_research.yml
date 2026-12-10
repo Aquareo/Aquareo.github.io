@@ -4,6 +4,11 @@ on:
   schedule:
     # 19:15 China time, Monday-Friday (after data vendors settle).
     - cron: '15 11 * * 1-5'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/bond_research.yml'
+      - 'tools/refresh_research.py'
   workflow_dispatch:
 
 permissions:
