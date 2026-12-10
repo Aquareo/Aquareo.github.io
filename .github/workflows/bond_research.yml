@@ -39,6 +39,7 @@ jobs:
       - name: Compile research scripts
         run: python -m compileall -q tools update_website.py
       - name: Restore historical source and exact-input LSM cache
+        id: historical-cache
         uses: actions/cache/restore@v4
         with:
           path: .cache_bonds
@@ -49,6 +50,8 @@ jobs:
         run: python tools/refresh_research.py --check
       - name: Rebuild historical research
         if: steps.check.outputs.publish == 'true'
+        env:
+          RECOVER_VALIDATED_CACHE: ${{ steps.historical-cache.outputs.cache-matched-key == 'bonds-research-v1-48591726974-1' }}
         run: python tools/refresh_research.py
       - name: Preserve source and valuation cache even if research fails
         if: always() && steps.check.outputs.publish == 'true'
@@ -61,6 +64,7 @@ jobs:
         with:
           name: bond-research
           path: .research-output/*.json
+          include-hidden-files: true
           if-no-files-found: error
 
   publish:

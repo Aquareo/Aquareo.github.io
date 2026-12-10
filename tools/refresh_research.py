@@ -139,17 +139,35 @@ def main():
         return
     STAGE.mkdir(exist_ok=True)
     CACHE.mkdir(exist_ok=True)
-    run("fetch_all_cbs.py", "--cache-dir", CACHE, "--workers", 4)
-    run("fetch_free_ratings.py", "--out", CACHE / "rating_events_all.csv", "--all-changed")
-    run("fetch_risk_events.py", "--out-dir", CACHE, "--ratings-csv", CACHE / "rating_events_all.csv")
-    run("run_full_validation.py", "--cache-dir", CACHE, "--out", STAGE / "research_validation.json")
+    # Recover only the exact cache from the run that already passed all research
+    # checks on 2026-12-10, but lost its output at the artifact upload step.
+    # Never reuse that panel for a different completed market session.
+    recover = False
+    if os.environ.get("RECOVER_VALIDATED_CACHE") == "true" and expected == "2026-12-10":
+        import pickle
+        required = ["panel_audit.pkl", "panel_pro.pkl", "rating_events_all.csv",
+                    "st_intervals.csv", "default_risk_events.csv"]
+        if all((CACHE / name).is_file() for name in required):
+            with (CACHE / "panel_audit.pkl").open("rb") as f:
+                audit = pickle.load(f)
+            recover = audit["cal_dates"][-1] == expected
+            del audit
+    if recover:
+        print("Reusing validated 2026-12-10 source and valuation cache; regenerating research outputs.", flush=True)
+        run("run_full_validation.py", "--cache-dir", CACHE, "--analyze-only", "--out", STAGE / "research_validation.json")
+    else:
+        run("fetch_all_cbs.py", "--cache-dir", CACHE, "--workers", 4)
+        run("fetch_free_ratings.py", "--out", CACHE / "rating_events_all.csv", "--all-changed")
+        run("fetch_risk_events.py", "--out-dir", CACHE, "--ratings-csv", CACHE / "rating_events_all.csv")
+        run("run_full_validation.py", "--cache-dir", CACHE, "--out", STAGE / "research_validation.json")
     for pool, grades in POOLS.items():
         run("run_high_grade_validation.py", "--panel", CACHE / "panel_audit.pkl",
             "--ratings-csv", CACHE / "rating_events_all.csv", "--grades", grades,
             "--out", STAGE / f"research_validation_{pool}.json")
     run("run_strategy_experiments.py", "--cache-dir", CACHE, "--panel", CACHE / "panel_audit.pkl",
         "--out", STAGE / "research_experiments.json")
-    run("build_pro_panel.py", "--cache-dir", CACHE)
+    if not recover:
+        run("build_pro_panel.py", "--cache-dir", CACHE)
     run("run_pro_benchmarks.py", "--cache-dir", CACHE, "--out", STAGE / "research_pro.json")
     run("run_market_timing.py", "--cache-dir", CACHE, "--out", STAGE / "research_timing.json")
     run("build_daily_payload.py", "--cache-dir", CACHE, "--out-dir", STAGE)
