@@ -36,8 +36,15 @@ def required_date():
     import akshare as ak
     import pandas as pd
     now = datetime.now(ZoneInfo("Asia/Shanghai"))
-    calendar = ak.tool_trade_date_hist_sina()
-    dates = sorted(pd.to_datetime(calendar["trade_date"]).dt.strftime("%Y-%m-%d").unique())
+    # AkShare renamed this endpoint in 1.20.45; support both releases.
+    calendar_fn = getattr(ak, "calendar_trade_date_hist_sina", None)
+    if calendar_fn is None:
+        calendar_fn = ak.tool_trade_date_hist_sina
+    calendar = calendar_fn()
+    date_col = next((c for c in ("trade_date", "date", "交易日期") if c in calendar.columns), None)
+    if date_col is None:
+        raise RuntimeError(f"Unrecognized calendar columns: {list(calendar.columns)}")
+    dates = sorted(pd.to_datetime(calendar[date_col], errors="coerce").dropna().dt.strftime("%Y-%m-%d").unique())
     today = now.date().isoformat()
     if not dates or dates[-1] < today:
         raise RuntimeError("Exchange trading calendar does not cover today")
