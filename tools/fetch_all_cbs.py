@@ -14,6 +14,8 @@ Usage:
 """
 
 import argparse
+from datetime import datetime
+from zoneinfo import ZoneInfo
 import pickle
 import re
 import time
@@ -48,8 +50,7 @@ def parse_coupons(explain: str) -> list:
 def fetch_stock_one(args):
     scode, stk_dir = args
     p = Path(stk_dir) / f"{scode}.pkl"
-    if p.exists():
-        return scode, True
+    # The history endpoint returns the complete series; refresh rather than freeze the cache.
     s_pref = "sh" if scode.startswith("6") else "sz"
     for attempt in range(4):
         try:
@@ -70,8 +71,17 @@ def fetch_cb_one(args):
     row, cb_dir = args
     code = str(row["债券代码"]).strip()
     p = Path(cb_dir) / f"{code}.pkl"
+    # Only skip a genuinely terminated bond with a cached terminal history.
     if p.exists():
-        return code, True
+        try:
+            with p.open("rb") as f:
+                old = pickle.load(f)
+            end = pd.to_datetime(old["meta"].get("delist_date"), errors="coerce")
+            last = pd.to_datetime(old["b_hist"]["date"]).max()
+            if pd.notna(end) and end <= pd.Timestamp.today().normalize() - pd.Timedelta(days=7) and last >= end - pd.Timedelta(days=30):
+                return code, True
+        except Exception:
+            pass
 
     b_pref = "sh" if code.startswith(("11", "13")) else "sz"
     for attempt in range(4):
@@ -128,9 +138,11 @@ def main():
     stk_dir.mkdir(parents=True, exist_ok=True)
 
     df_em = ak.bond_cb_list_em()
+    if df_em is None or df_em.empty:
+        raise RuntimeError("Empty historical bond registry")
     df_em["上市时间_dt"] = pd.to_datetime(df_em["上市时间"], errors="coerce")
     cand = df_em[
-        df_em["上市时间_dt"].between("2017-01-01", "2026-10-15")
+        df_em["上市时间_dt"].between("2017-01-01", datetime.now(ZoneInfo("Asia/Shanghai")).date().isoformat())
         & df_em["债券代码"].astype(str).str.startswith(("11", "12", "13"))
         & df_em["正股代码"].astype(str).str.match(r"^(0|3|6)\d{5}$")
     ].copy()
@@ -159,6 +171,8 @@ def main():
                 print(f"  CBs {i}/{len(futs)} (ok={ok_cb})", flush=True)
 
     print(f"DONE fetching: stocks={ok_stk}/{len(stock_codes)}, cbs={ok_cb}/{len(rows)}", flush=True)
+    if not rows or not stock_codes or ok_stk / len(stock_codes) < 0.95 or ok_cb / len(rows) < 0.95:
+        raise RuntimeError("History download coverage below 95%; refusing to publish incomplete research")
 
 
 if __name__ == "__main__":

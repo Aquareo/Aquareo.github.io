@@ -171,7 +171,7 @@ def fetch_active_pool(max_bonds: int = 500):
         df_rt = ak.bond_cb_realtime_sina()
         if df_rt is not None and not df_rt.empty:
             for _, r in df_rt.iterrows():
-                code = str(r.get("code", "")).strip()
+                code = re.sub(r"^(sh|sz)", "", str(r.get("code", "")).strip(), flags=re.I)
                 if code in pool:
                     op = pd.to_numeric(r.get("open"), errors="coerce")
                     vol = pd.to_numeric(r.get("volume"), errors="coerce")
@@ -201,7 +201,7 @@ def fetch_active_pool(max_bonds: int = 500):
         pass
 
     if not pool:
-        return get_default_bonds_pool()
+        raise RuntimeError("No live bond data; refusing to publish demo prices")
     return list(pool.values())[:max_bonds]
 
 
@@ -548,8 +548,9 @@ def generate_page_and_data():
 
     existing_data = _load_json_if_exists(dist_dir / "data.json")
     evaluated = load_live_pool(existing_data.get("all_bonds", []))
-    if len(evaluated) < 50 and len(existing_data.get("all_bonds", [])) >= 100:
-        evaluated = existing_data["all_bonds"]
+    previous_count = len(existing_data.get("all_bonds", []))
+    if len(evaluated) < max(50, int(previous_count * 0.8)):
+        raise RuntimeError(f"Live coverage too low ({len(evaluated)} vs prior {previous_count}); preserving published data and paper ledger")
 
     lsm_sorted = sorted(evaluated, key=lambda x: x["undervaluation"], reverse=True)
     dl_sorted = sorted(evaluated, key=lambda x: x["double_low"], reverse=False)
@@ -560,6 +561,32 @@ def generate_page_and_data():
         b["dl_rank"] = dl_rank[b["ticker"]]
         b["rating"] = norm_rating(b.get("rating"))
 
+    research_fields = load_research_fields(dist_dir)
+    timing_full = _load_json_if_exists(dist_dir / "research_timing.json")
+
+    live_ledger = update_live_history(dist_dir, market_date_str, lsm_sorted)
+    paper_accounts = update_paper_accounts(dist_dir, lsm_sorted, session, timing_ref=timing_full)
+
+    data_payload = sanitize_json({
+        "updated_at": update_time_str,
+        "date": market_date_str,
+        "session": session,
+        "author": "Yu Liu (刘宇) · The Chinese University of Hong Kong, Shenzhen",
+        "paper_ref": "arXiv:2409.06496v7",
+        "paper_url": "https://arxiv.org/abs/2409.06496",
+        "frozen_params": FROZEN_PARAMS,
+        "pool_size": len(lsm_sorted),
+        **research_fields,
+        "paper_accounts": paper_accounts,
+        "live_ledger": live_ledger,
+        "lsm_top10": lsm_sorted[:10],
+        "double_low_top10": dl_sorted[:10],
+        "all_bonds": lsm_sorted,
+    })
+    write_page(dist_dir, data_payload)
+
+
+def load_research_fields(dist_dir):
     research_pools = {
         "all": _load_json_if_exists(dist_dir / "research_validation.json"),
         "aa_minus": _load_json_if_exists(dist_dir / "research_validation_aa_minus.json"),
@@ -606,33 +633,32 @@ def generate_page_and_data():
         "position_sizing": timing_full.get("position_sizing", {}),
     } if timing_full else {}
 
-    live_ledger = update_live_history(dist_dir, market_date_str, lsm_sorted)
-    paper_accounts = update_paper_accounts(dist_dir, lsm_sorted, session, timing_ref=timing_full)
-
-    data_payload = sanitize_json({
-        "updated_at": update_time_str,
-        "date": market_date_str,
-        "session": session,
-        "author": "Yu Liu (刘宇) · The Chinese University of Hong Kong, Shenzhen",
-        "paper_ref": "arXiv:2409.06496v7",
-        "paper_url": "https://arxiv.org/abs/2409.06496",
-        "frozen_params": FROZEN_PARAMS,
-        "pool_size": len(lsm_sorted),
+    nav_dates = exp_full.get("meta", {}).get("nav_dates", [])
+    validation_end = research_pools["all"].get("universe", {}).get("end_date")
+    return {
         "research": research_pools["all"],
         "research_pools": research_pools,
         "exp_summary": exp_inline,
         "pro_summary": pro_inline,
         "timing_summary": timing_inline,
-        "paper_accounts": paper_accounts,
-        "live_ledger": live_ledger,
-        "lsm_top10": lsm_sorted[:10],
-        "double_low_top10": dl_sorted[:10],
-        "all_bonds": lsm_sorted,
-    })
+        "research_as_of": nav_dates[-1] if nav_dates else None,
+        "validation_as_of": validation_end,
+    }
 
+
+def write_page(dist_dir, data_payload):
     (dist_dir / "data.json").write_text(json.dumps(data_payload, ensure_ascii=False, indent=2, allow_nan=False), encoding="utf-8")
     (dist_dir / "index.html").write_text(build_clean_html(data_payload), encoding="utf-8")
-    print(f"Generated 5-module CB Quant Workbench at {dist_dir / 'index.html'} (live_pool={len(lsm_sorted)}, market_date={market_date_str}, phase={session['phase']})")
+
+
+def refresh_research_only():
+    """Rebuild embedded research without fetching quotes or modifying any trading ledger."""
+    dist_dir = Path(__file__).resolve().parent / "dist" / "bonds"
+    data = _load_json_if_exists(dist_dir / "data.json")
+    if not data or not data.get("all_bonds"):
+        raise RuntimeError("Missing existing live payload")
+    data.update(load_research_fields(dist_dir))
+    write_page(dist_dir, sanitize_json(data))
 
 
 def build_clean_html(data: dict) -> str:
@@ -1832,7 +1858,7 @@ function renderStatus() {
   document.getElementById("researchStatusText").innerHTML =
     `当前筛选：<strong>${POOLS[curPool].label} · ${rTxt}</strong>（历史 ${cov.unique_bonds || (R().universe||{}).total_bonds || 0} 只 · 实盘 <strong>${lp.length}</strong> 只）`;
   document.getElementById("sessionBannerRight").textContent =
-    `行情日 ${sess.market_date || DATA.date} (${sess.phase || "EOD"}) · 系统更新 ${DATA.updated_at}`;
+    `行情日 ${sess.market_date || DATA.date} (${sess.phase || "EOD"}) · 回测截止 ${DATA.research_as_of || ((EXP.meta || {}).nav_dates || []).slice(-1)[0] || "未知"} · 统计样本截止 ${DATA.validation_as_of || "未知"} · 系统更新 ${DATA.updated_at}`;
   const w = document.getElementById("poolWarnBanner");
   if (curPool === "aaa") {
     w.style.display = "block";
@@ -2445,10 +2471,10 @@ document.querySelectorAll("#resIcPills .pill").forEach(b => b.addEventListener("
 renderAll();
 // Load full 450-grid, exact daily NAVs & daily Rank IC series asynchronously
 Promise.all([
-  fetch("research_experiments.json").then(r => r.ok ? r.json() : null).catch(() => null),
-  fetch("daily_navs.json").then(r => r.ok ? r.json() : null).catch(() => null),
-  fetch("daily_ic.json").then(r => r.ok ? r.json() : null).catch(() => null),
-  fetch("paper_accounts.json").then(r => r.ok ? r.json() : null).catch(() => null),
+  fetch("research_experiments.json", {cache: "no-cache"}).then(r => r.ok ? r.json() : null).catch(() => null),
+  fetch("daily_navs.json", {cache: "no-cache"}).then(r => r.ok ? r.json() : null).catch(() => null),
+  fetch("daily_ic.json", {cache: "no-cache"}).then(r => r.ok ? r.json() : null).catch(() => null),
+  fetch("paper_accounts.json", {cache: "no-cache"}).then(r => r.ok ? r.json() : null).catch(() => null),
 ]).then(([fullExp, dNavs, dIc, pAcc]) => {
   if (fullExp && fullExp.grid) indexExp(fullExp);
   if (dNavs && dNavs.dates) DAILY_NAVS = dNavs;
@@ -2465,4 +2491,8 @@ Promise.all([
 
 
 if __name__ == "__main__":
-    generate_page_and_data()
+    import sys
+    if "--research-only" in sys.argv:
+        refresh_research_only()
+    else:
+        generate_page_and_data()

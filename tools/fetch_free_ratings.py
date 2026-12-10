@@ -17,6 +17,8 @@ Usage:
 """
 
 import argparse
+from datetime import datetime
+from zoneinfo import ZoneInfo
 import io
 import re
 import time
@@ -48,7 +50,7 @@ def fetch_cninfo_bond_events(code: str, name: str, stock_code: str, iss_dt: str)
             try:
                 part = ak.stock_zh_a_disclosure_report_cninfo(
                     symbol=stock_code, market="沪深京", keyword=kw, category="",
-                    start_date=iss_dt or "20170101", end_date="20261201"
+                    start_date=iss_dt or "20170101", end_date=datetime.now(ZoneInfo("Asia/Shanghai")).strftime("%Y%m%d")
                 )
                 if part is not None and not part.empty:
                     frames.append(part)
@@ -140,7 +142,7 @@ def main():
             time.sleep(2.0 * (attempt + 1))
     df_em["上市时间_dt"] = pd.to_datetime(df_em["上市时间"], errors="coerce")
     cand = df_em[
-        df_em["上市时间_dt"].between("2017-01-01", "2026-10-15")
+        df_em["上市时间_dt"].between("2017-01-01", datetime.now(ZoneInfo("Asia/Shanghai")).date().isoformat())
         & df_em["债券代码"].astype(str).str.startswith(("11", "12", "13"))
         & df_em["正股代码"].astype(str).str.match(r"^(0|3|6)\d{5}$")
     ].copy()

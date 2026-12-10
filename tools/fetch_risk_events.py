@@ -11,6 +11,8 @@ Usage:
 """
 
 import argparse
+from datetime import datetime
+from zoneinfo import ZoneInfo
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import re
@@ -49,7 +51,7 @@ def fetch_cninfo_st_intervals(stock_code: str) -> list:
             try:
                 part = ak.stock_zh_a_disclosure_report_cninfo(
                     symbol=stock_code, market="沪深京", keyword=kw, category="",
-                    start_date="20170101", end_date="20261201",
+                    start_date="20170101", end_date=datetime.now(ZoneInfo("Asia/Shanghai")).strftime("%Y%m%d"),
                 )
                 if part is not None and not part.empty:
                     frames.append(part)
@@ -90,7 +92,7 @@ def fetch_cninfo_default_warnings(code: str, name: str, stock_code: str) -> list
             try:
                 part = ak.stock_zh_a_disclosure_report_cninfo(
                     symbol=stock_code, market="沪深京", keyword=kw, category="",
-                    start_date="20180101", end_date="20261201",
+                    start_date="20180101", end_date=datetime.now(ZoneInfo("Asia/Shanghai")).strftime("%Y%m%d"),
                 )
                 if part is not None and not part.empty:
                     frames.append(part)
@@ -127,7 +129,7 @@ def main():
     df_em = ak.bond_cb_list_em()
     df_em["上市时间_dt"] = pd.to_datetime(df_em["上市时间"], errors="coerce")
     cand = df_em[
-        df_em["上市时间_dt"].between("2017-01-01", "2026-10-15")
+        df_em["上市时间_dt"].between("2017-01-01", datetime.now(ZoneInfo("Asia/Shanghai")).date().isoformat())
         & df_em["债券代码"].astype(str).str.startswith(("11", "12", "13"))
         & df_em["正股代码"].astype(str).str.match(r"^(0|3|6)\d{5}$")
     ].copy()

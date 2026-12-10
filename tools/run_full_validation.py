@@ -16,6 +16,10 @@ Usage:
 """
 
 import argparse
+import hashlib
+import os
+from datetime import datetime
+from zoneinfo import ZoneInfo
 import json
 import math
 import pickle
@@ -85,7 +89,7 @@ def build_global_calendar(cb_files: list) -> list:
         b_hist = obj["b_hist"]
         for d in b_hist["date"].drop_duplicates():
             ds = pd.Timestamp(d).strftime("%Y-%m-%d")
-            if "2020-01-02" <= ds <= "2026-12-31":
+            if "2020-01-02" <= ds <= datetime.now(ZoneInfo("Asia/Shanghai")).date().isoformat():
                 date_counts[ds] = date_counts.get(ds, 0) + 1
     cal = sorted(d for d, cnt in date_counts.items() if cnt >= 20)
     return cal
@@ -162,6 +166,22 @@ def process_single_bond(args):
     v_noreset = np.full(n_rows, np.nan)
     cutoff_dt = pd.Timestamp("2019-12-20")
 
+    # Cache only the expensive deterministic LSM valuations, not forward returns or execution state.
+    # Keys include all variable pricing inputs and the model/engine source fingerprint.
+    price_dir = Path(cb_file_str).parent.parent / "lsm_prices"
+    price_dir.mkdir(parents=True, exist_ok=True)
+    price_path = price_dir / (Path(cb_file_str).stem + ".pkl")
+    fingerprint = hashlib.sha256(Path(__file__).read_bytes() + (ROOT / "cb_pricing_model.py").read_bytes()).hexdigest()
+    old_prices = {}
+    if price_path.exists():
+        try:
+            with price_path.open("rb") as f:
+                saved = pickle.load(f)
+            if saved.get("fingerprint") == fingerprint:
+                old_prices = saved["prices"]
+        except Exception:
+            pass
+    prices = {}
     for k in range(25, n_rows):
         dt = dates_pd.iloc[k]
         if dt < cutoff_dt:
@@ -173,6 +193,11 @@ def process_single_bond(args):
         C0 = float(c_arr[k])
         sig = float(vols[k])
 
+        key = (dt.strftime("%Y-%m-%d"), S0, C0, T_rem, sig)
+        if key in old_prices:
+            v_four[k], v_single[k], v_noreset[k] = old_prices[key]
+            prices[key] = old_prices[key]
+            continue
         v_four[k] = price_ccb_four_region_lsm(
             S0=S0, C0=C0, FV=100.0, maturity_years=T_rem,
             r=0.025, q=0.0, sigma=sig, p_reset=0.80, B=108.0,
@@ -188,6 +213,13 @@ def process_single_bond(args):
             r=0.025, q=0.0, sigma=sig, p_reset=0.0, B=108.0,
             n_steps=12, M=400, seed=42, segmented=True
         )
+
+        prices[key] = (v_four[k], v_single[k], v_noreset[k])
+
+    temp_price_path = price_path.with_suffix(".tmp")
+    with temp_price_path.open("wb") as f:
+        pickle.dump({"fingerprint": fingerprint, "prices": prices}, f, protocol=pickle.HIGHEST_PROTOCOL)
+    os.replace(temp_price_path, price_path)
 
     # Map bond series onto EXACT Global Market Calendar (T_cal days)
     T_cal = len(cal_dates)
@@ -362,7 +394,7 @@ def main():
     t0 = time.time()
     frames = []
     exec_map = {}
-    with ProcessPoolExecutor(max_workers=8) as ex:
+    with ProcessPoolExecutor(max_workers=min(8, os.cpu_count() or 2)) as ex:
         futs = [ex.submit(process_single_bond, (p, str(stk_dir), cal_dates, cal_map)) for p in cb_files]
         for i, fut in enumerate(as_completed(futs), 1):
             res = fut.result()
