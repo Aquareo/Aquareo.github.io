@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-10 07:28:04 CST",
+  "updated_at": "2026-12-10 09:05:05 CST",
   "date": "2026-12-09",
   "session": {
     "market_date": "2026-12-09",
     "today_cst": "2026-12-10",
-    "updated_at": "2026-12-10 07:28:04 CST",
-    "phase": "EOD_CONFIRMED",
+    "updated_at": "2026-12-10 09:05:05 CST",
+    "phase": "PREOPEN",
     "trade_dates_tail": [
-      "2026-12-03",
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
     ]
   },
   "author": "Yu Liu (刘宇) · The Chinese University of Hong Kong, Shenzhen",
@@ -120953,14 +120953,14 @@
     "session": {
       "market_date": "2026-12-09",
       "today_cst": "2026-12-10",
-      "updated_at": "2026-12-10 07:28:04 CST",
-      "phase": "EOD_CONFIRMED",
+      "updated_at": "2026-12-10 09:05:05 CST",
+      "phase": "PREOPEN",
       "trade_dates_tail": [
-        "2026-12-03",
         "2026-12-04",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ]
     },
     "valuation_signal_diag": {
@@ -141539,7 +141539,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 2.69,
       "lsm_rank": 75,
-      "dl_rank": 149
+      "dl_rank": 148
     },
     {
       "ticker": "113702",
@@ -142686,7 +142686,7 @@
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 3.1,
       "lsm_rank": 112,
-      "dl_rank": 141
+      "dl_rank": 140
     },
     {
       "ticker": "123183",
@@ -144608,7 +144608,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.58,
       "lsm_rank": 174,
-      "dl_rank": 140
+      "dl_rank": 141
     },
     {
       "ticker": "127110",
@@ -145445,7 +145445,7 @@
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.69,
       "lsm_rank": 201,
-      "dl_rank": 148
+      "dl_rank": 149
     },
     {
       "ticker": "127099",
