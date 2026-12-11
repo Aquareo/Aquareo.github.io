@@ -4,21 +4,21 @@
   "session": {
     "market_date": "2026-12-10",
     "today_cst": "2026-12-11",
-    "updated_at": "2026-12-11 08:23:39 CST",
-    "phase": "EOD_CONFIRMED",
+    "updated_at": "2026-12-11 09:33:46 CST",
+    "phase": "PREOPEN",
     "trade_dates_tail": [
-      "2026-12-04",
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ]
   },
   "valuation_signal_diag": {
-    "med_price": 126.0,
-    "med_prem": 62.1,
-    "comp_pct": 86.1,
-    "under_pct": 52.7
+    "med_price": 146.01,
+    "med_prem": 40.9,
+    "comp_pct": 91.1,
+    "under_pct": 35.6
   },
   "execution_rules": {
     "initial_capital": 100000.0,
