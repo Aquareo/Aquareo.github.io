@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-10T22:28:17.528400+08:00",
+  "checkedAt": "2026-12-11T23:04:35.958892+08:00",
   "sources": [
     {
       "id": "csrc",
       "name": "证监会",
       "status": "ok",
-      "matched": 5,
-      "dated": 4,
-      "checkedAt": "2026-12-10T22:28:17.528400+08:00"
+      "matched": 6,
+      "dated": 5,
+      "checkedAt": "2026-12-11T23:04:35.958892+08:00"
     },
     {
       "id": "sse",
@@ -16,7 +16,7 @@
       "status": "ok",
       "matched": 1,
       "dated": 1,
-      "checkedAt": "2026-12-10T22:28:17.528400+08:00"
+      "checkedAt": "2026-12-11T23:04:35.958892+08:00"
     },
     {
       "id": "mof",
@@ -24,7 +24,7 @@
       "status": "no_matches",
       "matched": 0,
       "dated": 0,
-      "checkedAt": "2026-12-10T22:28:17.528400+08:00"
+      "checkedAt": "2026-12-11T23:04:35.958892+08:00"
     },
     {
       "id": "pbc",
@@ -32,18 +32,48 @@
       "status": "ok",
       "matched": 10,
       "dated": 4,
-      "checkedAt": "2026-12-10T22:28:17.528400+08:00"
+      "checkedAt": "2026-12-11T23:04:35.958892+08:00"
     },
     {
       "id": "gov",
       "name": "中国政府网",
       "status": "ok",
-      "matched": 4,
+      "matched": 8,
       "dated": 0,
-      "checkedAt": "2026-12-10T22:28:17.528400+08:00"
+      "checkedAt": "2026-12-11T23:04:35.958892+08:00"
     }
   ],
   "items": [
+    {
+      "title": "山东辖区召开上市公司股票回购增持座谈会",
+      "url": "https://www.csrc.gov.cn/shandong/c100809/c7676879/content.shtml",
+      "date": "2026-12-11",
+      "source": "证监会",
+      "category": "资本市场",
+      "stage": "unreviewed",
+      "direction": "unknown",
+      "detectedAt": "2026-12-11T23:04:35.958892+08:00"
+    },
+    {
+      "title": "宁夏证监局关于对深圳市鹏信资产评估土地房地产估价有限公司及丁建花、杨术双采取出具警示函的行政监督管理措施的决定",
+      "url": "https://www.csrc.gov.cn/ningxia/c104434/c7676872/content.shtml",
+      "date": "2026-12-11",
+      "source": "证监会",
+      "category": "房地产",
+      "stage": "unreviewed",
+      "direction": "unknown",
+      "detectedAt": "2026-12-11T23:04:35.958892+08:00"
+    },
+    {
+      "title": "中国人民银行党委召开会议 传达学习贯彻中央经济工作会议精神",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121119092744949/index.html",
+      "date": "2026-12-11",
+      "source": "人民银行",
+      "category": "重要会议",
+      "stage": "unreviewed",
+      "direction": "unknown",
+      "detectedAt": "2026-12-11T23:04:35.958892+08:00"
+    },
     {
       "title": "天津证监局积极推动“资本市场服务新质生产力系列行”活动取得实效",
       "url": "https://www.csrc.gov.cn/tianjin/c100315/c7676485/content.shtml",
