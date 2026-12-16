@@ -2,23 +2,23 @@
   "schema_version": "1.0",
   "data_status": "OK",
   "session": {
-    "market_date": "2026-12-15",
+    "market_date": "2026-12-16",
     "today_cst": "2026-12-16",
-    "updated_at": "2026-12-16 05:35:00 CST",
-    "phase": "EOD_CONFIRMED",
+    "updated_at": "2026-12-16 11:00:38 CST",
+    "phase": "INTRADAY",
     "trade_dates_tail": [
-      "2026-12-09",
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ]
   },
   "valuation_signal_diag": {
-    "med_price": 125.14,
-    "med_prem": 55.26,
-    "comp_pct": 83.9,
-    "under_pct": 58.5
+    "med_price": 123.41,
+    "med_prem": 49.32,
+    "comp_pct": 77.5,
+    "under_pct": 62.7
   },
   "execution_rules": {
     "initial_capital": 100000.0,
@@ -51,7 +51,7 @@
       "genesis_date": "2026-11-25",
       "initial_cash": 100000.0,
       "cash": 31628.25,
-      "total_nav": 100668.25,
+      "total_nav": 100009.85,
       "peak_nav": 102629.54,
       "max_dd_pct": -1.91,
       "total_fees": 409.03,
@@ -66,10 +66,10 @@
           "rating": "AA+",
           "qty": 20,
           "avg_cost": 92.796,
-          "last_price": 84.39,
+          "last_price": 81.86,
           "entry_date": "2026-11-26",
-          "market_val": 1687.8,
-          "weight_pct": 1.68
+          "market_val": 1637.2,
+          "weight_pct": 1.64
         },
         "110095": {
           "ticker": "110095",
@@ -77,9 +77,9 @@
           "rating": "AA-",
           "qty": 20,
           "avg_cost": 99.299,
-          "last_price": 96.89,
+          "last_price": 95.98,
           "entry_date": "2026-11-26",
-          "market_val": 1937.8,
+          "market_val": 1919.6,
           "weight_pct": 1.92
         },
         "118031": {
@@ -88,9 +88,9 @@
           "rating": "AA",
           "qty": 20,
           "avg_cost": 97.699,
-          "last_price": 94.21,
+          "last_price": 93.5,
           "entry_date": "2026-11-26",
-          "market_val": 1884.2,
+          "market_val": 1870.0,
           "weight_pct": 1.87
         },
         "123264": {
@@ -99,10 +99,10 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 110.805,
-          "last_price": 112.2,
+          "last_price": 110.43,
           "entry_date": "2026-11-26",
-          "market_val": 1122.0,
-          "weight_pct": 1.11
+          "market_val": 1104.3,
+          "weight_pct": 1.1
         },
         "110100": {
           "ticker": "110100",
@@ -110,10 +110,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 113.328,
-          "last_price": 112.83,
+          "last_price": 110.56,
           "entry_date": "2026-11-26",
-          "market_val": 1128.3,
-          "weight_pct": 1.12
+          "market_val": 1105.6,
+          "weight_pct": 1.11
         },
         "118066": {
           "ticker": "118066",
@@ -121,9 +121,9 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 114.557,
-          "last_price": 115.9,
+          "last_price": 115.38,
           "entry_date": "2026-11-26",
-          "market_val": 1159.0,
+          "market_val": 1153.8,
           "weight_pct": 1.15
         },
         "123216": {
@@ -132,10 +132,10 @@
           "rating": "AA-",
           "qty": 20,
           "avg_cost": 106.303,
-          "last_price": 105.8,
+          "last_price": 103.2,
           "entry_date": "2026-11-26",
-          "market_val": 2116.0,
-          "weight_pct": 2.1
+          "market_val": 2064.0,
+          "weight_pct": 2.06
         },
         "118042": {
           "ticker": "118042",
@@ -143,9 +143,9 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 115.186,
-          "last_price": 115.8,
+          "last_price": 114.55,
           "entry_date": "2026-11-26",
-          "market_val": 1158.0,
+          "market_val": 1145.5,
           "weight_pct": 1.15
         },
         "123262": {
@@ -154,9 +154,9 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 117.556,
-          "last_price": 121.0,
+          "last_price": 119.94,
           "entry_date": "2026-11-26",
-          "market_val": 1210.0,
+          "market_val": 1199.4,
           "weight_pct": 1.2
         },
         "110085": {
@@ -168,7 +168,7 @@
           "last_price": 95.91,
           "entry_date": "2026-11-26",
           "market_val": 1918.2,
-          "weight_pct": 1.91
+          "weight_pct": 1.92
         },
         "127103": {
           "ticker": "127103",
@@ -176,10 +176,10 @@
           "rating": "AA",
           "qty": 20,
           "avg_cost": 108.594,
-          "last_price": 91.09,
+          "last_price": 89.87,
           "entry_date": "2026-11-26",
-          "market_val": 1821.8,
-          "weight_pct": 1.81
+          "market_val": 1797.4,
+          "weight_pct": 1.8
         },
         "113700": {
           "ticker": "113700",
@@ -187,10 +187,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 113.36,
-          "last_price": 114.52,
+          "last_price": 113.03,
           "entry_date": "2026-11-26",
-          "market_val": 1145.2,
-          "weight_pct": 1.14
+          "market_val": 1130.3,
+          "weight_pct": 1.13
         },
         "113679": {
           "ticker": "113679",
@@ -198,10 +198,10 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 116.36,
-          "last_price": 123.38,
+          "last_price": 121.44,
           "entry_date": "2026-11-26",
-          "market_val": 1233.8,
-          "weight_pct": 1.23
+          "market_val": 1214.4,
+          "weight_pct": 1.21
         },
         "113648": {
           "ticker": "113648",
@@ -209,10 +209,10 @@
           "rating": "AA-",
           "qty": 20,
           "avg_cost": 104.402,
-          "last_price": 107.94,
+          "last_price": 106.25,
           "entry_date": "2026-11-26",
-          "market_val": 2158.8,
-          "weight_pct": 2.14
+          "market_val": 2125.0,
+          "weight_pct": 2.12
         },
         "118068": {
           "ticker": "118068",
@@ -220,10 +220,10 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 112.656,
-          "last_price": 116.42,
+          "last_price": 114.46,
           "entry_date": "2026-11-26",
-          "market_val": 1164.2,
-          "weight_pct": 1.16
+          "market_val": 1144.6,
+          "weight_pct": 1.14
         },
         "123193": {
           "ticker": "123193",
@@ -231,10 +231,10 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 117.559,
-          "last_price": 127.45,
+          "last_price": 125.68,
           "entry_date": "2026-11-26",
-          "market_val": 1274.5,
-          "weight_pct": 1.27
+          "market_val": 1256.8,
+          "weight_pct": 1.26
         },
         "118034": {
           "ticker": "118034",
@@ -242,10 +242,10 @@
           "rating": "AA+",
           "qty": 20,
           "avg_cost": 104.664,
-          "last_price": 99.2,
+          "last_price": 99.45,
           "entry_date": "2026-11-26",
-          "market_val": 1984.0,
-          "weight_pct": 1.97
+          "market_val": 1989.0,
+          "weight_pct": 1.99
         },
         "123172": {
           "ticker": "123172",
@@ -253,10 +253,10 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 115.558,
-          "last_price": 121.49,
+          "last_price": 120.24,
           "entry_date": "2026-11-26",
-          "market_val": 1214.9,
-          "weight_pct": 1.21
+          "market_val": 1202.4,
+          "weight_pct": 1.2
         },
         "123288": {
           "ticker": "123288",
@@ -264,10 +264,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 118.642,
-          "last_price": 122.8,
+          "last_price": 120.75,
           "entry_date": "2026-11-26",
-          "market_val": 1228.0,
-          "weight_pct": 1.22
+          "market_val": 1207.5,
+          "weight_pct": 1.21
         },
         "113692": {
           "ticker": "113692",
@@ -275,10 +275,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 118.259,
-          "last_price": 121.63,
+          "last_price": 120.26,
           "entry_date": "2026-11-26",
-          "market_val": 1216.3,
-          "weight_pct": 1.21
+          "market_val": 1202.6,
+          "weight_pct": 1.2
         },
         "118024": {
           "ticker": "118024",
@@ -286,10 +286,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 114.477,
-          "last_price": 115.62,
+          "last_price": 114.48,
           "entry_date": "2026-11-26",
-          "market_val": 1156.2,
-          "weight_pct": 1.15
+          "market_val": 1144.8,
+          "weight_pct": 1.14
         },
         "127112": {
           "ticker": "127112",
@@ -297,9 +297,9 @@
           "rating": "AA+",
           "qty": 10,
           "avg_cost": 120.74,
-          "last_price": 126.5,
+          "last_price": 125.91,
           "entry_date": "2026-11-26",
-          "market_val": 1265.0,
+          "market_val": 1259.1,
           "weight_pct": 1.26
         },
         "118073": {
@@ -308,10 +308,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 120.41,
-          "last_price": 125.21,
+          "last_price": 123.41,
           "entry_date": "2026-11-26",
-          "market_val": 1252.1,
-          "weight_pct": 1.24
+          "market_val": 1234.1,
+          "weight_pct": 1.23
         },
         "110093": {
           "ticker": "110093",
@@ -319,10 +319,10 @@
           "rating": "AAA",
           "qty": 20,
           "avg_cost": 106.736,
-          "last_price": 108.48,
+          "last_price": 108.92,
           "entry_date": "2026-11-26",
-          "market_val": 2169.6,
-          "weight_pct": 2.16
+          "market_val": 2178.4,
+          "weight_pct": 2.18
         },
         "113693": {
           "ticker": "113693",
@@ -330,10 +330,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 109.909,
-          "last_price": 114.08,
+          "last_price": 110.8,
           "entry_date": "2026-11-26",
-          "market_val": 1140.8,
-          "weight_pct": 1.13
+          "market_val": 1108.0,
+          "weight_pct": 1.11
         },
         "127049": {
           "ticker": "127049",
@@ -341,9 +341,9 @@
           "rating": "AAA",
           "qty": 20,
           "avg_cost": 102.867,
-          "last_price": 100.93,
+          "last_price": 100.46,
           "entry_date": "2026-11-26",
-          "market_val": 2018.6,
+          "market_val": 2009.2,
           "weight_pct": 2.01
         },
         "111018": {
@@ -352,10 +352,10 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 116.558,
-          "last_price": 116.57,
+          "last_price": 114.83,
           "entry_date": "2026-11-26",
-          "market_val": 1165.7,
-          "weight_pct": 1.16
+          "market_val": 1148.3,
+          "weight_pct": 1.15
         },
         "123252": {
           "ticker": "123252",
@@ -363,9 +363,9 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 115.9,
-          "last_price": 116.9,
+          "last_price": 115.81,
           "entry_date": "2026-11-26",
-          "market_val": 1169.0,
+          "market_val": 1158.1,
           "weight_pct": 1.16
         },
         "127068": {
@@ -374,9 +374,9 @@
           "rating": "AA-",
           "qty": 20,
           "avg_cost": 103.291,
-          "last_price": 101.1,
+          "last_price": 100.61,
           "entry_date": "2026-11-26",
-          "market_val": 2022.0,
+          "market_val": 2012.2,
           "weight_pct": 2.01
         },
         "110087": {
@@ -385,10 +385,10 @@
           "rating": "AA+",
           "qty": 20,
           "avg_cost": 107.986,
-          "last_price": 106.7,
+          "last_price": 105.47,
           "entry_date": "2026-11-26",
-          "market_val": 2134.0,
-          "weight_pct": 2.12
+          "market_val": 2109.4,
+          "weight_pct": 2.11
         },
         "111009": {
           "ticker": "111009",
@@ -396,10 +396,10 @@
           "rating": "AA",
           "qty": 20,
           "avg_cost": 108.293,
-          "last_price": 108.39,
+          "last_price": 108.49,
           "entry_date": "2026-11-26",
-          "market_val": 2167.8,
-          "weight_pct": 2.15
+          "market_val": 2169.8,
+          "weight_pct": 2.17
         },
         "118022": {
           "ticker": "118022",
@@ -407,10 +407,10 @@
           "rating": "AA",
           "qty": 20,
           "avg_cost": 109.109,
-          "last_price": 108.93,
+          "last_price": 108.38,
           "entry_date": "2026-11-26",
-          "market_val": 2178.6,
-          "weight_pct": 2.16
+          "market_val": 2167.6,
+          "weight_pct": 2.17
         },
         "127044": {
           "ticker": "127044",
@@ -418,9 +418,9 @@
           "rating": "AA-",
           "qty": 20,
           "avg_cost": 110.463,
-          "last_price": 110.6,
+          "last_price": 110.23,
           "entry_date": "2026-11-26",
-          "market_val": 2212.0,
+          "market_val": 2204.6,
           "weight_pct": 2.2
         },
         "127114": {
@@ -429,10 +429,10 @@
           "rating": "AA+",
           "qty": 10,
           "avg_cost": 116.958,
-          "last_price": 116.5,
+          "last_price": 115.37,
           "entry_date": "2026-11-26",
-          "market_val": 1165.0,
-          "weight_pct": 1.16
+          "market_val": 1153.7,
+          "weight_pct": 1.15
         },
         "113666": {
           "ticker": "113666",
@@ -440,10 +440,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 114.147,
-          "last_price": 117.75,
+          "last_price": 116.08,
           "entry_date": "2026-11-26",
-          "market_val": 1177.5,
-          "weight_pct": 1.17
+          "market_val": 1160.8,
+          "weight_pct": 1.16
         },
         "113633": {
           "ticker": "113633",
@@ -451,10 +451,10 @@
           "rating": "AA",
           "qty": 20,
           "avg_cost": 109.855,
-          "last_price": 109.1,
+          "last_price": 108.82,
           "entry_date": "2026-12-03",
-          "market_val": 2182.0,
-          "weight_pct": 2.17
+          "market_val": 2176.4,
+          "weight_pct": 2.18
         },
         "113059": {
           "ticker": "113059",
@@ -462,9 +462,9 @@
           "rating": "AA",
           "qty": 20,
           "avg_cost": 110.104,
-          "last_price": 107.44,
+          "last_price": 106.64,
           "entry_date": "2026-12-03",
-          "market_val": 2148.8,
+          "market_val": 2132.8,
           "weight_pct": 2.13
         },
         "113048": {
@@ -473,10 +473,10 @@
           "rating": "AA",
           "qty": 20,
           "avg_cost": 109.717,
-          "last_price": 108.23,
+          "last_price": 108.54,
           "entry_date": "2026-12-03",
-          "market_val": 2164.6,
-          "weight_pct": 2.15
+          "market_val": 2170.8,
+          "weight_pct": 2.17
         },
         "113670": {
           "ticker": "113670",
@@ -484,9 +484,9 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 114.722,
-          "last_price": 112.36,
+          "last_price": 112.18,
           "entry_date": "2026-12-03",
-          "market_val": 1123.6,
+          "market_val": 1121.8,
           "weight_pct": 1.12
         },
         "123179": {
@@ -495,9 +495,9 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 116.887,
-          "last_price": 116.05,
+          "last_price": 114.91,
           "entry_date": "2026-12-03",
-          "market_val": 1160.5,
+          "market_val": 1149.1,
           "weight_pct": 1.15
         },
         "123281": {
@@ -506,9 +506,9 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 127.363,
-          "last_price": 128.27,
+          "last_price": 126.52,
           "entry_date": "2026-12-10",
-          "market_val": 1282.7,
+          "market_val": 1265.2,
           "weight_pct": 1.27
         },
         "113671": {
@@ -517,9 +517,9 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 113.956,
-          "last_price": 112.98,
+          "last_price": 111.53,
           "entry_date": "2026-12-10",
-          "market_val": 1129.8,
+          "market_val": 1115.3,
           "weight_pct": 1.12
         },
         "111020": {
@@ -528,10 +528,10 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 122.44,
-          "last_price": 121.76,
+          "last_price": 119.67,
           "entry_date": "2026-12-10",
-          "market_val": 1217.6,
-          "weight_pct": 1.21
+          "market_val": 1196.7,
+          "weight_pct": 1.2
         },
         "118060": {
           "ticker": "118060",
@@ -539,10 +539,10 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 130.146,
-          "last_price": 128.75,
+          "last_price": 127.05,
           "entry_date": "2026-12-10",
-          "market_val": 1287.5,
-          "weight_pct": 1.28
+          "market_val": 1270.5,
+          "weight_pct": 1.27
         },
         "123180": {
           "ticker": "123180",
@@ -550,9 +550,9 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 120.209,
-          "last_price": 118.62,
+          "last_price": 117.73,
           "entry_date": "2026-12-10",
-          "market_val": 1186.2,
+          "market_val": 1177.3,
           "weight_pct": 1.18
         }
       },
@@ -2422,7 +2422,7 @@
       "genesis_date": "2026-11-25",
       "initial_cash": 100000.0,
       "cash": 11199.79,
-      "total_nav": 99556.79,
+      "total_nav": 98699.89,
       "peak_nav": 103195.95,
       "max_dd_pct": -3.53,
       "total_fees": 224.4,
@@ -2437,10 +2437,10 @@
           "rating": "AA-",
           "qty": 50,
           "avg_cost": 99.15,
-          "last_price": 96.89,
+          "last_price": 95.98,
           "entry_date": "2026-11-26",
-          "market_val": 4844.5,
-          "weight_pct": 4.87
+          "market_val": 4799.0,
+          "weight_pct": 4.86
         },
         "118034": {
           "ticker": "118034",
@@ -2448,10 +2448,10 @@
           "rating": "AA+",
           "qty": 40,
           "avg_cost": 104.539,
-          "last_price": 99.2,
+          "last_price": 99.45,
           "entry_date": "2026-11-26",
-          "market_val": 3968.0,
-          "weight_pct": 3.99
+          "market_val": 3978.0,
+          "weight_pct": 4.03
         },
         "127089": {
           "ticker": "127089",
@@ -2459,10 +2459,10 @@
           "rating": "AA+",
           "qty": 50,
           "avg_cost": 92.646,
-          "last_price": 84.39,
+          "last_price": 81.86,
           "entry_date": "2026-11-26",
-          "market_val": 4219.5,
-          "weight_pct": 4.24
+          "market_val": 4093.0,
+          "weight_pct": 4.15
         },
         "127049": {
           "ticker": "127049",
@@ -2470,10 +2470,10 @@
           "rating": "AAA",
           "qty": 40,
           "avg_cost": 102.742,
-          "last_price": 100.93,
+          "last_price": 100.46,
           "entry_date": "2026-11-26",
-          "market_val": 4037.2,
-          "weight_pct": 4.06
+          "market_val": 4018.4,
+          "weight_pct": 4.07
         },
         "127103": {
           "ticker": "127103",
@@ -2481,10 +2481,10 @@
           "rating": "AA",
           "qty": 40,
           "avg_cost": 108.469,
-          "last_price": 91.09,
+          "last_price": 89.87,
           "entry_date": "2026-11-26",
-          "market_val": 3643.6,
-          "weight_pct": 3.66
+          "market_val": 3594.8,
+          "weight_pct": 3.64
         },
         "113691": {
           "ticker": "113691",
@@ -2492,10 +2492,10 @@
           "rating": "AA",
           "qty": 40,
           "avg_cost": 114.482,
-          "last_price": 106.57,
+          "last_price": 103.2,
           "entry_date": "2026-11-26",
-          "market_val": 4262.8,
-          "weight_pct": 4.28
+          "market_val": 4128.0,
+          "weight_pct": 4.18
         },
         "118031": {
           "ticker": "118031",
@@ -2503,10 +2503,10 @@
           "rating": "AA",
           "qty": 50,
           "avg_cost": 97.549,
-          "last_price": 94.21,
+          "last_price": 93.5,
           "entry_date": "2026-11-26",
-          "market_val": 4710.5,
-          "weight_pct": 4.73
+          "market_val": 4675.0,
+          "weight_pct": 4.74
         },
         "110100": {
           "ticker": "110100",
@@ -2514,10 +2514,10 @@
           "rating": "AA",
           "qty": 40,
           "avg_cost": 112.953,
-          "last_price": 112.83,
+          "last_price": 110.56,
           "entry_date": "2026-11-26",
-          "market_val": 4513.2,
-          "weight_pct": 4.53
+          "market_val": 4422.4,
+          "weight_pct": 4.48
         },
         "123194": {
           "ticker": "123194",
@@ -2525,10 +2525,10 @@
           "rating": "AA-",
           "qty": 30,
           "avg_cost": 123.959,
-          "last_price": 129.91,
+          "last_price": 128.09,
           "entry_date": "2026-11-26",
-          "market_val": 3897.3,
-          "weight_pct": 3.91
+          "market_val": 3842.7,
+          "weight_pct": 3.89
         },
         "113648": {
           "ticker": "113648",
@@ -2536,10 +2536,10 @@
           "rating": "AA-",
           "qty": 40,
           "avg_cost": 104.277,
-          "last_price": 107.94,
+          "last_price": 106.25,
           "entry_date": "2026-11-26",
-          "market_val": 4317.6,
-          "weight_pct": 4.34
+          "market_val": 4250.0,
+          "weight_pct": 4.31
         },
         "123172": {
           "ticker": "123172",
@@ -2547,10 +2547,10 @@
           "rating": "AA-",
           "qty": 40,
           "avg_cost": 115.183,
-          "last_price": 121.49,
+          "last_price": 120.24,
           "entry_date": "2026-11-26",
-          "market_val": 4859.6,
-          "weight_pct": 4.88
+          "market_val": 4809.6,
+          "weight_pct": 4.87
         },
         "113056": {
           "ticker": "113056",
@@ -2558,10 +2558,10 @@
           "rating": "AAA",
           "qty": 40,
           "avg_cost": 118.934,
-          "last_price": 118.57,
+          "last_price": 118.11,
           "entry_date": "2026-11-26",
-          "market_val": 4742.8,
-          "weight_pct": 4.76
+          "market_val": 4724.4,
+          "weight_pct": 4.79
         },
         "128142": {
           "ticker": "128142",
@@ -2572,7 +2572,7 @@
           "last_price": 109.83,
           "entry_date": "2026-11-26",
           "market_val": 4393.2,
-          "weight_pct": 4.41
+          "weight_pct": 4.45
         },
         "123107": {
           "ticker": "123107",
@@ -2580,10 +2580,10 @@
           "rating": "AAA",
           "qty": 40,
           "avg_cost": 110.18,
-          "last_price": 110.1,
+          "last_price": 109.41,
           "entry_date": "2026-11-26",
-          "market_val": 4404.0,
-          "weight_pct": 4.42
+          "market_val": 4376.4,
+          "weight_pct": 4.43
         },
         "127045": {
           "ticker": "127045",
@@ -2591,10 +2591,10 @@
           "rating": "AAA",
           "qty": 40,
           "avg_cost": 111.068,
-          "last_price": 110.2,
+          "last_price": 109.64,
           "entry_date": "2026-11-26",
-          "market_val": 4408.0,
-          "weight_pct": 4.43
+          "market_val": 4385.6,
+          "weight_pct": 4.44
         },
         "113048": {
           "ticker": "113048",
@@ -2602,10 +2602,10 @@
           "rating": "AA",
           "qty": 40,
           "avg_cost": 109.497,
-          "last_price": 108.23,
+          "last_price": 108.54,
           "entry_date": "2026-12-10",
-          "market_val": 4329.2,
-          "weight_pct": 4.35
+          "market_val": 4341.6,
+          "weight_pct": 4.4
         },
         "111000": {
           "ticker": "111000",
@@ -2613,10 +2613,10 @@
           "rating": "AA-",
           "qty": 40,
           "avg_cost": 126.588,
-          "last_price": 125.16,
+          "last_price": 124.73,
           "entry_date": "2026-12-10",
-          "market_val": 5006.4,
-          "weight_pct": 5.03
+          "market_val": 4989.2,
+          "weight_pct": 5.05
         },
         "110087": {
           "ticker": "110087",
@@ -2624,10 +2624,10 @@
           "rating": "AA+",
           "qty": 40,
           "avg_cost": 107.857,
-          "last_price": 106.7,
+          "last_price": 105.47,
           "entry_date": "2026-12-10",
-          "market_val": 4268.0,
-          "weight_pct": 4.29
+          "market_val": 4218.8,
+          "weight_pct": 4.27
         },
         "123091": {
           "ticker": "123091",
@@ -2635,10 +2635,10 @@
           "rating": "AA",
           "qty": 40,
           "avg_cost": 111.013,
-          "last_price": 110.84,
+          "last_price": 110.82,
           "entry_date": "2026-12-10",
-          "market_val": 4433.6,
-          "weight_pct": 4.45
+          "market_val": 4432.8,
+          "weight_pct": 4.49
         },
         "123193": {
           "ticker": "123193",
@@ -2646,10 +2646,10 @@
           "rating": "AA-",
           "qty": 40,
           "avg_cost": 125.57,
-          "last_price": 127.45,
+          "last_price": 125.68,
           "entry_date": "2026-12-10",
-          "market_val": 5098.0,
-          "weight_pct": 5.12
+          "market_val": 5027.2,
+          "weight_pct": 5.09
         }
       },
       "pending_signal": {
@@ -3680,7 +3680,7 @@
       "genesis_date": "2026-11-25",
       "initial_cash": 100000.0,
       "cash": 58971.11,
-      "total_nav": 99871.01,
+      "total_nav": 99476.71,
       "peak_nav": 101761.18,
       "max_dd_pct": -1.86,
       "total_fees": 231.43,
@@ -3695,10 +3695,10 @@
           "rating": "AA-",
           "qty": 20,
           "avg_cost": 99.216,
-          "last_price": 96.89,
+          "last_price": 95.98,
           "entry_date": "2026-11-26",
-          "market_val": 1937.8,
-          "weight_pct": 1.94
+          "market_val": 1919.6,
+          "weight_pct": 1.93
         },
         "118034": {
           "ticker": "118034",
@@ -3706,10 +3706,10 @@
           "rating": "AA+",
           "qty": 20,
           "avg_cost": 104.581,
-          "last_price": 99.2,
+          "last_price": 99.45,
           "entry_date": "2026-11-26",
-          "market_val": 1984.0,
-          "weight_pct": 1.99
+          "market_val": 1989.0,
+          "weight_pct": 2.0
         },
         "127089": {
           "ticker": "127089",
@@ -3717,10 +3717,10 @@
           "rating": "AA+",
           "qty": 20,
           "avg_cost": 92.713,
-          "last_price": 84.39,
+          "last_price": 81.86,
           "entry_date": "2026-11-26",
-          "market_val": 1687.8,
-          "weight_pct": 1.69
+          "market_val": 1637.2,
+          "weight_pct": 1.65
         },
         "127049": {
           "ticker": "127049",
@@ -3728,9 +3728,9 @@
           "rating": "AAA",
           "qty": 20,
           "avg_cost": 102.784,
-          "last_price": 100.93,
+          "last_price": 100.46,
           "entry_date": "2026-11-26",
-          "market_val": 2018.6,
+          "market_val": 2009.2,
           "weight_pct": 2.02
         },
         "127103": {
@@ -3739,10 +3739,10 @@
           "rating": "AA",
           "qty": 20,
           "avg_cost": 108.511,
-          "last_price": 91.09,
+          "last_price": 89.87,
           "entry_date": "2026-11-26",
-          "market_val": 1821.8,
-          "weight_pct": 1.82
+          "market_val": 1797.4,
+          "weight_pct": 1.81
         },
         "113691": {
           "ticker": "113691",
@@ -3750,10 +3750,10 @@
           "rating": "AA",
           "qty": 20,
           "avg_cost": 114.607,
-          "last_price": 106.57,
+          "last_price": 103.2,
           "entry_date": "2026-11-26",
-          "market_val": 2131.4,
-          "weight_pct": 2.13
+          "market_val": 2064.0,
+          "weight_pct": 2.07
         },
         "118031": {
           "ticker": "118031",
@@ -3761,10 +3761,10 @@
           "rating": "AA",
           "qty": 20,
           "avg_cost": 97.615,
-          "last_price": 94.21,
+          "last_price": 93.5,
           "entry_date": "2026-11-26",
-          "market_val": 1884.2,
-          "weight_pct": 1.89
+          "market_val": 1870.0,
+          "weight_pct": 1.88
         },
         "110100": {
           "ticker": "110100",
@@ -3772,10 +3772,10 @@
           "rating": "AA",
           "qty": 20,
           "avg_cost": 113.078,
-          "last_price": 112.83,
+          "last_price": 110.56,
           "entry_date": "2026-11-26",
-          "market_val": 2256.6,
-          "weight_pct": 2.26
+          "market_val": 2211.2,
+          "weight_pct": 2.22
         },
         "123194": {
           "ticker": "123194",
@@ -3783,10 +3783,10 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 124.084,
-          "last_price": 129.91,
+          "last_price": 128.09,
           "entry_date": "2026-11-26",
-          "market_val": 1299.1,
-          "weight_pct": 1.3
+          "market_val": 1280.9,
+          "weight_pct": 1.29
         },
         "113648": {
           "ticker": "113648",
@@ -3794,10 +3794,10 @@
           "rating": "AA-",
           "qty": 20,
           "avg_cost": 104.319,
-          "last_price": 107.94,
+          "last_price": 106.25,
           "entry_date": "2026-11-26",
-          "market_val": 2158.8,
-          "weight_pct": 2.16
+          "market_val": 2125.0,
+          "weight_pct": 2.14
         },
         "123172": {
           "ticker": "123172",
@@ -3805,10 +3805,10 @@
           "rating": "AA-",
           "qty": 20,
           "avg_cost": 115.308,
-          "last_price": 121.49,
+          "last_price": 120.24,
           "entry_date": "2026-11-26",
-          "market_val": 2429.8,
-          "weight_pct": 2.43
+          "market_val": 2404.8,
+          "weight_pct": 2.42
         },
         "113056": {
           "ticker": "113056",
@@ -3816,9 +3816,9 @@
           "rating": "AAA",
           "qty": 20,
           "avg_cost": 119.059,
-          "last_price": 118.57,
+          "last_price": 118.11,
           "entry_date": "2026-11-26",
-          "market_val": 2371.4,
+          "market_val": 2362.2,
           "weight_pct": 2.37
         },
         "128142": {
@@ -3830,7 +3830,7 @@
           "last_price": 109.83,
           "entry_date": "2026-11-26",
           "market_val": 2196.6,
-          "weight_pct": 2.2
+          "weight_pct": 2.21
         },
         "123107": {
           "ticker": "123107",
@@ -3838,9 +3838,9 @@
           "rating": "AAA",
           "qty": 20,
           "avg_cost": 110.305,
-          "last_price": 110.1,
+          "last_price": 109.41,
           "entry_date": "2026-11-26",
-          "market_val": 2202.0,
+          "market_val": 2188.2,
           "weight_pct": 2.2
         },
         "127045": {
@@ -3849,10 +3849,10 @@
           "rating": "AAA",
           "qty": 20,
           "avg_cost": 111.193,
-          "last_price": 110.2,
+          "last_price": 109.64,
           "entry_date": "2026-11-26",
-          "market_val": 2204.0,
-          "weight_pct": 2.21
+          "market_val": 2192.8,
+          "weight_pct": 2.2
         },
         "113048": {
           "ticker": "113048",
@@ -3860,10 +3860,10 @@
           "rating": "AA",
           "qty": 20,
           "avg_cost": 109.622,
-          "last_price": 108.23,
+          "last_price": 108.54,
           "entry_date": "2026-12-10",
-          "market_val": 2164.6,
-          "weight_pct": 2.17
+          "market_val": 2170.8,
+          "weight_pct": 2.18
         },
         "111000": {
           "ticker": "111000",
@@ -3871,9 +3871,9 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 126.963,
-          "last_price": 125.16,
+          "last_price": 124.73,
           "entry_date": "2026-12-10",
-          "market_val": 1251.6,
+          "market_val": 1247.3,
           "weight_pct": 1.25
         },
         "110087": {
@@ -3882,10 +3882,10 @@
           "rating": "AA+",
           "qty": 20,
           "avg_cost": 107.982,
-          "last_price": 106.7,
+          "last_price": 105.47,
           "entry_date": "2026-12-10",
-          "market_val": 2134.0,
-          "weight_pct": 2.14
+          "market_val": 2109.4,
+          "weight_pct": 2.12
         },
         "123091": {
           "ticker": "123091",
@@ -3893,10 +3893,10 @@
           "rating": "AA",
           "qty": 20,
           "avg_cost": 111.138,
-          "last_price": 110.84,
+          "last_price": 110.82,
           "entry_date": "2026-12-10",
-          "market_val": 2216.8,
-          "weight_pct": 2.22
+          "market_val": 2216.4,
+          "weight_pct": 2.23
         },
         "123193": {
           "ticker": "123193",
@@ -3904,10 +3904,10 @@
           "rating": "AA-",
           "qty": 20,
           "avg_cost": 125.695,
-          "last_price": 127.45,
+          "last_price": 125.68,
           "entry_date": "2026-12-10",
-          "market_val": 2549.0,
-          "weight_pct": 2.55
+          "market_val": 2513.6,
+          "weight_pct": 2.53
         }
       },
       "pending_signal": {
@@ -5071,7 +5071,7 @@
       "genesis_date": "2026-11-25",
       "initial_cash": 100000.0,
       "cash": 35670.46,
-      "total_nav": 100167.76,
+      "total_nav": 99606.16,
       "peak_nav": 101577.58,
       "max_dd_pct": -1.39,
       "total_fees": 337.74,
@@ -5086,9 +5086,9 @@
           "rating": "AAA",
           "qty": 20,
           "avg_cost": 110.305,
-          "last_price": 110.1,
+          "last_price": 109.41,
           "entry_date": "2026-11-26",
-          "market_val": 2202.0,
+          "market_val": 2188.2,
           "weight_pct": 2.2
         },
         "128142": {
@@ -5100,7 +5100,7 @@
           "last_price": 109.83,
           "entry_date": "2026-11-26",
           "market_val": 2196.6,
-          "weight_pct": 2.19
+          "weight_pct": 2.21
         },
         "113042": {
           "ticker": "113042",
@@ -5111,7 +5111,7 @@
           "last_price": 112.6,
           "entry_date": "2026-11-26",
           "market_val": 1126.0,
-          "weight_pct": 1.12
+          "weight_pct": 1.13
         },
         "127045": {
           "ticker": "127045",
@@ -5119,9 +5119,9 @@
           "rating": "AAA",
           "qty": 20,
           "avg_cost": 111.193,
-          "last_price": 110.2,
+          "last_price": 109.64,
           "entry_date": "2026-11-26",
-          "market_val": 2204.0,
+          "market_val": 2192.8,
           "weight_pct": 2.2
         },
         "113056": {
@@ -5130,10 +5130,10 @@
           "rating": "AAA",
           "qty": 10,
           "avg_cost": 119.309,
-          "last_price": 118.57,
+          "last_price": 118.11,
           "entry_date": "2026-11-26",
-          "market_val": 1185.7,
-          "weight_pct": 1.18
+          "market_val": 1181.1,
+          "weight_pct": 1.19
         },
         "113052": {
           "ticker": "113052",
@@ -5141,10 +5141,10 @@
           "rating": "AAA",
           "qty": 20,
           "avg_cost": 111.723,
-          "last_price": 111.09,
+          "last_price": 110.99,
           "entry_date": "2026-11-26",
-          "market_val": 2221.8,
-          "weight_pct": 2.22
+          "market_val": 2219.8,
+          "weight_pct": 2.23
         },
         "127040": {
           "ticker": "127040",
@@ -5152,10 +5152,10 @@
           "rating": "AA+",
           "qty": 20,
           "avg_cost": 110.338,
-          "last_price": 111.69,
+          "last_price": 110.56,
           "entry_date": "2026-11-26",
-          "market_val": 2233.8,
-          "weight_pct": 2.23
+          "market_val": 2211.2,
+          "weight_pct": 2.22
         },
         "113062": {
           "ticker": "113062",
@@ -5163,10 +5163,10 @@
           "rating": "AAA",
           "qty": 10,
           "avg_cost": 122.361,
-          "last_price": 123.23,
+          "last_price": 123.04,
           "entry_date": "2026-11-26",
-          "market_val": 1232.3,
-          "weight_pct": 1.23
+          "market_val": 1230.4,
+          "weight_pct": 1.24
         },
         "113631": {
           "ticker": "113631",
@@ -5174,10 +5174,10 @@
           "rating": "AA+",
           "qty": 10,
           "avg_cost": 119.591,
-          "last_price": 125.12,
+          "last_price": 123.5,
           "entry_date": "2026-11-26",
-          "market_val": 1251.2,
-          "weight_pct": 1.25
+          "market_val": 1235.0,
+          "weight_pct": 1.24
         },
         "118034": {
           "ticker": "118034",
@@ -5185,10 +5185,10 @@
           "rating": "AA+",
           "qty": 20,
           "avg_cost": 104.664,
-          "last_price": 99.2,
+          "last_price": 99.45,
           "entry_date": "2026-11-26",
-          "market_val": 1984.0,
-          "weight_pct": 1.98
+          "market_val": 1989.0,
+          "weight_pct": 2.0
         },
         "110095": {
           "ticker": "110095",
@@ -5196,9 +5196,9 @@
           "rating": "AA-",
           "qty": 20,
           "avg_cost": 99.299,
-          "last_price": 96.89,
+          "last_price": 95.98,
           "entry_date": "2026-11-26",
-          "market_val": 1937.8,
+          "market_val": 1919.6,
           "weight_pct": 1.93
         },
         "127056": {
@@ -5207,10 +5207,10 @@
           "rating": "AAA",
           "qty": 20,
           "avg_cost": 110.604,
-          "last_price": 110.42,
+          "last_price": 110.18,
           "entry_date": "2026-11-26",
-          "market_val": 2208.4,
-          "weight_pct": 2.2
+          "market_val": 2203.6,
+          "weight_pct": 2.21
         },
         "127110": {
           "ticker": "127110",
@@ -5218,10 +5218,10 @@
           "rating": "AAA",
           "qty": 10,
           "avg_cost": 130.06,
-          "last_price": 136.69,
+          "last_price": 136.25,
           "entry_date": "2026-11-26",
-          "market_val": 1366.9,
-          "weight_pct": 1.36
+          "market_val": 1362.5,
+          "weight_pct": 1.37
         },
         "113058": {
           "ticker": "113058",
@@ -5229,10 +5229,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 113.807,
-          "last_price": 113.81,
+          "last_price": 111.82,
           "entry_date": "2026-11-26",
-          "market_val": 1138.1,
-          "weight_pct": 1.14
+          "market_val": 1118.2,
+          "weight_pct": 1.12
         },
         "111000": {
           "ticker": "111000",
@@ -5240,9 +5240,9 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 120.526,
-          "last_price": 125.16,
+          "last_price": 124.73,
           "entry_date": "2026-11-26",
-          "market_val": 1251.6,
+          "market_val": 1247.3,
           "weight_pct": 1.25
         },
         "113691": {
@@ -5251,10 +5251,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 114.857,
-          "last_price": 106.57,
+          "last_price": 103.2,
           "entry_date": "2026-11-26",
-          "market_val": 1065.7,
-          "weight_pct": 1.06
+          "market_val": 1032.0,
+          "weight_pct": 1.04
         },
         "127050": {
           "ticker": "127050",
@@ -5262,10 +5262,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 116.558,
-          "last_price": 124.91,
+          "last_price": 123.33,
           "entry_date": "2026-11-26",
-          "market_val": 1249.1,
-          "weight_pct": 1.25
+          "market_val": 1233.3,
+          "weight_pct": 1.24
         },
         "123150": {
           "ticker": "123150",
@@ -5273,10 +5273,10 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 124.862,
-          "last_price": 128.0,
+          "last_price": 126.67,
           "entry_date": "2026-11-26",
-          "market_val": 1280.0,
-          "weight_pct": 1.28
+          "market_val": 1266.7,
+          "weight_pct": 1.27
         },
         "113054": {
           "ticker": "113054",
@@ -5284,9 +5284,9 @@
           "rating": "AA+",
           "qty": 10,
           "avg_cost": 114.648,
-          "last_price": 115.65,
+          "last_price": 114.14,
           "entry_date": "2026-11-26",
-          "market_val": 1156.5,
+          "market_val": 1141.4,
           "weight_pct": 1.15
         },
         "127031": {
@@ -5295,9 +5295,9 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 112.357,
-          "last_price": 112.75,
+          "last_price": 112.22,
           "entry_date": "2026-11-26",
-          "market_val": 1127.5,
+          "market_val": 1122.2,
           "weight_pct": 1.13
         },
         "113051": {
@@ -5306,10 +5306,10 @@
           "rating": "AAA",
           "qty": 20,
           "avg_cost": 110.305,
-          "last_price": 110.13,
+          "last_price": 110.02,
           "entry_date": "2026-11-26",
-          "market_val": 2202.6,
-          "weight_pct": 2.2
+          "market_val": 2200.4,
+          "weight_pct": 2.21
         },
         "123091": {
           "ticker": "123091",
@@ -5317,10 +5317,10 @@
           "rating": "AA",
           "qty": 20,
           "avg_cost": 111.092,
-          "last_price": 110.84,
+          "last_price": 110.82,
           "entry_date": "2026-11-26",
-          "market_val": 2216.8,
-          "weight_pct": 2.21
+          "market_val": 2216.4,
+          "weight_pct": 2.23
         },
         "127084": {
           "ticker": "127084",
@@ -5328,10 +5328,10 @@
           "rating": "AAA",
           "qty": 10,
           "avg_cost": 129.134,
-          "last_price": 130.0,
+          "last_price": 128.89,
           "entry_date": "2026-11-26",
-          "market_val": 1300.0,
-          "weight_pct": 1.3
+          "market_val": 1288.9,
+          "weight_pct": 1.29
         },
         "110099": {
           "ticker": "110099",
@@ -5339,10 +5339,10 @@
           "rating": "AA+",
           "qty": 10,
           "avg_cost": 138.59,
-          "last_price": 140.3,
+          "last_price": 140.37,
           "entry_date": "2026-11-26",
-          "market_val": 1403.0,
-          "weight_pct": 1.4
+          "market_val": 1403.7,
+          "weight_pct": 1.41
         },
         "127034": {
           "ticker": "127034",
@@ -5350,9 +5350,9 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 112.752,
-          "last_price": 112.44,
+          "last_price": 111.89,
           "entry_date": "2026-11-26",
-          "market_val": 1124.4,
+          "market_val": 1118.9,
           "weight_pct": 1.12
         },
         "113659": {
@@ -5361,9 +5361,9 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 123.061,
-          "last_price": 130.76,
+          "last_price": 130.7,
           "entry_date": "2026-11-26",
-          "market_val": 1307.6,
+          "market_val": 1307.0,
           "weight_pct": 1.31
         },
         "110098": {
@@ -5372,9 +5372,9 @@
           "rating": "AA+",
           "qty": 10,
           "avg_cost": 125.562,
-          "last_price": 126.89,
+          "last_price": 126.07,
           "entry_date": "2026-11-26",
-          "market_val": 1268.9,
+          "market_val": 1260.7,
           "weight_pct": 1.27
         },
         "111017": {
@@ -5383,10 +5383,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 116.058,
-          "last_price": 116.23,
+          "last_price": 114.86,
           "entry_date": "2026-11-26",
-          "market_val": 1162.3,
-          "weight_pct": 1.16
+          "market_val": 1148.6,
+          "weight_pct": 1.15
         },
         "127089": {
           "ticker": "127089",
@@ -5394,10 +5394,10 @@
           "rating": "AA+",
           "qty": 20,
           "avg_cost": 92.796,
-          "last_price": 84.39,
+          "last_price": 81.86,
           "entry_date": "2026-11-26",
-          "market_val": 1687.8,
-          "weight_pct": 1.68
+          "market_val": 1637.2,
+          "weight_pct": 1.64
         },
         "113066": {
           "ticker": "113066",
@@ -5405,10 +5405,10 @@
           "rating": "AAA",
           "qty": 10,
           "avg_cost": 123.742,
-          "last_price": 126.02,
+          "last_price": 126.15,
           "entry_date": "2026-11-26",
-          "market_val": 1260.2,
-          "weight_pct": 1.26
+          "market_val": 1261.5,
+          "weight_pct": 1.27
         },
         "110097": {
           "ticker": "110097",
@@ -5416,10 +5416,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 134.331,
-          "last_price": 141.49,
+          "last_price": 138.74,
           "entry_date": "2026-11-26",
-          "market_val": 1414.9,
-          "weight_pct": 1.41
+          "market_val": 1387.4,
+          "weight_pct": 1.39
         },
         "127046": {
           "ticker": "127046",
@@ -5427,9 +5427,9 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 112.256,
-          "last_price": 116.3,
+          "last_price": 115.62,
           "entry_date": "2026-11-26",
-          "market_val": 1163.0,
+          "market_val": 1156.2,
           "weight_pct": 1.16
         },
         "123149": {
@@ -5438,10 +5438,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 114.457,
-          "last_price": 113.55,
+          "last_price": 111.27,
           "entry_date": "2026-11-26",
-          "market_val": 1135.5,
-          "weight_pct": 1.13
+          "market_val": 1112.7,
+          "weight_pct": 1.12
         },
         "113643": {
           "ticker": "113643",
@@ -5449,10 +5449,10 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 145.527,
-          "last_price": 132.84,
+          "last_price": 122.14,
           "entry_date": "2026-11-26",
-          "market_val": 1328.4,
-          "weight_pct": 1.33
+          "market_val": 1221.4,
+          "weight_pct": 1.23
         },
         "113070": {
           "ticker": "113070",
@@ -5460,9 +5460,9 @@
           "rating": "AAA",
           "qty": 10,
           "avg_cost": 118.059,
-          "last_price": 117.22,
+          "last_price": 116.44,
           "entry_date": "2026-11-26",
-          "market_val": 1172.2,
+          "market_val": 1164.4,
           "weight_pct": 1.17
         },
         "113067": {
@@ -5471,9 +5471,9 @@
           "rating": "AAA",
           "qty": 10,
           "avg_cost": 117.158,
-          "last_price": 119.87,
+          "last_price": 119.25,
           "entry_date": "2026-11-26",
-          "market_val": 1198.7,
+          "market_val": 1192.5,
           "weight_pct": 1.2
         },
         "127049": {
@@ -5482,9 +5482,9 @@
           "rating": "AAA",
           "qty": 20,
           "avg_cost": 102.867,
-          "last_price": 100.93,
+          "last_price": 100.46,
           "entry_date": "2026-11-26",
-          "market_val": 2018.6,
+          "market_val": 2009.2,
           "weight_pct": 2.02
         },
         "123104": {
@@ -5493,9 +5493,9 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 119.519,
-          "last_price": 118.92,
+          "last_price": 118.57,
           "entry_date": "2026-11-26",
-          "market_val": 1189.2,
+          "market_val": 1185.7,
           "weight_pct": 1.19
         },
         "123114": {
@@ -5504,9 +5504,9 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 116.928,
-          "last_price": 116.5,
+          "last_price": 115.83,
           "entry_date": "2026-11-26",
-          "market_val": 1165.0,
+          "market_val": 1158.3,
           "weight_pct": 1.16
         },
         "123109": {
@@ -5515,9 +5515,9 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 116.528,
-          "last_price": 124.2,
+          "last_price": 123.24,
           "entry_date": "2026-11-26",
-          "market_val": 1242.0,
+          "market_val": 1232.4,
           "weight_pct": 1.24
         },
         "111002": {
@@ -5526,10 +5526,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 119.559,
-          "last_price": 115.24,
+          "last_price": 113.91,
           "entry_date": "2026-12-03",
-          "market_val": 1152.4,
-          "weight_pct": 1.15
+          "market_val": 1139.1,
+          "weight_pct": 1.14
         },
         "127082": {
           "ticker": "127082",
@@ -5537,10 +5537,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 121.754,
-          "last_price": 118.7,
+          "last_price": 116.97,
           "entry_date": "2026-12-10",
-          "market_val": 1187.0,
-          "weight_pct": 1.19
+          "market_val": 1169.7,
+          "weight_pct": 1.17
         },
         "123194": {
           "ticker": "123194",
@@ -5548,10 +5548,10 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 132.28,
-          "last_price": 129.91,
+          "last_price": 128.09,
           "entry_date": "2026-12-10",
-          "market_val": 1299.1,
-          "weight_pct": 1.3
+          "market_val": 1280.9,
+          "weight_pct": 1.29
         },
         "127064": {
           "ticker": "127064",
@@ -5559,10 +5559,10 @@
           "rating": "AA+",
           "qty": 10,
           "avg_cost": 130.421,
-          "last_price": 127.87,
+          "last_price": 126.56,
           "entry_date": "2026-12-10",
-          "market_val": 1278.7,
-          "weight_pct": 1.28
+          "market_val": 1265.6,
+          "weight_pct": 1.27
         }
       },
       "pending_signal": {
@@ -7203,7 +7203,7 @@
       "genesis_date": "2026-11-25",
       "initial_cash": 100000.0,
       "cash": 0.0,
-      "total_nav": 102018.51,
+      "total_nav": 101109.06,
       "peak_nav": 105273.47,
       "max_dd_pct": -3.09,
       "total_fees": 109.57,
@@ -7218,10 +7218,10 @@
           "rating": "AA+",
           "qty": 5.0489,
           "avg_cost": 90.461,
-          "last_price": 84.39,
+          "last_price": 81.86,
           "entry_date": "2026-12-10",
-          "market_val": 426.08,
-          "weight_pct": 0.42
+          "market_val": 413.3,
+          "weight_pct": 0.41
         },
         "118031": {
           "ticker": "118031",
@@ -7229,9 +7229,9 @@
           "rating": "AA",
           "qty": 4.7144,
           "avg_cost": 96.88,
-          "last_price": 94.21,
+          "last_price": 93.5,
           "entry_date": "2026-12-10",
-          "market_val": 444.14,
+          "market_val": 440.8,
           "weight_pct": 0.44
         },
         "110095": {
@@ -7240,9 +7240,9 @@
           "rating": "AA-",
           "qty": 4.6041,
           "avg_cost": 99.2,
-          "last_price": 96.89,
+          "last_price": 95.98,
           "entry_date": "2026-12-10",
-          "market_val": 446.09,
+          "market_val": 441.9,
           "weight_pct": 0.44
         },
         "123264": {
@@ -7251,9 +7251,9 @@
           "rating": "AA-",
           "qty": 4.0004,
           "avg_cost": 114.17,
-          "last_price": 112.2,
+          "last_price": 110.43,
           "entry_date": "2026-12-10",
-          "market_val": 448.84,
+          "market_val": 441.76,
           "weight_pct": 0.44
         },
         "110100": {
@@ -7262,9 +7262,9 @@
           "rating": "AA",
           "qty": 3.9902,
           "avg_cost": 114.462,
-          "last_price": 112.83,
+          "last_price": 110.56,
           "entry_date": "2026-12-10",
-          "market_val": 450.21,
+          "market_val": 441.16,
           "weight_pct": 0.44
         },
         "110085": {
@@ -7276,7 +7276,7 @@
           "last_price": 95.91,
           "entry_date": "2026-12-10",
           "market_val": 450.75,
-          "weight_pct": 0.44
+          "weight_pct": 0.45
         },
         "127103": {
           "ticker": "127103",
@@ -7284,9 +7284,9 @@
           "rating": "AA",
           "qty": 4.1825,
           "avg_cost": 109.2,
-          "last_price": 91.09,
+          "last_price": 89.87,
           "entry_date": "2026-12-10",
-          "market_val": 380.98,
+          "market_val": 375.88,
           "weight_pct": 0.37
         },
         "118066": {
@@ -7295,9 +7295,9 @@
           "rating": "AA-",
           "qty": 3.8707,
           "avg_cost": 117.998,
-          "last_price": 115.9,
+          "last_price": 115.38,
           "entry_date": "2026-12-10",
-          "market_val": 448.61,
+          "market_val": 446.6,
           "weight_pct": 0.44
         },
         "123216": {
@@ -7306,10 +7306,10 @@
           "rating": "AA-",
           "qty": 4.161,
           "avg_cost": 109.764,
-          "last_price": 105.8,
+          "last_price": 103.2,
           "entry_date": "2026-12-10",
-          "market_val": 440.23,
-          "weight_pct": 0.43
+          "market_val": 429.42,
+          "weight_pct": 0.42
         },
         "118042": {
           "ticker": "118042",
@@ -7317,9 +7317,9 @@
           "rating": "AA-",
           "qty": 3.8955,
           "avg_cost": 117.247,
-          "last_price": 115.8,
+          "last_price": 114.55,
           "entry_date": "2026-12-10",
-          "market_val": 451.1,
+          "market_val": 446.23,
           "weight_pct": 0.44
         },
         "118034": {
@@ -7328,9 +7328,9 @@
           "rating": "AA+",
           "qty": 4.379,
           "avg_cost": 104.3,
-          "last_price": 99.2,
+          "last_price": 99.45,
           "entry_date": "2026-12-10",
-          "market_val": 434.4,
+          "market_val": 435.49,
           "weight_pct": 0.43
         },
         "118068": {
@@ -7339,9 +7339,9 @@
           "rating": "AA-",
           "qty": 3.8717,
           "avg_cost": 117.966,
-          "last_price": 116.42,
+          "last_price": 114.46,
           "entry_date": "2026-12-10",
-          "market_val": 450.74,
+          "market_val": 443.15,
           "weight_pct": 0.44
         },
         "113700": {
@@ -7350,10 +7350,10 @@
           "rating": "AA",
           "qty": 3.9762,
           "avg_cost": 114.865,
-          "last_price": 114.52,
+          "last_price": 113.03,
           "entry_date": "2026-12-10",
-          "market_val": 455.35,
-          "weight_pct": 0.45
+          "market_val": 449.43,
+          "weight_pct": 0.44
         },
         "110093": {
           "ticker": "110093",
@@ -7361,9 +7361,9 @@
           "rating": "AAA",
           "qty": 4.2045,
           "avg_cost": 108.629,
-          "last_price": 108.48,
+          "last_price": 108.92,
           "entry_date": "2026-12-10",
-          "market_val": 456.1,
+          "market_val": 457.95,
           "weight_pct": 0.45
         },
         "123262": {
@@ -7372,9 +7372,9 @@
           "rating": "AA-",
           "qty": 3.7163,
           "avg_cost": 122.9,
-          "last_price": 121.0,
+          "last_price": 119.94,
           "entry_date": "2026-12-10",
-          "market_val": 449.67,
+          "market_val": 445.73,
           "weight_pct": 0.44
         },
         "127068": {
@@ -7383,9 +7383,9 @@
           "rating": "AA-",
           "qty": 4.41,
           "avg_cost": 103.566,
-          "last_price": 101.1,
+          "last_price": 100.61,
           "entry_date": "2026-12-10",
-          "market_val": 445.85,
+          "market_val": 443.69,
           "weight_pct": 0.44
         },
         "118024": {
@@ -7394,9 +7394,9 @@
           "rating": "AA",
           "qty": 3.9028,
           "avg_cost": 117.026,
-          "last_price": 115.62,
+          "last_price": 114.48,
           "entry_date": "2026-12-10",
-          "market_val": 451.24,
+          "market_val": 446.79,
           "weight_pct": 0.44
         },
         "118022": {
@@ -7405,9 +7405,9 @@
           "rating": "AA",
           "qty": 4.1867,
           "avg_cost": 109.09,
-          "last_price": 108.93,
+          "last_price": 108.38,
           "entry_date": "2026-12-10",
-          "market_val": 456.06,
+          "market_val": 453.75,
           "weight_pct": 0.45
         },
         "123252": {
@@ -7416,9 +7416,9 @@
           "rating": "AA-",
           "qty": 3.8632,
           "avg_cost": 118.227,
-          "last_price": 116.9,
+          "last_price": 115.81,
           "entry_date": "2026-12-10",
-          "market_val": 451.61,
+          "market_val": 447.4,
           "weight_pct": 0.44
         },
         "113633": {
@@ -7427,9 +7427,9 @@
           "rating": "AA",
           "qty": 4.1844,
           "avg_cost": 109.15,
-          "last_price": 109.1,
+          "last_price": 108.82,
           "entry_date": "2026-12-10",
-          "market_val": 456.52,
+          "market_val": 455.35,
           "weight_pct": 0.45
         },
         "110087": {
@@ -7438,9 +7438,9 @@
           "rating": "AA+",
           "qty": 4.2416,
           "avg_cost": 107.678,
-          "last_price": 106.7,
+          "last_price": 105.47,
           "entry_date": "2026-12-10",
-          "market_val": 452.58,
+          "market_val": 447.36,
           "weight_pct": 0.44
         },
         "113648": {
@@ -7449,9 +7449,9 @@
           "rating": "AA-",
           "qty": 4.1827,
           "avg_cost": 109.194,
-          "last_price": 107.94,
+          "last_price": 106.25,
           "entry_date": "2026-12-10",
-          "market_val": 451.48,
+          "market_val": 444.41,
           "weight_pct": 0.44
         },
         "113692": {
@@ -7460,10 +7460,10 @@
           "rating": "AA",
           "qty": 3.7364,
           "avg_cost": 122.239,
-          "last_price": 121.63,
+          "last_price": 120.26,
           "entry_date": "2026-12-10",
-          "market_val": 454.46,
-          "weight_pct": 0.45
+          "market_val": 449.34,
+          "weight_pct": 0.44
         },
         "111018": {
           "ticker": "111018",
@@ -7471,9 +7471,9 @@
           "rating": "AA-",
           "qty": 3.8908,
           "avg_cost": 117.386,
-          "last_price": 116.57,
+          "last_price": 114.83,
           "entry_date": "2026-12-10",
-          "market_val": 453.55,
+          "market_val": 446.78,
           "weight_pct": 0.44
         },
         "127114": {
@@ -7482,9 +7482,9 @@
           "rating": "AA+",
           "qty": 3.9056,
           "avg_cost": 116.943,
-          "last_price": 116.5,
+          "last_price": 115.37,
           "entry_date": "2026-12-10",
-          "market_val": 455.0,
+          "market_val": 450.59,
           "weight_pct": 0.45
         },
         "127049": {
@@ -7493,9 +7493,9 @@
           "rating": "AAA",
           "qty": 4.4429,
           "avg_cost": 102.8,
-          "last_price": 100.93,
+          "last_price": 100.46,
           "entry_date": "2026-12-10",
-          "market_val": 448.42,
+          "market_val": 446.33,
           "weight_pct": 0.44
         },
         "123288": {
@@ -7504,9 +7504,9 @@
           "rating": "AA",
           "qty": 3.6913,
           "avg_cost": 123.731,
-          "last_price": 122.8,
+          "last_price": 120.75,
           "entry_date": "2026-12-10",
-          "market_val": 453.29,
+          "market_val": 445.72,
           "weight_pct": 0.44
         },
         "111009": {
@@ -7515,9 +7515,9 @@
           "rating": "AA",
           "qty": 4.1931,
           "avg_cost": 108.925,
-          "last_price": 108.39,
+          "last_price": 108.49,
           "entry_date": "2026-12-10",
-          "market_val": 454.49,
+          "market_val": 454.91,
           "weight_pct": 0.45
         },
         "127044": {
@@ -7526,9 +7526,9 @@
           "rating": "AA-",
           "qty": 4.1248,
           "avg_cost": 110.727,
-          "last_price": 110.6,
+          "last_price": 110.23,
           "entry_date": "2026-12-10",
-          "market_val": 456.2,
+          "market_val": 454.68,
           "weight_pct": 0.45
         },
         "113679": {
@@ -7537,9 +7537,9 @@
           "rating": "AA-",
           "qty": 3.7072,
           "avg_cost": 123.201,
-          "last_price": 123.38,
+          "last_price": 121.44,
           "entry_date": "2026-12-10",
-          "market_val": 457.39,
+          "market_val": 450.2,
           "weight_pct": 0.45
         },
         "127112": {
@@ -7548,9 +7548,9 @@
           "rating": "AA+",
           "qty": 3.6145,
           "avg_cost": 126.36,
-          "last_price": 126.5,
+          "last_price": 125.91,
           "entry_date": "2026-12-10",
-          "market_val": 457.23,
+          "market_val": 455.1,
           "weight_pct": 0.45
         },
         "113059": {
@@ -7559,9 +7559,9 @@
           "rating": "AA",
           "qty": 4.2067,
           "avg_cost": 108.571,
-          "last_price": 107.44,
+          "last_price": 106.64,
           "entry_date": "2026-12-10",
-          "market_val": 451.97,
+          "market_val": 448.6,
           "weight_pct": 0.44
         },
         "113048": {
@@ -7570,10 +7570,10 @@
           "rating": "AA",
           "qty": 4.178,
           "avg_cost": 109.317,
-          "last_price": 108.23,
+          "last_price": 108.54,
           "entry_date": "2026-12-10",
-          "market_val": 452.18,
-          "weight_pct": 0.44
+          "market_val": 453.48,
+          "weight_pct": 0.45
         },
         "123172": {
           "ticker": "123172",
@@ -7581,9 +7581,9 @@
           "rating": "AA-",
           "qty": 3.7464,
           "avg_cost": 121.911,
-          "last_price": 121.49,
+          "last_price": 120.24,
           "entry_date": "2026-12-10",
-          "market_val": 455.15,
+          "market_val": 450.47,
           "weight_pct": 0.45
         },
         "123281": {
@@ -7592,9 +7592,9 @@
           "rating": "AA-",
           "qty": 3.602,
           "avg_cost": 126.8,
-          "last_price": 128.27,
+          "last_price": 126.52,
           "entry_date": "2026-12-10",
-          "market_val": 462.03,
+          "market_val": 455.73,
           "weight_pct": 0.45
         },
         "113671": {
@@ -7603,10 +7603,10 @@
           "rating": "AA",
           "qty": 4.0276,
           "avg_cost": 113.399,
-          "last_price": 112.98,
+          "last_price": 111.53,
           "entry_date": "2026-12-10",
-          "market_val": 455.04,
-          "weight_pct": 0.45
+          "market_val": 449.2,
+          "weight_pct": 0.44
         },
         "111020": {
           "ticker": "111020",
@@ -7614,10 +7614,10 @@
           "rating": "AA-",
           "qty": 3.7474,
           "avg_cost": 121.879,
-          "last_price": 121.76,
+          "last_price": 119.67,
           "entry_date": "2026-12-10",
-          "market_val": 456.28,
-          "weight_pct": 0.45
+          "market_val": 448.45,
+          "weight_pct": 0.44
         },
         "113693": {
           "ticker": "113693",
@@ -7625,10 +7625,10 @@
           "rating": "AA",
           "qty": 3.9635,
           "avg_cost": 115.235,
-          "last_price": 114.08,
+          "last_price": 110.8,
           "entry_date": "2026-12-10",
-          "market_val": 452.16,
-          "weight_pct": 0.44
+          "market_val": 439.16,
+          "weight_pct": 0.43
         },
         "118073": {
           "ticker": "118073",
@@ -7636,9 +7636,9 @@
           "rating": "AA",
           "qty": 3.5351,
           "avg_cost": 129.2,
-          "last_price": 125.21,
+          "last_price": 123.41,
           "entry_date": "2026-12-10",
-          "market_val": 442.63,
+          "market_val": 436.27,
           "weight_pct": 0.43
         },
         "118060": {
@@ -7647,9 +7647,9 @@
           "rating": "AA-",
           "qty": 3.5247,
           "avg_cost": 129.581,
-          "last_price": 128.75,
+          "last_price": 127.05,
           "entry_date": "2026-12-10",
-          "market_val": 453.81,
+          "market_val": 447.81,
           "weight_pct": 0.44
         },
         "113666": {
@@ -7658,9 +7658,9 @@
           "rating": "AA",
           "qty": 3.9305,
           "avg_cost": 116.203,
-          "last_price": 117.75,
+          "last_price": 116.08,
           "entry_date": "2026-12-10",
-          "market_val": 462.82,
+          "market_val": 456.25,
           "weight_pct": 0.45
         },
         "123193": {
@@ -7669,10 +7669,10 @@
           "rating": "AA-",
           "qty": 3.6427,
           "avg_cost": 125.382,
-          "last_price": 127.45,
+          "last_price": 125.68,
           "entry_date": "2026-12-10",
-          "market_val": 464.26,
-          "weight_pct": 0.46
+          "market_val": 457.81,
+          "weight_pct": 0.45
         },
         "123179": {
           "ticker": "123179",
@@ -7680,9 +7680,9 @@
           "rating": "AA-",
           "qty": 3.9372,
           "avg_cost": 116.003,
-          "last_price": 116.05,
+          "last_price": 114.91,
           "entry_date": "2026-12-10",
-          "market_val": 456.91,
+          "market_val": 452.42,
           "weight_pct": 0.45
         },
         "123180": {
@@ -7691,9 +7691,9 @@
           "rating": "AA-",
           "qty": 3.8173,
           "avg_cost": 119.649,
-          "last_price": 118.62,
+          "last_price": 117.73,
           "entry_date": "2026-12-10",
-          "market_val": 452.81,
+          "market_val": 449.41,
           "weight_pct": 0.44
         },
         "113670": {
@@ -7702,9 +7702,9 @@
           "rating": "AA",
           "qty": 4.008,
           "avg_cost": 113.955,
-          "last_price": 112.36,
+          "last_price": 112.18,
           "entry_date": "2026-12-10",
-          "market_val": 450.34,
+          "market_val": 449.62,
           "weight_pct": 0.44
         },
         "123253": {
@@ -7713,10 +7713,10 @@
           "rating": "AA-",
           "qty": 3.6866,
           "avg_cost": 123.889,
-          "last_price": 123.55,
+          "last_price": 121.5,
           "entry_date": "2026-12-10",
-          "market_val": 455.48,
-          "weight_pct": 0.45
+          "market_val": 447.92,
+          "weight_pct": 0.44
         },
         "127038": {
           "ticker": "127038",
@@ -7724,9 +7724,9 @@
           "rating": "AA+",
           "qty": 4.149,
           "avg_cost": 110.081,
-          "last_price": 109.91,
+          "last_price": 110.03,
           "entry_date": "2026-12-10",
-          "market_val": 456.02,
+          "market_val": 456.51,
           "weight_pct": 0.45
         },
         "118070": {
@@ -7735,9 +7735,9 @@
           "rating": "AA+",
           "qty": 3.5619,
           "avg_cost": 128.225,
-          "last_price": 126.72,
+          "last_price": 125.41,
           "entry_date": "2026-12-10",
-          "market_val": 451.36,
+          "market_val": 446.7,
           "weight_pct": 0.44
         },
         "113702": {
@@ -7746,9 +7746,9 @@
           "rating": "AA+",
           "qty": 3.5405,
           "avg_cost": 129.0,
-          "last_price": 126.14,
+          "last_price": 125.24,
           "entry_date": "2026-12-10",
-          "market_val": 446.6,
+          "market_val": 443.41,
           "weight_pct": 0.44
         },
         "113655": {
@@ -7757,9 +7757,9 @@
           "rating": "AA",
           "qty": 4.0455,
           "avg_cost": 112.899,
-          "last_price": 112.43,
+          "last_price": 111.29,
           "entry_date": "2026-12-10",
-          "market_val": 454.84,
+          "market_val": 450.22,
           "weight_pct": 0.45
         },
         "111025": {
@@ -7768,9 +7768,9 @@
           "rating": "AA+",
           "qty": 3.5354,
           "avg_cost": 129.189,
-          "last_price": 127.02,
+          "last_price": 127.26,
           "entry_date": "2026-12-10",
-          "market_val": 449.07,
+          "market_val": 449.92,
           "weight_pct": 0.44
         },
         "118065": {
@@ -7779,9 +7779,9 @@
           "rating": "AA+",
           "qty": 3.4496,
           "avg_cost": 132.4,
-          "last_price": 132.06,
+          "last_price": 131.36,
           "entry_date": "2026-12-10",
-          "market_val": 455.55,
+          "market_val": 453.14,
           "weight_pct": 0.45
         },
         "123271": {
@@ -7790,10 +7790,10 @@
           "rating": "AA",
           "qty": 3.4135,
           "avg_cost": 133.8,
-          "last_price": 129.68,
+          "last_price": 129.6,
           "entry_date": "2026-12-10",
-          "market_val": 442.66,
-          "weight_pct": 0.43
+          "market_val": 442.39,
+          "weight_pct": 0.44
         },
         "123119": {
           "ticker": "123119",
@@ -7801,9 +7801,9 @@
           "rating": "AA",
           "qty": 4.1144,
           "avg_cost": 111.008,
-          "last_price": 110.86,
+          "last_price": 110.4,
           "entry_date": "2026-12-10",
-          "market_val": 456.12,
+          "market_val": 454.23,
           "weight_pct": 0.45
         },
         "118063": {
@@ -7812,9 +7812,9 @@
           "rating": "AA+",
           "qty": 3.516,
           "avg_cost": 129.9,
-          "last_price": 127.56,
+          "last_price": 127.46,
           "entry_date": "2026-12-10",
-          "market_val": 448.5,
+          "market_val": 448.15,
           "weight_pct": 0.44
         },
         "127105": {
@@ -7823,9 +7823,9 @@
           "rating": "AA-",
           "qty": 3.8156,
           "avg_cost": 119.7,
-          "last_price": 120.21,
+          "last_price": 117.97,
           "entry_date": "2026-12-10",
-          "market_val": 458.67,
+          "market_val": 450.13,
           "weight_pct": 0.45
         },
         "123117": {
@@ -7834,9 +7834,9 @@
           "rating": "AA",
           "qty": 4.1731,
           "avg_cost": 109.445,
-          "last_price": 109.51,
+          "last_price": 109.17,
           "entry_date": "2026-12-10",
-          "market_val": 457.0,
+          "market_val": 455.58,
           "weight_pct": 0.45
         },
         "128142": {
@@ -7856,9 +7856,9 @@
           "rating": "AA",
           "qty": 3.52,
           "avg_cost": 129.754,
-          "last_price": 129.82,
+          "last_price": 129.68,
           "entry_date": "2026-12-10",
-          "market_val": 456.97,
+          "market_val": 456.47,
           "weight_pct": 0.45
         },
         "111014": {
@@ -7867,9 +7867,9 @@
           "rating": "AA",
           "qty": 3.9785,
           "avg_cost": 114.799,
-          "last_price": 114.77,
+          "last_price": 113.12,
           "entry_date": "2026-12-10",
-          "market_val": 456.61,
+          "market_val": 450.05,
           "weight_pct": 0.45
         },
         "123194": {
@@ -7878,9 +7878,9 @@
           "rating": "AA-",
           "qty": 3.4676,
           "avg_cost": 131.714,
-          "last_price": 129.91,
+          "last_price": 128.09,
           "entry_date": "2026-12-10",
-          "market_val": 450.48,
+          "market_val": 444.16,
           "weight_pct": 0.44
         },
         "127085": {
@@ -7889,9 +7889,9 @@
           "rating": "AA+",
           "qty": 4.1371,
           "avg_cost": 110.4,
-          "last_price": 111.1,
+          "last_price": 110.04,
           "entry_date": "2026-12-10",
-          "market_val": 459.63,
+          "market_val": 455.25,
           "weight_pct": 0.45
         },
         "113711": {
@@ -7900,9 +7900,9 @@
           "rating": "AA-",
           "qty": 3.5318,
           "avg_cost": 129.32,
-          "last_price": 128.12,
+          "last_price": 126.31,
           "entry_date": "2026-12-10",
-          "market_val": 452.49,
+          "market_val": 446.1,
           "weight_pct": 0.44
         },
         "127108": {
@@ -7911,9 +7911,9 @@
           "rating": "AA+",
           "qty": 3.9122,
           "avg_cost": 116.744,
-          "last_price": 113.68,
+          "last_price": 113.04,
           "entry_date": "2026-12-10",
-          "market_val": 444.74,
+          "market_val": 442.24,
           "weight_pct": 0.44
         },
         "113627": {
@@ -7922,9 +7922,9 @@
           "rating": "AA",
           "qty": 4.2173,
           "avg_cost": 108.299,
-          "last_price": 108.26,
+          "last_price": 108.17,
           "entry_date": "2026-12-10",
-          "market_val": 456.56,
+          "market_val": 456.19,
           "weight_pct": 0.45
         },
         "113705": {
@@ -7933,10 +7933,10 @@
           "rating": "AA-",
           "qty": 3.5649,
           "avg_cost": 128.117,
-          "last_price": 133.35,
+          "last_price": 129.9,
           "entry_date": "2026-12-10",
-          "market_val": 475.38,
-          "weight_pct": 0.47
+          "market_val": 463.08,
+          "weight_pct": 0.46
         },
         "127069": {
           "ticker": "127069",
@@ -7944,10 +7944,10 @@
           "rating": "AA-",
           "qty": 3.5991,
           "avg_cost": 126.9,
-          "last_price": 126.39,
+          "last_price": 122.9,
           "entry_date": "2026-12-10",
-          "market_val": 454.89,
-          "weight_pct": 0.45
+          "market_val": 442.33,
+          "weight_pct": 0.44
         },
         "118032": {
           "ticker": "118032",
@@ -7955,9 +7955,9 @@
           "rating": "AA-",
           "qty": 3.8575,
           "avg_cost": 118.4,
-          "last_price": 117.75,
+          "last_price": 117.01,
           "entry_date": "2026-12-10",
-          "market_val": 454.22,
+          "market_val": 451.37,
           "weight_pct": 0.45
         },
         "127083": {
@@ -7966,9 +7966,9 @@
           "rating": "AAA",
           "qty": 3.8897,
           "avg_cost": 117.421,
-          "last_price": 118.04,
+          "last_price": 116.86,
           "entry_date": "2026-12-10",
-          "market_val": 459.14,
+          "market_val": 454.55,
           "weight_pct": 0.45
         },
         "113649": {
@@ -7977,10 +7977,10 @@
           "rating": "AA-",
           "qty": 3.7622,
           "avg_cost": 121.4,
-          "last_price": 121.81,
+          "last_price": 116.06,
           "entry_date": "2026-12-10",
-          "market_val": 458.27,
-          "weight_pct": 0.45
+          "market_val": 436.64,
+          "weight_pct": 0.43
         },
         "113647": {
           "ticker": "113647",
@@ -7988,10 +7988,10 @@
           "rating": "AA",
           "qty": 4.1773,
           "avg_cost": 109.336,
-          "last_price": 107.11,
+          "last_price": 104.19,
           "entry_date": "2026-12-10",
-          "market_val": 447.43,
-          "weight_pct": 0.44
+          "market_val": 435.23,
+          "weight_pct": 0.43
         },
         "113049": {
           "ticker": "113049",
@@ -7999,9 +7999,9 @@
           "rating": "AAA",
           "qty": 4.2885,
           "avg_cost": 106.5,
-          "last_price": 106.45,
+          "last_price": 106.35,
           "entry_date": "2026-12-10",
-          "market_val": 456.51,
+          "market_val": 456.08,
           "weight_pct": 0.45
         },
         "123168": {
@@ -8010,10 +8010,10 @@
           "rating": "AA-",
           "qty": 3.7861,
           "avg_cost": 120.632,
-          "last_price": 120.0,
+          "last_price": 118.5,
           "entry_date": "2026-12-10",
-          "market_val": 454.33,
-          "weight_pct": 0.45
+          "market_val": 448.65,
+          "weight_pct": 0.44
         },
         "113650": {
           "ticker": "113650",
@@ -8021,9 +8021,9 @@
           "rating": "AA-",
           "qty": 3.9315,
           "avg_cost": 116.173,
-          "last_price": 116.1,
+          "last_price": 114.77,
           "entry_date": "2026-12-10",
-          "market_val": 456.45,
+          "market_val": 451.22,
           "weight_pct": 0.45
         },
         "113688": {
@@ -8032,9 +8032,9 @@
           "rating": "AA+",
           "qty": 3.8395,
           "avg_cost": 118.956,
-          "last_price": 118.47,
+          "last_price": 117.31,
           "entry_date": "2026-12-10",
-          "market_val": 454.87,
+          "market_val": 450.41,
           "weight_pct": 0.45
         },
         "118005": {
@@ -8043,9 +8043,9 @@
           "rating": "AA-",
           "qty": 3.8927,
           "avg_cost": 117.33,
-          "last_price": 116.04,
+          "last_price": 115.56,
           "entry_date": "2026-12-10",
-          "market_val": 451.71,
+          "market_val": 449.84,
           "weight_pct": 0.44
         },
         "127102": {
@@ -8054,9 +8054,9 @@
           "rating": "AA+",
           "qty": 4.0207,
           "avg_cost": 113.595,
-          "last_price": 112.08,
+          "last_price": 111.01,
           "entry_date": "2026-12-10",
-          "market_val": 450.64,
+          "market_val": 446.34,
           "weight_pct": 0.44
         },
         "123183": {
@@ -8065,10 +8065,10 @@
           "rating": "AA-",
           "qty": 3.598,
           "avg_cost": 126.94,
-          "last_price": 126.2,
+          "last_price": 124.58,
           "entry_date": "2026-12-10",
-          "market_val": 454.07,
-          "weight_pct": 0.45
+          "market_val": 448.24,
+          "weight_pct": 0.44
         },
         "113660": {
           "ticker": "113660",
@@ -8076,9 +8076,9 @@
           "rating": "AA-",
           "qty": 4.0468,
           "avg_cost": 112.863,
-          "last_price": 112.69,
+          "last_price": 111.93,
           "entry_date": "2026-12-10",
-          "market_val": 456.03,
+          "market_val": 452.96,
           "weight_pct": 0.45
         },
         "113691": {
@@ -8087,10 +8087,10 @@
           "rating": "AA",
           "qty": 3.9753,
           "avg_cost": 114.893,
-          "last_price": 106.57,
+          "last_price": 103.2,
           "entry_date": "2026-12-10",
-          "market_val": 423.65,
-          "weight_pct": 0.42
+          "market_val": 410.25,
+          "weight_pct": 0.41
         },
         "110086": {
           "ticker": "110086",
@@ -8098,10 +8098,10 @@
           "rating": "AA",
           "qty": 4.1044,
           "avg_cost": 111.279,
-          "last_price": 108.62,
+          "last_price": 106.36,
           "entry_date": "2026-12-10",
-          "market_val": 445.82,
-          "weight_pct": 0.44
+          "market_val": 436.54,
+          "weight_pct": 0.43
         },
         "127030": {
           "ticker": "127030",
@@ -8109,9 +8109,9 @@
           "rating": "AA+",
           "qty": 4.2173,
           "avg_cost": 108.3,
-          "last_price": 107.8,
+          "last_price": 107.56,
           "entry_date": "2026-12-10",
-          "market_val": 454.62,
+          "market_val": 453.61,
           "weight_pct": 0.45
         },
         "113616": {
@@ -8120,9 +8120,9 @@
           "rating": "AA+",
           "qty": 4.1593,
           "avg_cost": 109.81,
-          "last_price": 109.82,
+          "last_price": 109.8,
           "entry_date": "2026-12-10",
-          "market_val": 456.77,
+          "market_val": 456.69,
           "weight_pct": 0.45
         },
         "127062": {
@@ -8131,9 +8131,9 @@
           "rating": "AA-",
           "qty": 3.9211,
           "avg_cost": 116.481,
-          "last_price": 115.81,
+          "last_price": 115.48,
           "entry_date": "2026-12-10",
-          "market_val": 454.1,
+          "market_val": 452.81,
           "weight_pct": 0.45
         },
         "123091": {
@@ -8142,9 +8142,9 @@
           "rating": "AA",
           "qty": 4.1209,
           "avg_cost": 110.833,
-          "last_price": 110.84,
+          "last_price": 110.82,
           "entry_date": "2026-12-10",
-          "market_val": 456.76,
+          "market_val": 456.68,
           "weight_pct": 0.45
         },
         "111000": {
@@ -8153,10 +8153,10 @@
           "rating": "AA-",
           "qty": 3.6134,
           "avg_cost": 126.4,
-          "last_price": 125.16,
+          "last_price": 124.73,
           "entry_date": "2026-12-10",
-          "market_val": 452.25,
-          "weight_pct": 0.44
+          "market_val": 450.7,
+          "weight_pct": 0.45
         },
         "113638": {
           "ticker": "113638",
@@ -8164,9 +8164,9 @@
           "rating": "AA",
           "qty": 4.005,
           "avg_cost": 114.04,
-          "last_price": 113.64,
+          "last_price": 112.81,
           "entry_date": "2026-12-10",
-          "market_val": 455.13,
+          "market_val": 451.8,
           "weight_pct": 0.45
         },
         "123133": {
@@ -8175,9 +8175,9 @@
           "rating": "AA-",
           "qty": 3.9306,
           "avg_cost": 116.2,
-          "last_price": 115.95,
+          "last_price": 115.39,
           "entry_date": "2026-12-10",
-          "market_val": 455.75,
+          "market_val": 453.55,
           "weight_pct": 0.45
         },
         "127056": {
@@ -8186,9 +8186,9 @@
           "rating": "AAA",
           "qty": 4.1333,
           "avg_cost": 110.499,
-          "last_price": 110.42,
+          "last_price": 110.18,
           "entry_date": "2026-12-10",
-          "market_val": 456.4,
+          "market_val": 455.41,
           "weight_pct": 0.45
         },
         "113056": {
@@ -8197,9 +8197,9 @@
           "rating": "AAA",
           "qty": 3.8686,
           "avg_cost": 118.06,
-          "last_price": 118.57,
+          "last_price": 118.11,
           "entry_date": "2026-12-10",
-          "market_val": 458.7,
+          "market_val": 456.92,
           "weight_pct": 0.45
         },
         "127111": {
@@ -8208,9 +8208,9 @@
           "rating": "AA",
           "qty": 3.5269,
           "avg_cost": 129.5,
-          "last_price": 129.98,
+          "last_price": 128.37,
           "entry_date": "2026-12-10",
-          "market_val": 458.43,
+          "market_val": 452.75,
           "weight_pct": 0.45
         },
         "123225": {
@@ -8219,9 +8219,9 @@
           "rating": "AA-",
           "qty": 3.6516,
           "avg_cost": 125.077,
-          "last_price": 123.93,
+          "last_price": 122.69,
           "entry_date": "2026-12-10",
-          "market_val": 452.54,
+          "market_val": 448.01,
           "weight_pct": 0.44
         },
         "113636": {
@@ -8230,9 +8230,9 @@
           "rating": "AA-",
           "qty": 3.87,
           "avg_cost": 118.018,
-          "last_price": 114.39,
+          "last_price": 113.1,
           "entry_date": "2026-12-10",
-          "market_val": 442.69,
+          "market_val": 437.7,
           "weight_pct": 0.43
         },
         "123178": {
@@ -8241,9 +8241,9 @@
           "rating": "AA-",
           "qty": 3.6313,
           "avg_cost": 125.776,
-          "last_price": 124.55,
+          "last_price": 122.49,
           "entry_date": "2026-12-10",
-          "market_val": 452.28,
+          "market_val": 444.8,
           "weight_pct": 0.44
         },
         "127045": {
@@ -8252,9 +8252,9 @@
           "rating": "AAA",
           "qty": 4.1296,
           "avg_cost": 110.6,
-          "last_price": 110.2,
+          "last_price": 109.64,
           "entry_date": "2026-12-10",
-          "market_val": 455.08,
+          "market_val": 452.77,
           "weight_pct": 0.45
         },
         "111004": {
@@ -8263,9 +8263,9 @@
           "rating": "AA-",
           "qty": 3.6793,
           "avg_cost": 124.135,
-          "last_price": 127.55,
+          "last_price": 127.01,
           "entry_date": "2026-12-10",
-          "market_val": 469.29,
+          "market_val": 467.31,
           "weight_pct": 0.46
         },
         "113696": {
@@ -8274,9 +8274,9 @@
           "rating": "AA",
           "qty": 3.585,
           "avg_cost": 127.4,
-          "last_price": 127.37,
+          "last_price": 127.07,
           "entry_date": "2026-12-10",
-          "market_val": 456.62,
+          "market_val": 455.55,
           "weight_pct": 0.45
         },
         "113709": {
@@ -8285,9 +8285,9 @@
           "rating": "AA",
           "qty": 3.2729,
           "avg_cost": 139.55,
-          "last_price": 136.13,
+          "last_price": 135.17,
           "entry_date": "2026-12-10",
-          "market_val": 445.54,
+          "market_val": 442.4,
           "weight_pct": 0.44
         },
         "110102": {
@@ -8296,9 +8296,9 @@
           "rating": "AA+",
           "qty": 3.6238,
           "avg_cost": 126.038,
-          "last_price": 126.21,
+          "last_price": 125.14,
           "entry_date": "2026-12-10",
-          "market_val": 457.36,
+          "market_val": 453.48,
           "weight_pct": 0.45
         },
         "123107": {
@@ -8307,9 +8307,9 @@
           "rating": "AAA",
           "qty": 4.1354,
           "avg_cost": 110.445,
-          "last_price": 110.1,
+          "last_price": 109.41,
           "entry_date": "2026-12-10",
-          "market_val": 455.31,
+          "market_val": 452.45,
           "weight_pct": 0.45
         },
         "123192": {
@@ -8318,9 +8318,9 @@
           "rating": "AA-",
           "qty": 3.8446,
           "avg_cost": 118.799,
-          "last_price": 118.67,
+          "last_price": 117.98,
           "entry_date": "2026-12-10",
-          "market_val": 456.24,
+          "market_val": 453.59,
           "weight_pct": 0.45
         },
         "113053": {
@@ -8329,10 +8329,10 @@
           "rating": "AAA",
           "qty": 4.0082,
           "avg_cost": 113.949,
-          "last_price": 113.19,
+          "last_price": 113.06,
           "entry_date": "2026-12-10",
-          "market_val": 453.69,
-          "weight_pct": 0.44
+          "market_val": 453.17,
+          "weight_pct": 0.45
         },
         "123090": {
           "ticker": "123090",
@@ -8351,9 +8351,9 @@
           "rating": "AA",
           "qty": 3.4982,
           "avg_cost": 130.561,
-          "last_price": 131.51,
+          "last_price": 129.53,
           "entry_date": "2026-12-10",
-          "market_val": 460.05,
+          "market_val": 453.12,
           "weight_pct": 0.45
         },
         "123113": {
@@ -8362,9 +8362,9 @@
           "rating": "AA-",
           "qty": 4.0776,
           "avg_cost": 112.009,
-          "last_price": 111.41,
+          "last_price": 111.17,
           "entry_date": "2026-12-10",
-          "market_val": 454.29,
+          "market_val": 453.31,
           "weight_pct": 0.45
         },
         "113686": {
@@ -8373,9 +8373,9 @@
           "rating": "AA-",
           "qty": 3.1717,
           "avg_cost": 144.0,
-          "last_price": 139.27,
+          "last_price": 136.85,
           "entry_date": "2026-12-10",
-          "market_val": 441.72,
+          "market_val": 434.05,
           "weight_pct": 0.43
         },
         "111021": {
@@ -8384,9 +8384,9 @@
           "rating": "AA-",
           "qty": 3.7304,
           "avg_cost": 122.434,
-          "last_price": 121.76,
+          "last_price": 121.14,
           "entry_date": "2026-12-10",
-          "market_val": 454.21,
+          "market_val": 451.9,
           "weight_pct": 0.45
         },
         "123277": {
@@ -8395,9 +8395,9 @@
           "rating": "AA",
           "qty": 3.3546,
           "avg_cost": 136.15,
-          "last_price": 136.71,
+          "last_price": 136.37,
           "entry_date": "2026-12-10",
-          "market_val": 458.61,
+          "market_val": 457.47,
           "weight_pct": 0.45
         },
         "111022": {
@@ -8406,9 +8406,9 @@
           "rating": "AA-",
           "qty": 3.5066,
           "avg_cost": 130.248,
-          "last_price": 132.35,
+          "last_price": 130.03,
           "entry_date": "2026-12-10",
-          "market_val": 464.1,
+          "market_val": 455.96,
           "weight_pct": 0.45
         },
         "127119": {
@@ -8417,10 +8417,10 @@
           "rating": "AA+",
           "qty": 3.3838,
           "avg_cost": 134.977,
-          "last_price": 136.7,
+          "last_price": 136.89,
           "entry_date": "2026-12-10",
-          "market_val": 462.57,
-          "weight_pct": 0.45
+          "market_val": 463.21,
+          "weight_pct": 0.46
         },
         "123269": {
           "ticker": "123269",
@@ -8428,9 +8428,9 @@
           "rating": "AA-",
           "qty": 3.2626,
           "avg_cost": 139.988,
-          "last_price": 137.54,
+          "last_price": 136.55,
           "entry_date": "2026-12-10",
-          "market_val": 448.74,
+          "market_val": 445.51,
           "weight_pct": 0.44
         },
         "113634": {
@@ -8439,10 +8439,10 @@
           "rating": "AA",
           "qty": 3.8906,
           "avg_cost": 117.392,
-          "last_price": 116.17,
+          "last_price": 116.2,
           "entry_date": "2026-12-10",
-          "market_val": 451.97,
-          "weight_pct": 0.44
+          "market_val": 452.09,
+          "weight_pct": 0.45
         },
         "113659": {
           "ticker": "113659",
@@ -8450,10 +8450,10 @@
           "rating": "AA",
           "qty": 3.4434,
           "avg_cost": 132.641,
-          "last_price": 130.76,
+          "last_price": 130.7,
           "entry_date": "2026-12-10",
-          "market_val": 450.26,
-          "weight_pct": 0.44
+          "market_val": 450.05,
+          "weight_pct": 0.45
         },
         "123247": {
           "ticker": "123247",
@@ -8461,9 +8461,9 @@
           "rating": "AA",
           "qty": 3.1499,
           "avg_cost": 145.0,
-          "last_price": 141.01,
+          "last_price": 141.0,
           "entry_date": "2026-12-10",
-          "market_val": 444.17,
+          "market_val": 444.14,
           "weight_pct": 0.44
         },
         "113062": {
@@ -8472,9 +8472,9 @@
           "rating": "AAA",
           "qty": 3.6904,
           "avg_cost": 123.763,
-          "last_price": 123.23,
+          "last_price": 123.04,
           "entry_date": "2026-12-10",
-          "market_val": 454.77,
+          "market_val": 454.07,
           "weight_pct": 0.45
         },
         "111002": {
@@ -8483,9 +8483,9 @@
           "rating": "AA",
           "qty": 3.9373,
           "avg_cost": 116.0,
-          "last_price": 115.24,
+          "last_price": 113.91,
           "entry_date": "2026-12-10",
-          "market_val": 453.73,
+          "market_val": 448.5,
           "weight_pct": 0.44
         },
         "113698": {
@@ -8494,9 +8494,9 @@
           "rating": "AA-",
           "qty": 3.3338,
           "avg_cost": 137.0,
-          "last_price": 137.87,
+          "last_price": 136.45,
           "entry_date": "2026-12-10",
-          "market_val": 459.63,
+          "market_val": 454.9,
           "weight_pct": 0.45
         },
         "127054": {
@@ -8505,10 +8505,10 @@
           "rating": "AA",
           "qty": 3.973,
           "avg_cost": 114.96,
-          "last_price": 114.27,
+          "last_price": 113.05,
           "entry_date": "2026-12-10",
-          "market_val": 453.99,
-          "weight_pct": 0.45
+          "market_val": 449.15,
+          "weight_pct": 0.44
         },
         "123109": {
           "ticker": "123109",
@@ -8516,9 +8516,9 @@
           "rating": "AA-",
           "qty": 3.6833,
           "avg_cost": 124.0,
-          "last_price": 124.2,
+          "last_price": 123.24,
           "entry_date": "2026-12-10",
-          "market_val": 457.47,
+          "market_val": 453.93,
           "weight_pct": 0.45
         },
         "127046": {
@@ -8527,9 +8527,9 @@
           "rating": "AA",
           "qty": 3.887,
           "avg_cost": 117.501,
-          "last_price": 116.3,
+          "last_price": 115.62,
           "entry_date": "2026-12-10",
-          "market_val": 452.06,
+          "market_val": 449.41,
           "weight_pct": 0.44
         },
         "110084": {
@@ -8538,10 +8538,10 @@
           "rating": "AA",
           "qty": 3.8684,
           "avg_cost": 118.068,
-          "last_price": 120.52,
+          "last_price": 118.55,
           "entry_date": "2026-12-10",
-          "market_val": 466.22,
-          "weight_pct": 0.46
+          "market_val": 458.6,
+          "weight_pct": 0.45
         },
         "127072": {
           "ticker": "127072",
@@ -8549,9 +8549,9 @@
           "rating": "AA",
           "qty": 3.7163,
           "avg_cost": 122.9,
-          "last_price": 121.3,
+          "last_price": 120.0,
           "entry_date": "2026-12-10",
-          "market_val": 450.79,
+          "market_val": 445.96,
           "weight_pct": 0.44
         },
         "113615": {
@@ -8560,10 +8560,10 @@
           "rating": "AA",
           "qty": 1.0927,
           "avg_cost": 418.0,
-          "last_price": 426.47,
+          "last_price": 416.95,
           "entry_date": "2026-12-10",
-          "market_val": 466.0,
-          "weight_pct": 0.46
+          "market_val": 455.6,
+          "weight_pct": 0.45
         },
         "113703": {
           "ticker": "113703",
@@ -8571,9 +8571,9 @@
           "rating": "AA-",
           "qty": 3.2563,
           "avg_cost": 140.26,
-          "last_price": 139.98,
+          "last_price": 138.3,
           "entry_date": "2026-12-10",
-          "market_val": 455.82,
+          "market_val": 450.35,
           "weight_pct": 0.45
         },
         "127110": {
@@ -8582,9 +8582,9 @@
           "rating": "AAA",
           "qty": 3.3531,
           "avg_cost": 136.21,
-          "last_price": 136.69,
+          "last_price": 136.25,
           "entry_date": "2026-12-10",
-          "market_val": 458.34,
+          "market_val": 456.86,
           "weight_pct": 0.45
         },
         "113640": {
@@ -8593,9 +8593,9 @@
           "rating": "AA-",
           "qty": 3.9342,
           "avg_cost": 116.091,
-          "last_price": 114.9,
+          "last_price": 113.75,
           "entry_date": "2026-12-10",
-          "market_val": 452.04,
+          "market_val": 447.52,
           "weight_pct": 0.44
         },
         "127040": {
@@ -8604,9 +8604,9 @@
           "rating": "AA+",
           "qty": 4.0892,
           "avg_cost": 111.693,
-          "last_price": 111.69,
+          "last_price": 110.56,
           "entry_date": "2026-12-10",
-          "market_val": 456.72,
+          "market_val": 452.1,
           "weight_pct": 0.45
         },
         "123257": {
@@ -8615,10 +8615,10 @@
           "rating": "AA+",
           "qty": 3.2212,
           "avg_cost": 141.788,
-          "last_price": 141.41,
+          "last_price": 138.92,
           "entry_date": "2026-12-10",
-          "market_val": 455.51,
-          "weight_pct": 0.45
+          "market_val": 447.49,
+          "weight_pct": 0.44
         },
         "127034": {
           "ticker": "127034",
@@ -8626,9 +8626,9 @@
           "rating": "AA-",
           "qty": 4.052,
           "avg_cost": 112.718,
-          "last_price": 112.44,
+          "last_price": 111.89,
           "entry_date": "2026-12-10",
-          "market_val": 455.61,
+          "market_val": 453.38,
           "weight_pct": 0.45
         },
         "127059": {
@@ -8637,9 +8637,9 @@
           "rating": "AA-",
           "qty": 3.9204,
           "avg_cost": 116.502,
-          "last_price": 116.5,
+          "last_price": 114.91,
           "entry_date": "2026-12-10",
-          "market_val": 456.73,
+          "market_val": 450.49,
           "weight_pct": 0.45
         },
         "118036": {
@@ -8648,9 +8648,9 @@
           "rating": "AA-",
           "qty": 3.4934,
           "avg_cost": 130.74,
-          "last_price": 129.3,
+          "last_price": 127.41,
           "entry_date": "2026-12-10",
-          "market_val": 451.7,
+          "market_val": 445.09,
           "weight_pct": 0.44
         },
         "123149": {
@@ -8659,9 +8659,9 @@
           "rating": "AA",
           "qty": 3.9734,
           "avg_cost": 114.948,
-          "last_price": 113.55,
+          "last_price": 111.27,
           "entry_date": "2026-12-10",
-          "market_val": 451.18,
+          "market_val": 442.12,
           "weight_pct": 0.44
         },
         "113708": {
@@ -8670,9 +8670,9 @@
           "rating": "AAA",
           "qty": 3.3782,
           "avg_cost": 135.2,
-          "last_price": 132.1,
+          "last_price": 131.79,
           "entry_date": "2026-12-10",
-          "market_val": 446.26,
+          "market_val": 445.21,
           "weight_pct": 0.44
         },
         "118074": {
@@ -8681,9 +8681,9 @@
           "rating": "AA+",
           "qty": 3.5282,
           "avg_cost": 129.45,
-          "last_price": 128.09,
+          "last_price": 126.57,
           "entry_date": "2026-12-10",
-          "market_val": 451.93,
+          "market_val": 446.56,
           "weight_pct": 0.44
         },
         "113042": {
@@ -8703,9 +8703,9 @@
           "rating": "AA",
           "qty": 3.525,
           "avg_cost": 129.57,
-          "last_price": 130.82,
+          "last_price": 129.97,
           "entry_date": "2026-12-10",
-          "market_val": 461.14,
+          "market_val": 458.14,
           "weight_pct": 0.45
         },
         "113631": {
@@ -8714,10 +8714,10 @@
           "rating": "AA+",
           "qty": 3.7211,
           "avg_cost": 122.74,
-          "last_price": 125.12,
+          "last_price": 123.5,
           "entry_date": "2026-12-10",
-          "market_val": 465.58,
-          "weight_pct": 0.46
+          "market_val": 459.56,
+          "weight_pct": 0.45
         },
         "123165": {
           "ticker": "123165",
@@ -8725,10 +8725,10 @@
           "rating": "AA-",
           "qty": 3.6724,
           "avg_cost": 124.369,
-          "last_price": 124.32,
+          "last_price": 122.0,
           "entry_date": "2026-12-10",
-          "market_val": 456.55,
-          "weight_pct": 0.45
+          "market_val": 448.03,
+          "weight_pct": 0.44
         },
         "113674": {
           "ticker": "113674",
@@ -8736,9 +8736,9 @@
           "rating": "AA",
           "qty": 3.8653,
           "avg_cost": 118.161,
-          "last_price": 116.84,
+          "last_price": 115.58,
           "entry_date": "2026-12-10",
-          "market_val": 451.62,
+          "market_val": 446.75,
           "weight_pct": 0.44
         },
         "113699": {
@@ -8747,9 +8747,9 @@
           "rating": "AA",
           "qty": 3.3583,
           "avg_cost": 136.0,
-          "last_price": 133.4,
+          "last_price": 132.59,
           "entry_date": "2026-12-10",
-          "market_val": 448.0,
+          "market_val": 445.28,
           "weight_pct": 0.44
         },
         "110097": {
@@ -8758,9 +8758,9 @@
           "rating": "AA",
           "qty": 3.3387,
           "avg_cost": 136.8,
-          "last_price": 141.49,
+          "last_price": 138.74,
           "entry_date": "2026-12-10",
-          "market_val": 472.39,
+          "market_val": 463.21,
           "weight_pct": 0.46
         },
         "123259": {
@@ -8769,9 +8769,9 @@
           "rating": "AA",
           "qty": 3.4115,
           "avg_cost": 133.881,
-          "last_price": 131.09,
+          "last_price": 129.66,
           "entry_date": "2026-12-10",
-          "market_val": 447.21,
+          "market_val": 442.34,
           "weight_pct": 0.44
         },
         "113661": {
@@ -8780,9 +8780,9 @@
           "rating": "AA",
           "qty": 3.6799,
           "avg_cost": 124.115,
-          "last_price": 125.33,
+          "last_price": 124.75,
           "entry_date": "2026-12-10",
-          "market_val": 461.2,
+          "market_val": 459.07,
           "weight_pct": 0.45
         },
         "127118": {
@@ -8791,9 +8791,9 @@
           "rating": "AA",
           "qty": 3.3153,
           "avg_cost": 137.765,
-          "last_price": 137.01,
+          "last_price": 137.39,
           "entry_date": "2026-12-10",
-          "market_val": 454.23,
+          "market_val": 455.49,
           "weight_pct": 0.45
         },
         "123278": {
@@ -8802,9 +8802,9 @@
           "rating": "AA-",
           "qty": 3.3983,
           "avg_cost": 134.4,
-          "last_price": 131.99,
+          "last_price": 130.07,
           "entry_date": "2026-12-10",
-          "market_val": 448.54,
+          "market_val": 442.02,
           "weight_pct": 0.44
         },
         "127099": {
@@ -8813,9 +8813,9 @@
           "rating": "AA-",
           "qty": 3.8379,
           "avg_cost": 119.005,
-          "last_price": 118.57,
+          "last_price": 117.56,
           "entry_date": "2026-12-10",
-          "market_val": 455.06,
+          "market_val": 451.18,
           "weight_pct": 0.45
         },
         "113710": {
@@ -8824,9 +8824,9 @@
           "rating": "AA",
           "qty": 3.5441,
           "avg_cost": 128.871,
-          "last_price": 126.92,
+          "last_price": 125.26,
           "entry_date": "2026-12-10",
-          "market_val": 449.82,
+          "market_val": 443.93,
           "weight_pct": 0.44
         },
         "118062": {
@@ -8835,10 +8835,10 @@
           "rating": "AA-",
           "qty": 3.0247,
           "avg_cost": 151.0,
-          "last_price": 149.14,
+          "last_price": 144.0,
           "entry_date": "2026-12-10",
-          "market_val": 451.1,
-          "weight_pct": 0.44
+          "market_val": 435.56,
+          "weight_pct": 0.43
         },
         "111003": {
           "ticker": "111003",
@@ -8846,9 +8846,9 @@
           "rating": "AA-",
           "qty": 3.6134,
           "avg_cost": 126.4,
-          "last_price": 125.8,
+          "last_price": 125.08,
           "entry_date": "2026-12-10",
-          "market_val": 454.57,
+          "market_val": 451.96,
           "weight_pct": 0.45
         },
         "127064": {
@@ -8857,9 +8857,9 @@
           "rating": "AA+",
           "qty": 3.5172,
           "avg_cost": 129.856,
-          "last_price": 127.87,
+          "last_price": 126.56,
           "entry_date": "2026-12-10",
-          "market_val": 449.74,
+          "market_val": 445.14,
           "weight_pct": 0.44
         },
         "113051": {
@@ -8868,9 +8868,9 @@
           "rating": "AAA",
           "qty": 4.1369,
           "avg_cost": 110.403,
-          "last_price": 110.13,
+          "last_price": 110.02,
           "entry_date": "2026-12-10",
-          "market_val": 455.6,
+          "market_val": 455.14,
           "weight_pct": 0.45
         },
         "113652": {
@@ -8879,9 +8879,9 @@
           "rating": "AA",
           "qty": 3.7866,
           "avg_cost": 120.619,
-          "last_price": 120.67,
+          "last_price": 119.68,
           "entry_date": "2026-12-10",
-          "market_val": 456.93,
+          "market_val": 453.18,
           "weight_pct": 0.45
         },
         "113052": {
@@ -8890,9 +8890,9 @@
           "rating": "AAA",
           "qty": 4.1089,
           "avg_cost": 111.156,
-          "last_price": 111.09,
+          "last_price": 110.99,
           "entry_date": "2026-12-10",
-          "market_val": 456.46,
+          "market_val": 456.05,
           "weight_pct": 0.45
         },
         "123286": {
@@ -8901,9 +8901,9 @@
           "rating": "AA-",
           "qty": 3.2208,
           "avg_cost": 141.806,
-          "last_price": 142.12,
+          "last_price": 142.07,
           "entry_date": "2026-12-10",
-          "market_val": 457.74,
+          "market_val": 457.58,
           "weight_pct": 0.45
         },
         "127088": {
@@ -8912,9 +8912,9 @@
           "rating": "AA-",
           "qty": 3.4405,
           "avg_cost": 132.751,
-          "last_price": 131.6,
+          "last_price": 130.66,
           "entry_date": "2026-12-10",
-          "market_val": 452.77,
+          "market_val": 449.54,
           "weight_pct": 0.44
         },
         "113054": {
@@ -8923,9 +8923,9 @@
           "rating": "AA+",
           "qty": 3.9753,
           "avg_cost": 114.892,
-          "last_price": 115.65,
+          "last_price": 114.14,
           "entry_date": "2026-12-10",
-          "market_val": 459.74,
+          "market_val": 453.74,
           "weight_pct": 0.45
         },
         "118013": {
@@ -8934,9 +8934,9 @@
           "rating": "AA",
           "qty": 3.3918,
           "avg_cost": 134.656,
-          "last_price": 133.63,
+          "last_price": 132.0,
           "entry_date": "2026-12-10",
-          "market_val": 453.25,
+          "market_val": 447.72,
           "weight_pct": 0.44
         },
         "113058": {
@@ -8945,10 +8945,10 @@
           "rating": "AA",
           "qty": 3.9941,
           "avg_cost": 114.35,
-          "last_price": 113.81,
+          "last_price": 111.82,
           "entry_date": "2026-12-10",
-          "market_val": 454.57,
-          "weight_pct": 0.45
+          "market_val": 446.62,
+          "weight_pct": 0.44
         },
         "123114": {
           "ticker": "123114",
@@ -8956,9 +8956,9 @@
           "rating": "AA-",
           "qty": 3.8838,
           "avg_cost": 117.6,
-          "last_price": 116.5,
+          "last_price": 115.83,
           "entry_date": "2026-12-10",
-          "market_val": 452.46,
+          "market_val": 449.86,
           "weight_pct": 0.44
         },
         "113643": {
@@ -8967,10 +8967,10 @@
           "rating": "AA-",
           "qty": 3.2438,
           "avg_cost": 140.8,
-          "last_price": 132.84,
+          "last_price": 122.14,
           "entry_date": "2026-12-10",
-          "market_val": 430.91,
-          "weight_pct": 0.42
+          "market_val": 396.2,
+          "weight_pct": 0.39
         },
         "123150": {
           "ticker": "123150",
@@ -8978,9 +8978,9 @@
           "rating": "AA-",
           "qty": 3.5157,
           "avg_cost": 129.91,
-          "last_price": 128.0,
+          "last_price": 126.67,
           "entry_date": "2026-12-10",
-          "market_val": 450.01,
+          "market_val": 445.33,
           "weight_pct": 0.44
         },
         "127084": {
@@ -8989,10 +8989,10 @@
           "rating": "AAA",
           "qty": 3.4917,
           "avg_cost": 130.806,
-          "last_price": 130.0,
+          "last_price": 128.89,
           "entry_date": "2026-12-10",
-          "market_val": 453.92,
-          "weight_pct": 0.44
+          "market_val": 450.05,
+          "weight_pct": 0.45
         },
         "127031": {
           "ticker": "127031",
@@ -9000,9 +9000,9 @@
           "rating": "AA",
           "qty": 4.058,
           "avg_cost": 112.551,
-          "last_price": 112.75,
+          "last_price": 112.22,
           "entry_date": "2026-12-10",
-          "market_val": 457.54,
+          "market_val": 455.39,
           "weight_pct": 0.45
         },
         "113682": {
@@ -9011,9 +9011,9 @@
           "rating": "AA",
           "qty": 3.648,
           "avg_cost": 125.2,
-          "last_price": 125.99,
+          "last_price": 124.98,
           "entry_date": "2026-12-10",
-          "market_val": 459.61,
+          "market_val": 455.93,
           "weight_pct": 0.45
         },
         "123263": {
@@ -9022,9 +9022,9 @@
           "rating": "AA",
           "qty": 3.1866,
           "avg_cost": 143.329,
-          "last_price": 141.07,
+          "last_price": 139.2,
           "entry_date": "2026-12-10",
-          "market_val": 449.53,
+          "market_val": 443.57,
           "weight_pct": 0.44
         },
         "113067": {
@@ -9033,9 +9033,9 @@
           "rating": "AAA",
           "qty": 3.835,
           "avg_cost": 119.095,
-          "last_price": 119.87,
+          "last_price": 119.25,
           "entry_date": "2026-12-10",
-          "market_val": 459.7,
+          "market_val": 457.32,
           "weight_pct": 0.45
         },
         "110101": {
@@ -9044,9 +9044,9 @@
           "rating": "AAA",
           "qty": 3.4954,
           "avg_cost": 130.667,
-          "last_price": 126.49,
+          "last_price": 125.77,
           "entry_date": "2026-12-10",
-          "market_val": 442.13,
+          "market_val": 439.62,
           "weight_pct": 0.43
         },
         "127082": {
@@ -9055,9 +9055,9 @@
           "rating": "AA",
           "qty": 3.7686,
           "avg_cost": 121.193,
-          "last_price": 118.7,
+          "last_price": 116.97,
           "entry_date": "2026-12-10",
-          "market_val": 447.33,
+          "market_val": 440.81,
           "weight_pct": 0.44
         },
         "111026": {
@@ -9066,9 +9066,9 @@
           "rating": "AA",
           "qty": 3.2278,
           "avg_cost": 141.5,
-          "last_price": 137.79,
+          "last_price": 136.46,
           "entry_date": "2026-12-10",
-          "market_val": 444.76,
+          "market_val": 440.47,
           "weight_pct": 0.44
         },
         "127095": {
@@ -9077,9 +9077,9 @@
           "rating": "AA-",
           "qty": 3.5826,
           "avg_cost": 127.487,
-          "last_price": 128.2,
+          "last_price": 126.07,
           "entry_date": "2026-12-10",
-          "market_val": 459.29,
+          "market_val": 451.66,
           "weight_pct": 0.45
         },
         "123291": {
@@ -9088,9 +9088,9 @@
           "rating": "AA",
           "qty": 3.5012,
           "avg_cost": 130.45,
-          "last_price": 133.03,
+          "last_price": 132.21,
           "entry_date": "2026-12-10",
-          "market_val": 465.76,
+          "market_val": 462.89,
           "weight_pct": 0.46
         },
         "123290": {
@@ -9099,9 +9099,9 @@
           "rating": "AA",
           "qty": 3.1567,
           "avg_cost": 144.684,
-          "last_price": 137.67,
+          "last_price": 137.32,
           "entry_date": "2026-12-10",
-          "market_val": 434.58,
+          "market_val": 433.48,
           "weight_pct": 0.43
         },
         "123211": {
@@ -9110,9 +9110,9 @@
           "rating": "AA-",
           "qty": 3.1554,
           "avg_cost": 144.744,
-          "last_price": 141.51,
+          "last_price": 140.5,
           "entry_date": "2026-12-10",
-          "market_val": 446.52,
+          "market_val": 443.33,
           "weight_pct": 0.44
         },
         "127050": {
@@ -9121,9 +9121,9 @@
           "rating": "AA",
           "qty": 3.6538,
           "avg_cost": 125.0,
-          "last_price": 124.91,
+          "last_price": 123.33,
           "entry_date": "2026-12-10",
-          "market_val": 456.4,
+          "market_val": 450.62,
           "weight_pct": 0.45
         },
         "111017": {
@@ -9132,9 +9132,9 @@
           "rating": "AA",
           "qty": 3.9046,
           "avg_cost": 116.971,
-          "last_price": 116.23,
+          "last_price": 114.86,
           "entry_date": "2026-12-10",
-          "market_val": 453.83,
+          "market_val": 448.48,
           "weight_pct": 0.44
         },
         "110099": {
@@ -9143,9 +9143,9 @@
           "rating": "AA+",
           "qty": 3.2623,
           "avg_cost": 140.001,
-          "last_price": 140.3,
+          "last_price": 140.37,
           "entry_date": "2026-12-10",
-          "market_val": 457.7,
+          "market_val": 457.93,
           "weight_pct": 0.45
         },
         "110098": {
@@ -9154,9 +9154,9 @@
           "rating": "AA+",
           "qty": 3.5995,
           "avg_cost": 126.888,
-          "last_price": 126.89,
+          "last_price": 126.07,
           "entry_date": "2026-12-10",
-          "market_val": 456.74,
+          "market_val": 453.79,
           "weight_pct": 0.45
         },
         "113066": {
@@ -9165,9 +9165,9 @@
           "rating": "AAA",
           "qty": 3.6376,
           "avg_cost": 125.559,
-          "last_price": 126.02,
+          "last_price": 126.15,
           "entry_date": "2026-12-10",
-          "market_val": 458.41,
+          "market_val": 458.88,
           "weight_pct": 0.45
         },
         "123267": {
@@ -9187,10 +9187,10 @@
           "rating": "AA-",
           "qty": 3.1801,
           "avg_cost": 143.623,
-          "last_price": 143.7,
+          "last_price": 141.34,
           "entry_date": "2026-12-10",
-          "market_val": 456.98,
-          "weight_pct": 0.45
+          "market_val": 449.48,
+          "weight_pct": 0.44
         },
         "123104": {
           "ticker": "123104",
@@ -9198,10 +9198,10 @@
           "rating": "AA",
           "qty": 3.8152,
           "avg_cost": 119.714,
-          "last_price": 118.92,
+          "last_price": 118.57,
           "entry_date": "2026-12-10",
-          "market_val": 453.7,
-          "weight_pct": 0.44
+          "market_val": 452.37,
+          "weight_pct": 0.45
         },
         "123272": {
           "ticker": "123272",
@@ -9209,9 +9209,9 @@
           "rating": "AA+",
           "qty": 3.3534,
           "avg_cost": 136.2,
-          "last_price": 134.1,
+          "last_price": 133.78,
           "entry_date": "2026-12-10",
-          "market_val": 449.69,
+          "market_val": 448.62,
           "weight_pct": 0.44
         },
         "127109": {
@@ -9220,9 +9220,9 @@
           "rating": "AA",
           "qty": 3.3083,
           "avg_cost": 138.055,
-          "last_price": 138.0,
+          "last_price": 137.52,
           "entry_date": "2026-12-10",
-          "market_val": 456.55,
+          "market_val": 454.96,
           "weight_pct": 0.45
         },
         "123268": {
@@ -9231,9 +9231,9 @@
           "rating": "AA-",
           "qty": 2.8563,
           "avg_cost": 159.9,
-          "last_price": 156.4,
+          "last_price": 154.78,
           "entry_date": "2026-12-10",
-          "market_val": 446.73,
+          "market_val": 442.1,
           "weight_pct": 0.44
         },
         "118077": {
@@ -9242,10 +9242,10 @@
           "rating": "AA",
           "qty": 2.9658,
           "avg_cost": 154.0,
-          "last_price": 146.82,
+          "last_price": 143.08,
           "entry_date": "2026-12-10",
-          "market_val": 435.44,
-          "weight_pct": 0.43
+          "market_val": 424.35,
+          "weight_pct": 0.42
         },
         "113070": {
           "ticker": "113070",
@@ -9253,9 +9253,9 @@
           "rating": "AAA",
           "qty": 3.896,
           "avg_cost": 117.23,
-          "last_price": 117.22,
+          "last_price": 116.44,
           "entry_date": "2026-12-10",
-          "market_val": 456.69,
+          "market_val": 453.65,
           "weight_pct": 0.45
         },
         "123284": {
@@ -9264,9 +9264,9 @@
           "rating": "AA-",
           "qty": 2.993,
           "avg_cost": 152.6,
-          "last_price": 150.12,
+          "last_price": 149.18,
           "entry_date": "2026-12-10",
-          "market_val": 449.31,
+          "market_val": 446.5,
           "weight_pct": 0.44
         },
         "123279": {
@@ -9275,9 +9275,9 @@
           "rating": "AA",
           "qty": 3.0425,
           "avg_cost": 150.116,
-          "last_price": 146.31,
+          "last_price": 146.94,
           "entry_date": "2026-12-10",
-          "market_val": 445.15,
+          "market_val": 447.06,
           "weight_pct": 0.44
         },
         "127120": {
@@ -9286,9 +9286,9 @@
           "rating": "AA",
           "qty": 3.2846,
           "avg_cost": 139.052,
-          "last_price": 137.56,
+          "last_price": 136.95,
           "entry_date": "2026-12-10",
-          "market_val": 451.83,
+          "market_val": 449.83,
           "weight_pct": 0.44
         },
         "123282": {
@@ -9297,10 +9297,10 @@
           "rating": "AA-",
           "qty": 2.8635,
           "avg_cost": 159.5,
-          "last_price": 157.2,
+          "last_price": 153.47,
           "entry_date": "2026-12-10",
-          "market_val": 450.14,
-          "weight_pct": 0.44
+          "market_val": 439.46,
+          "weight_pct": 0.43
         },
         "118059": {
           "ticker": "118059",
@@ -9308,9 +9308,9 @@
           "rating": "AA+",
           "qty": 2.7514,
           "avg_cost": 165.999,
-          "last_price": 154.11,
+          "last_price": 152.63,
           "entry_date": "2026-12-10",
-          "market_val": 424.02,
+          "market_val": 419.95,
           "weight_pct": 0.42
         },
         "127053": {
@@ -9330,9 +9330,9 @@
           "rating": "AA",
           "qty": 2.9658,
           "avg_cost": 154.0,
-          "last_price": 144.8,
+          "last_price": 144.4,
           "entry_date": "2026-12-10",
-          "market_val": 429.45,
+          "market_val": 428.26,
           "weight_pct": 0.42
         },
         "123289": {
@@ -9341,9 +9341,9 @@
           "rating": "AA+",
           "qty": 3.4113,
           "avg_cost": 133.888,
-          "last_price": 135.64,
+          "last_price": 134.2,
           "entry_date": "2026-12-10",
-          "market_val": 462.71,
+          "market_val": 457.8,
           "weight_pct": 0.45
         },
         "127055": {
@@ -9352,9 +9352,9 @@
           "rating": "AA-",
           "qty": 3.1008,
           "avg_cost": 147.296,
-          "last_price": 138.83,
+          "last_price": 136.96,
           "entry_date": "2026-12-10",
-          "market_val": 430.48,
+          "market_val": 424.69,
           "weight_pct": 0.42
         },
         "113646": {
@@ -9363,9 +9363,9 @@
           "rating": "AA-",
           "qty": 3.1057,
           "avg_cost": 147.06,
-          "last_price": 144.55,
+          "last_price": 143.4,
           "entry_date": "2026-12-10",
-          "market_val": 448.93,
+          "market_val": 445.36,
           "weight_pct": 0.44
         },
         "113673": {
@@ -9374,10 +9374,10 @@
           "rating": "AA",
           "qty": 2.7532,
           "avg_cost": 165.888,
-          "last_price": 169.27,
+          "last_price": 171.8,
           "entry_date": "2026-12-10",
-          "market_val": 466.03,
-          "weight_pct": 0.46
+          "market_val": 473.0,
+          "weight_pct": 0.47
         },
         "123287": {
           "ticker": "123287",
@@ -9385,10 +9385,10 @@
           "rating": "AA-",
           "qty": 2.8907,
           "avg_cost": 158.0,
-          "last_price": 153.13,
+          "last_price": 153.88,
           "entry_date": "2026-12-10",
-          "market_val": 442.65,
-          "weight_pct": 0.43
+          "market_val": 444.82,
+          "weight_pct": 0.44
         },
         "113704": {
           "ticker": "113704",
@@ -9396,9 +9396,9 @@
           "rating": "AA+",
           "qty": 2.8124,
           "avg_cost": 162.401,
-          "last_price": 166.34,
+          "last_price": 164.38,
           "entry_date": "2026-12-10",
-          "market_val": 467.81,
+          "market_val": 462.3,
           "weight_pct": 0.46
         },
         "111024": {
@@ -9407,10 +9407,10 @@
           "rating": "AA-",
           "qty": 2.5951,
           "avg_cost": 175.999,
-          "last_price": 163.71,
+          "last_price": 166.17,
           "entry_date": "2026-12-10",
-          "market_val": 424.84,
-          "weight_pct": 0.42
+          "market_val": 431.23,
+          "weight_pct": 0.43
         },
         "123158": {
           "ticker": "123158",
@@ -9418,10 +9418,10 @@
           "rating": "AA",
           "qty": 2.8969,
           "avg_cost": 157.66,
-          "last_price": 164.8,
+          "last_price": 160.61,
           "entry_date": "2026-12-10",
-          "market_val": 477.41,
-          "weight_pct": 0.47
+          "market_val": 465.27,
+          "weight_pct": 0.46
         },
         "113706": {
           "ticker": "113706",
@@ -9429,10 +9429,10 @@
           "rating": "AA",
           "qty": 2.7667,
           "avg_cost": 165.08,
-          "last_price": 158.76,
+          "last_price": 155.02,
           "entry_date": "2026-12-10",
-          "market_val": 439.24,
-          "weight_pct": 0.43
+          "market_val": 428.89,
+          "weight_pct": 0.42
         },
         "127070": {
           "ticker": "127070",
@@ -9440,10 +9440,10 @@
           "rating": "AA",
           "qty": 2.7349,
           "avg_cost": 167.0,
-          "last_price": 175.0,
+          "last_price": 175.82,
           "entry_date": "2026-12-10",
-          "market_val": 478.61,
-          "weight_pct": 0.47
+          "market_val": 480.85,
+          "weight_pct": 0.48
         },
         "118069": {
           "ticker": "118069",
@@ -9451,10 +9451,10 @@
           "rating": "AA-",
           "qty": 2.8108,
           "avg_cost": 162.489,
-          "last_price": 149.17,
+          "last_price": 144.19,
           "entry_date": "2026-12-10",
-          "market_val": 419.29,
-          "weight_pct": 0.41
+          "market_val": 405.29,
+          "weight_pct": 0.4
         },
         "123275": {
           "ticker": "123275",
@@ -9462,9 +9462,9 @@
           "rating": "AA-",
           "qty": 2.7681,
           "avg_cost": 165.0,
-          "last_price": 157.7,
+          "last_price": 157.0,
           "entry_date": "2026-12-10",
-          "market_val": 436.53,
+          "market_val": 434.59,
           "weight_pct": 0.43
         },
         "127117": {
@@ -9473,10 +9473,10 @@
           "rating": "AA",
           "qty": 2.8546,
           "avg_cost": 160.0,
-          "last_price": 152.96,
+          "last_price": 155.29,
           "entry_date": "2026-12-10",
-          "market_val": 436.64,
-          "weight_pct": 0.43
+          "market_val": 443.29,
+          "weight_pct": 0.44
         },
         "113707": {
           "ticker": "113707",
@@ -9484,9 +9484,9 @@
           "rating": "AA+",
           "qty": 2.9549,
           "avg_cost": 154.567,
-          "last_price": 151.13,
+          "last_price": 149.88,
           "entry_date": "2026-12-10",
-          "market_val": 446.57,
+          "market_val": 442.88,
           "weight_pct": 0.44
         },
         "110103": {
@@ -9495,10 +9495,10 @@
           "rating": "AAA",
           "qty": 3.181,
           "avg_cost": 143.58,
-          "last_price": 139.58,
+          "last_price": 137.65,
           "entry_date": "2026-12-10",
-          "market_val": 444.0,
-          "weight_pct": 0.44
+          "market_val": 437.86,
+          "weight_pct": 0.43
         },
         "123280": {
           "ticker": "123280",
@@ -9506,9 +9506,9 @@
           "rating": "AA-",
           "qty": 3.2889,
           "avg_cost": 138.872,
-          "last_price": 139.0,
+          "last_price": 137.0,
           "entry_date": "2026-12-10",
-          "market_val": 457.16,
+          "market_val": 450.58,
           "weight_pct": 0.45
         },
         "118071": {
@@ -9517,9 +9517,9 @@
           "rating": "AA",
           "qty": 2.7547,
           "avg_cost": 165.8,
-          "last_price": 152.59,
+          "last_price": 151.5,
           "entry_date": "2026-12-10",
-          "market_val": 420.34,
+          "market_val": 417.34,
           "weight_pct": 0.41
         },
         "123213": {
@@ -9528,10 +9528,10 @@
           "rating": "AA-",
           "qty": 2.5828,
           "avg_cost": 176.834,
-          "last_price": 175.9,
+          "last_price": 171.58,
           "entry_date": "2026-12-10",
-          "market_val": 454.31,
-          "weight_pct": 0.45
+          "market_val": 443.16,
+          "weight_pct": 0.44
         },
         "118030": {
           "ticker": "118030",
@@ -9539,9 +9539,9 @@
           "rating": "AA",
           "qty": 1.1244,
           "avg_cost": 406.189,
-          "last_price": 379.46,
+          "last_price": 379.64,
           "entry_date": "2026-12-10",
-          "market_val": 426.66,
+          "market_val": 426.87,
           "weight_pct": 0.42
         },
         "127115": {
@@ -9550,9 +9550,9 @@
           "rating": "AA-",
           "qty": 2.8457,
           "avg_cost": 160.5,
-          "last_price": 152.93,
+          "last_price": 152.55,
           "entry_date": "2026-12-10",
-          "market_val": 435.19,
+          "market_val": 434.11,
           "weight_pct": 0.43
         },
         "118075": {
@@ -9561,10 +9561,10 @@
           "rating": "AA",
           "qty": 2.5986,
           "avg_cost": 175.761,
-          "last_price": 169.55,
+          "last_price": 172.7,
           "entry_date": "2026-12-10",
-          "market_val": 440.59,
-          "weight_pct": 0.43
+          "market_val": 448.78,
+          "weight_pct": 0.44
         },
         "118051": {
           "ticker": "118051",
@@ -9572,10 +9572,10 @@
           "rating": "AA-",
           "qty": 1.6801,
           "avg_cost": 271.855,
-          "last_price": 257.94,
+          "last_price": 260.19,
           "entry_date": "2026-12-10",
-          "market_val": 433.36,
-          "weight_pct": 0.42
+          "market_val": 437.15,
+          "weight_pct": 0.43
         },
         "127092": {
           "ticker": "127092",
@@ -9583,9 +9583,9 @@
           "rating": "AA-",
           "qty": 1.9974,
           "avg_cost": 228.665,
-          "last_price": 225.62,
+          "last_price": 220.59,
           "entry_date": "2026-12-10",
-          "market_val": 450.65,
+          "market_val": 440.61,
           "weight_pct": 0.44
         },
         "127037": {
@@ -9594,10 +9594,10 @@
           "rating": "AA",
           "qty": 1.4781,
           "avg_cost": 308.998,
-          "last_price": 312.6,
+          "last_price": 315.15,
           "entry_date": "2026-12-10",
-          "market_val": 462.05,
-          "weight_pct": 0.45
+          "market_val": 465.82,
+          "weight_pct": 0.46
         },
         "118050": {
           "ticker": "118050",
@@ -9605,9 +9605,9 @@
           "rating": "AA-",
           "qty": 2.4166,
           "avg_cost": 189.0,
-          "last_price": 186.86,
+          "last_price": 182.76,
           "entry_date": "2026-12-10",
-          "market_val": 451.57,
+          "market_val": 441.66,
           "weight_pct": 0.44
         },
         "113677": {
@@ -9616,10 +9616,10 @@
           "rating": "AA-",
           "qty": 2.5951,
           "avg_cost": 176.0,
-          "last_price": 164.62,
+          "last_price": 161.5,
           "entry_date": "2026-12-10",
-          "market_val": 427.21,
-          "weight_pct": 0.42
+          "market_val": 419.11,
+          "weight_pct": 0.41
         },
         "123176": {
           "ticker": "123176",
@@ -9627,10 +9627,10 @@
           "rating": "AA-",
           "qty": 1.8741,
           "avg_cost": 243.704,
-          "last_price": 254.68,
+          "last_price": 257.26,
           "entry_date": "2026-12-10",
-          "market_val": 477.3,
-          "weight_pct": 0.47
+          "market_val": 482.13,
+          "weight_pct": 0.48
         },
         "123241": {
           "ticker": "123241",
@@ -9638,9 +9638,9 @@
           "rating": "AA-",
           "qty": 1.1681,
           "avg_cost": 391.0,
-          "last_price": 378.8,
+          "last_price": 369.8,
           "entry_date": "2026-12-10",
-          "market_val": 442.48,
+          "market_val": 431.96,
           "weight_pct": 0.43
         },
         "118056": {
@@ -9649,10 +9649,10 @@
           "rating": "AA-",
           "qty": 2.3913,
           "avg_cost": 191.0,
-          "last_price": 182.49,
+          "last_price": 172.7,
           "entry_date": "2026-12-10",
-          "market_val": 436.39,
-          "weight_pct": 0.43
+          "market_val": 412.98,
+          "weight_pct": 0.41
         },
         "123283": {
           "ticker": "123283",
@@ -9660,10 +9660,10 @@
           "rating": "AA-",
           "qty": 2.6402,
           "avg_cost": 172.99,
-          "last_price": 178.2,
+          "last_price": 188.02,
           "entry_date": "2026-12-10",
-          "market_val": 470.48,
-          "weight_pct": 0.46
+          "market_val": 496.41,
+          "weight_pct": 0.49
         },
         "118058": {
           "ticker": "118058",
@@ -9671,9 +9671,9 @@
           "rating": "AA",
           "qty": 1.5378,
           "avg_cost": 297.0,
-          "last_price": 256.38,
+          "last_price": 257.38,
           "entry_date": "2026-12-10",
-          "market_val": 394.26,
+          "market_val": 395.8,
           "weight_pct": 0.39
         },
         "123255": {
@@ -9682,10 +9682,10 @@
           "rating": "AA",
           "qty": 1.3904,
           "avg_cost": 328.5,
-          "last_price": 303.5,
+          "last_price": 305.12,
           "entry_date": "2026-12-10",
-          "market_val": 421.99,
-          "weight_pct": 0.41
+          "market_val": 424.24,
+          "weight_pct": 0.42
         },
         "118064": {
           "ticker": "118064",
@@ -9693,9 +9693,9 @@
           "rating": "AA",
           "qty": 1.7911,
           "avg_cost": 255.0,
-          "last_price": 222.92,
+          "last_price": 221.76,
           "entry_date": "2026-12-10",
-          "market_val": 399.27,
+          "market_val": 397.19,
           "weight_pct": 0.39
         }
       },
@@ -10418,7 +10418,7 @@
       "genesis_date": "2026-11-25",
       "initial_cash": 100000.0,
       "cash": 11362.31,
-      "total_nav": 98996.41,
+      "total_nav": 98332.81,
       "peak_nav": 101832.93,
       "max_dd_pct": -2.79,
       "total_fees": 180.28,
@@ -10433,10 +10433,10 @@
           "rating": "AA+",
           "qty": 40,
           "avg_cost": 104.539,
-          "last_price": 99.2,
+          "last_price": 99.45,
           "entry_date": "2026-11-26",
-          "market_val": 3968.0,
-          "weight_pct": 4.01
+          "market_val": 3978.0,
+          "weight_pct": 4.05
         },
         "127089": {
           "ticker": "127089",
@@ -10444,10 +10444,10 @@
           "rating": "AA+",
           "qty": 50,
           "avg_cost": 92.646,
-          "last_price": 84.39,
+          "last_price": 81.86,
           "entry_date": "2026-11-26",
-          "market_val": 4219.5,
-          "weight_pct": 4.26
+          "market_val": 4093.0,
+          "weight_pct": 4.16
         },
         "113691": {
           "ticker": "113691",
@@ -10455,10 +10455,10 @@
           "rating": "AA",
           "qty": 50,
           "avg_cost": 114.676,
-          "last_price": 106.57,
+          "last_price": 103.2,
           "entry_date": "2026-11-26",
-          "market_val": 5328.5,
-          "weight_pct": 5.38
+          "market_val": 5160.0,
+          "weight_pct": 5.25
         },
         "127049": {
           "ticker": "127049",
@@ -10466,10 +10466,10 @@
           "rating": "AAA",
           "qty": 60,
           "avg_cost": 102.823,
-          "last_price": 100.93,
+          "last_price": 100.46,
           "entry_date": "2026-11-26",
-          "market_val": 6055.8,
-          "weight_pct": 6.12
+          "market_val": 6027.6,
+          "weight_pct": 6.13
         },
         "127103": {
           "ticker": "127103",
@@ -10477,10 +10477,10 @@
           "rating": "AA",
           "qty": 30,
           "avg_cost": 108.511,
-          "last_price": 91.09,
+          "last_price": 89.87,
           "entry_date": "2026-11-26",
-          "market_val": 2732.7,
-          "weight_pct": 2.76
+          "market_val": 2696.1,
+          "weight_pct": 2.74
         },
         "118031": {
           "ticker": "118031",
@@ -10488,10 +10488,10 @@
           "rating": "AA",
           "qty": 40,
           "avg_cost": 97.574,
-          "last_price": 94.21,
+          "last_price": 93.5,
           "entry_date": "2026-11-26",
-          "market_val": 3768.4,
-          "weight_pct": 3.81
+          "market_val": 3740.0,
+          "weight_pct": 3.8
         },
         "110100": {
           "ticker": "110100",
@@ -10499,10 +10499,10 @@
           "rating": "AA",
           "qty": 20,
           "avg_cost": 113.078,
-          "last_price": 112.83,
+          "last_price": 110.56,
           "entry_date": "2026-11-26",
-          "market_val": 2256.6,
-          "weight_pct": 2.28
+          "market_val": 2211.2,
+          "weight_pct": 2.25
         },
         "113056": {
           "ticker": "113056",
@@ -10510,10 +10510,10 @@
           "rating": "AAA",
           "qty": 50,
           "avg_cost": 118.909,
-          "last_price": 118.57,
+          "last_price": 118.11,
           "entry_date": "2026-11-26",
-          "market_val": 5928.5,
-          "weight_pct": 5.99
+          "market_val": 5905.5,
+          "weight_pct": 6.01
         },
         "127110": {
           "ticker": "127110",
@@ -10521,10 +10521,10 @@
           "rating": "AAA",
           "qty": 40,
           "avg_cost": 129.685,
-          "last_price": 136.69,
+          "last_price": 136.25,
           "entry_date": "2026-11-26",
-          "market_val": 5467.6,
-          "weight_pct": 5.52
+          "market_val": 5450.0,
+          "weight_pct": 5.54
         },
         "128142": {
           "ticker": "128142",
@@ -10535,7 +10535,7 @@
           "last_price": 109.83,
           "entry_date": "2026-11-26",
           "market_val": 3294.9,
-          "weight_pct": 3.33
+          "weight_pct": 3.35
         },
         "123107": {
           "ticker": "123107",
@@ -10543,10 +10543,10 @@
           "rating": "AAA",
           "qty": 60,
           "avg_cost": 110.138,
-          "last_price": 110.1,
+          "last_price": 109.41,
           "entry_date": "2026-11-26",
-          "market_val": 6606.0,
-          "weight_pct": 6.67
+          "market_val": 6564.6,
+          "weight_pct": 6.68
         },
         "113659": {
           "ticker": "113659",
@@ -10554,10 +10554,10 @@
           "rating": "AA",
           "qty": 20,
           "avg_cost": 122.811,
-          "last_price": 130.76,
+          "last_price": 130.7,
           "entry_date": "2026-11-26",
-          "market_val": 2615.2,
-          "weight_pct": 2.64
+          "market_val": 2614.0,
+          "weight_pct": 2.66
         },
         "127045": {
           "ticker": "127045",
@@ -10565,9 +10565,9 @@
           "rating": "AAA",
           "qty": 50,
           "avg_cost": 111.043,
-          "last_price": 110.2,
+          "last_price": 109.64,
           "entry_date": "2026-11-26",
-          "market_val": 5510.0,
+          "market_val": 5482.0,
           "weight_pct": 5.57
         },
         "110087": {
@@ -10576,10 +10576,10 @@
           "rating": "AA+",
           "qty": 40,
           "avg_cost": 107.861,
-          "last_price": 106.7,
+          "last_price": 105.47,
           "entry_date": "2026-11-26",
-          "market_val": 4268.0,
-          "weight_pct": 4.31
+          "market_val": 4218.8,
+          "weight_pct": 4.29
         },
         "127083": {
           "ticker": "127083",
@@ -10587,10 +10587,10 @@
           "rating": "AAA",
           "qty": 30,
           "avg_cost": 113.865,
-          "last_price": 118.04,
+          "last_price": 116.86,
           "entry_date": "2026-11-26",
-          "market_val": 3541.2,
-          "weight_pct": 3.58
+          "market_val": 3505.8,
+          "weight_pct": 3.57
         },
         "127056": {
           "ticker": "127056",
@@ -10598,10 +10598,10 @@
           "rating": "AAA",
           "qty": 50,
           "avg_cost": 110.454,
-          "last_price": 110.42,
+          "last_price": 110.18,
           "entry_date": "2026-11-26",
-          "market_val": 5521.0,
-          "weight_pct": 5.58
+          "market_val": 5509.0,
+          "weight_pct": 5.6
         },
         "118024": {
           "ticker": "118024",
@@ -10609,10 +10609,10 @@
           "rating": "AA",
           "qty": 20,
           "avg_cost": 114.227,
-          "last_price": 115.62,
+          "last_price": 114.48,
           "entry_date": "2026-11-26",
-          "market_val": 2312.4,
-          "weight_pct": 2.34
+          "market_val": 2289.6,
+          "weight_pct": 2.33
         },
         "113062": {
           "ticker": "113062",
@@ -10620,10 +10620,10 @@
           "rating": "AAA",
           "qty": 80,
           "avg_cost": 121.923,
-          "last_price": 123.23,
+          "last_price": 123.04,
           "entry_date": "2026-11-26",
-          "market_val": 9858.4,
-          "weight_pct": 9.96
+          "market_val": 9843.2,
+          "weight_pct": 10.01
         },
         "123091": {
           "ticker": "123091",
@@ -10631,10 +10631,10 @@
           "rating": "AA",
           "qty": 20,
           "avg_cost": 111.138,
-          "last_price": 110.84,
+          "last_price": 110.82,
           "entry_date": "2026-12-10",
-          "market_val": 2216.8,
-          "weight_pct": 2.24
+          "market_val": 2216.4,
+          "weight_pct": 2.25
         },
         "113048": {
           "ticker": "113048",
@@ -10642,10 +10642,10 @@
           "rating": "AA",
           "qty": 20,
           "avg_cost": 109.622,
-          "last_price": 108.23,
+          "last_price": 108.54,
           "entry_date": "2026-12-10",
-          "market_val": 2164.6,
-          "weight_pct": 2.19
+          "market_val": 2170.8,
+          "weight_pct": 2.21
         }
       },
       "pending_signal": {
@@ -11581,7 +11581,7 @@
       "genesis_date": "2026-11-25",
       "initial_cash": 100000.0,
       "cash": 14515.26,
-      "total_nav": 100825.66,
+      "total_nav": 100064.56,
       "peak_nav": 103590.99,
       "max_dd_pct": -2.67,
       "total_fees": 323.14,
@@ -11596,10 +11596,10 @@
           "rating": "AA+",
           "qty": 40,
           "avg_cost": 92.255,
-          "last_price": 84.39,
+          "last_price": 81.86,
           "entry_date": "2026-11-26",
-          "market_val": 3375.6,
-          "weight_pct": 3.35
+          "market_val": 3274.4,
+          "weight_pct": 3.27
         },
         "118031": {
           "ticker": "118031",
@@ -11607,9 +11607,9 @@
           "rating": "AA",
           "qty": 30,
           "avg_cost": 97.615,
-          "last_price": 94.21,
+          "last_price": 93.5,
           "entry_date": "2026-11-26",
-          "market_val": 2826.3,
+          "market_val": 2805.0,
           "weight_pct": 2.8
         },
         "110100": {
@@ -11618,10 +11618,10 @@
           "rating": "AA",
           "qty": 30,
           "avg_cost": 112.995,
-          "last_price": 112.83,
+          "last_price": 110.56,
           "entry_date": "2026-11-26",
-          "market_val": 3384.9,
-          "weight_pct": 3.36
+          "market_val": 3316.8,
+          "weight_pct": 3.31
         },
         "110085": {
           "ticker": "110085",
@@ -11632,7 +11632,7 @@
           "last_price": 95.91,
           "entry_date": "2026-11-26",
           "market_val": 2877.3,
-          "weight_pct": 2.85
+          "weight_pct": 2.88
         },
         "127103": {
           "ticker": "127103",
@@ -11640,10 +11640,10 @@
           "rating": "AA",
           "qty": 30,
           "avg_cost": 108.511,
-          "last_price": 91.09,
+          "last_price": 89.87,
           "entry_date": "2026-11-26",
-          "market_val": 2732.7,
-          "weight_pct": 2.71
+          "market_val": 2696.1,
+          "weight_pct": 2.69
         },
         "113700": {
           "ticker": "113700",
@@ -11651,10 +11651,10 @@
           "rating": "AA",
           "qty": 30,
           "avg_cost": 113.027,
-          "last_price": 114.52,
+          "last_price": 113.03,
           "entry_date": "2026-11-26",
-          "market_val": 3435.6,
-          "weight_pct": 3.41
+          "market_val": 3390.9,
+          "weight_pct": 3.39
         },
         "118034": {
           "ticker": "118034",
@@ -11662,10 +11662,10 @@
           "rating": "AA+",
           "qty": 30,
           "avg_cost": 104.581,
-          "last_price": 99.2,
+          "last_price": 99.45,
           "entry_date": "2026-11-26",
-          "market_val": 2976.0,
-          "weight_pct": 2.95
+          "market_val": 2983.5,
+          "weight_pct": 2.98
         },
         "123288": {
           "ticker": "123288",
@@ -11673,10 +11673,10 @@
           "rating": "AA",
           "qty": 20,
           "avg_cost": 118.309,
-          "last_price": 122.8,
+          "last_price": 120.75,
           "entry_date": "2026-11-26",
-          "market_val": 2456.0,
-          "weight_pct": 2.44
+          "market_val": 2415.0,
+          "weight_pct": 2.41
         },
         "113692": {
           "ticker": "113692",
@@ -11684,10 +11684,10 @@
           "rating": "AA",
           "qty": 20,
           "avg_cost": 117.926,
-          "last_price": 121.63,
+          "last_price": 120.26,
           "entry_date": "2026-11-26",
-          "market_val": 2432.6,
-          "weight_pct": 2.41
+          "market_val": 2405.2,
+          "weight_pct": 2.4
         },
         "118024": {
           "ticker": "118024",
@@ -11695,10 +11695,10 @@
           "rating": "AA",
           "qty": 30,
           "avg_cost": 114.144,
-          "last_price": 115.62,
+          "last_price": 114.48,
           "entry_date": "2026-11-26",
-          "market_val": 3468.6,
-          "weight_pct": 3.44
+          "market_val": 3434.4,
+          "weight_pct": 3.43
         },
         "127112": {
           "ticker": "127112",
@@ -11706,10 +11706,10 @@
           "rating": "AA+",
           "qty": 20,
           "avg_cost": 120.407,
-          "last_price": 126.5,
+          "last_price": 125.91,
           "entry_date": "2026-11-26",
-          "market_val": 2530.0,
-          "weight_pct": 2.51
+          "market_val": 2518.2,
+          "weight_pct": 2.52
         },
         "118073": {
           "ticker": "118073",
@@ -11717,10 +11717,10 @@
           "rating": "AA",
           "qty": 20,
           "avg_cost": 120.077,
-          "last_price": 125.21,
+          "last_price": 123.41,
           "entry_date": "2026-11-26",
-          "market_val": 2504.2,
-          "weight_pct": 2.48
+          "market_val": 2468.2,
+          "weight_pct": 2.47
         },
         "110093": {
           "ticker": "110093",
@@ -11728,10 +11728,10 @@
           "rating": "AAA",
           "qty": 30,
           "avg_cost": 106.653,
-          "last_price": 108.48,
+          "last_price": 108.92,
           "entry_date": "2026-11-26",
-          "market_val": 3254.4,
-          "weight_pct": 3.23
+          "market_val": 3267.6,
+          "weight_pct": 3.27
         },
         "113693": {
           "ticker": "113693",
@@ -11739,10 +11739,10 @@
           "rating": "AA",
           "qty": 30,
           "avg_cost": 109.825,
-          "last_price": 114.08,
+          "last_price": 110.8,
           "entry_date": "2026-11-26",
-          "market_val": 3422.4,
-          "weight_pct": 3.39
+          "market_val": 3324.0,
+          "weight_pct": 3.32
         },
         "127049": {
           "ticker": "127049",
@@ -11750,10 +11750,10 @@
           "rating": "AAA",
           "qty": 30,
           "avg_cost": 102.784,
-          "last_price": 100.93,
+          "last_price": 100.46,
           "entry_date": "2026-11-26",
-          "market_val": 3027.9,
-          "weight_pct": 3.0
+          "market_val": 3013.8,
+          "weight_pct": 3.01
         },
         "110087": {
           "ticker": "110087",
@@ -11761,10 +11761,10 @@
           "rating": "AA+",
           "qty": 30,
           "avg_cost": 107.903,
-          "last_price": 106.7,
+          "last_price": 105.47,
           "entry_date": "2026-11-26",
-          "market_val": 3201.0,
-          "weight_pct": 3.17
+          "market_val": 3164.1,
+          "weight_pct": 3.16
         },
         "111009": {
           "ticker": "111009",
@@ -11772,10 +11772,10 @@
           "rating": "AA",
           "qty": 30,
           "avg_cost": 108.21,
-          "last_price": 108.39,
+          "last_price": 108.49,
           "entry_date": "2026-11-26",
-          "market_val": 3251.7,
-          "weight_pct": 3.23
+          "market_val": 3254.7,
+          "weight_pct": 3.25
         },
         "118022": {
           "ticker": "118022",
@@ -11783,10 +11783,10 @@
           "rating": "AA",
           "qty": 30,
           "avg_cost": 109.026,
-          "last_price": 108.93,
+          "last_price": 108.38,
           "entry_date": "2026-11-26",
-          "market_val": 3267.9,
-          "weight_pct": 3.24
+          "market_val": 3251.4,
+          "weight_pct": 3.25
         },
         "127114": {
           "ticker": "127114",
@@ -11794,10 +11794,10 @@
           "rating": "AA+",
           "qty": 30,
           "avg_cost": 116.625,
-          "last_price": 116.5,
+          "last_price": 115.37,
           "entry_date": "2026-11-26",
-          "market_val": 3495.0,
-          "weight_pct": 3.47
+          "market_val": 3461.1,
+          "weight_pct": 3.46
         },
         "113666": {
           "ticker": "113666",
@@ -11805,10 +11805,10 @@
           "rating": "AA",
           "qty": 30,
           "avg_cost": 113.813,
-          "last_price": 117.75,
+          "last_price": 116.08,
           "entry_date": "2026-11-26",
-          "market_val": 3532.5,
-          "weight_pct": 3.5
+          "market_val": 3482.4,
+          "weight_pct": 3.48
         },
         "113633": {
           "ticker": "113633",
@@ -11816,10 +11816,10 @@
           "rating": "AA",
           "qty": 30,
           "avg_cost": 109.771,
-          "last_price": 109.1,
+          "last_price": 108.82,
           "entry_date": "2026-12-03",
-          "market_val": 3273.0,
-          "weight_pct": 3.25
+          "market_val": 3264.6,
+          "weight_pct": 3.26
         },
         "113059": {
           "ticker": "113059",
@@ -11827,9 +11827,9 @@
           "rating": "AA",
           "qty": 30,
           "avg_cost": 110.021,
-          "last_price": 107.44,
+          "last_price": 106.64,
           "entry_date": "2026-12-03",
-          "market_val": 3223.2,
+          "market_val": 3199.2,
           "weight_pct": 3.2
         },
         "113048": {
@@ -11838,10 +11838,10 @@
           "rating": "AA",
           "qty": 30,
           "avg_cost": 109.633,
-          "last_price": 108.23,
+          "last_price": 108.54,
           "entry_date": "2026-12-03",
-          "market_val": 3246.9,
-          "weight_pct": 3.22
+          "market_val": 3256.2,
+          "weight_pct": 3.25
         },
         "127038": {
           "ticker": "127038",
@@ -11849,10 +11849,10 @@
           "rating": "AA+",
           "qty": 30,
           "avg_cost": 109.581,
-          "last_price": 109.91,
+          "last_price": 110.03,
           "entry_date": "2026-12-03",
-          "market_val": 3297.3,
-          "weight_pct": 3.27
+          "market_val": 3300.9,
+          "weight_pct": 3.3
         },
         "113670": {
           "ticker": "113670",
@@ -11860,10 +11860,10 @@
           "rating": "AA",
           "qty": 30,
           "avg_cost": 114.389,
-          "last_price": 112.36,
+          "last_price": 112.18,
           "entry_date": "2026-12-03",
-          "market_val": 3370.8,
-          "weight_pct": 3.34
+          "market_val": 3365.4,
+          "weight_pct": 3.36
         },
         "113671": {
           "ticker": "113671",
@@ -11871,10 +11871,10 @@
           "rating": "AA",
           "qty": 30,
           "avg_cost": 113.622,
-          "last_price": 112.98,
+          "last_price": 111.53,
           "entry_date": "2026-12-10",
-          "market_val": 3389.4,
-          "weight_pct": 3.36
+          "market_val": 3345.9,
+          "weight_pct": 3.34
         },
         "118070": {
           "ticker": "118070",
@@ -11882,9 +11882,9 @@
           "rating": "AA+",
           "qty": 20,
           "avg_cost": 128.539,
-          "last_price": 126.72,
+          "last_price": 125.41,
           "entry_date": "2026-12-10",
-          "market_val": 2534.4,
+          "market_val": 2508.2,
           "weight_pct": 2.51
         },
         "113702": {
@@ -11893,9 +11893,9 @@
           "rating": "AA+",
           "qty": 20,
           "avg_cost": 129.315,
-          "last_price": 126.14,
+          "last_price": 125.24,
           "entry_date": "2026-12-10",
-          "market_val": 2522.8,
+          "market_val": 2504.8,
           "weight_pct": 2.5
         }
       },
@@ -13349,7 +13349,7 @@
       "genesis_date": "2026-11-25",
       "initial_cash": 100000.0,
       "cash": 29732.48,
-      "total_nav": 100484.88,
+      "total_nav": 99797.38,
       "peak_nav": 102546.61,
       "max_dd_pct": -2.01,
       "total_fees": 524.32,
@@ -13364,10 +13364,10 @@
           "rating": "CC",
           "qty": 20,
           "avg_cost": 84.542,
-          "last_price": 54.69,
+          "last_price": 57.9,
           "entry_date": "2026-11-26",
-          "market_val": 1093.8,
-          "weight_pct": 1.09
+          "market_val": 1158.0,
+          "weight_pct": 1.16
         },
         "110092": {
           "ticker": "110092",
@@ -13375,9 +13375,9 @@
           "rating": "A-",
           "qty": 20,
           "avg_cost": 78.779,
-          "last_price": 80.37,
+          "last_price": 79.8,
           "entry_date": "2026-11-26",
-          "market_val": 1607.4,
+          "market_val": 1596.0,
           "weight_pct": 1.6
         },
         "110081": {
@@ -13386,10 +13386,10 @@
           "rating": "BBB-",
           "qty": 20,
           "avg_cost": 82.846,
-          "last_price": 77.68,
+          "last_price": 76.43,
           "entry_date": "2026-11-26",
-          "market_val": 1553.6,
-          "weight_pct": 1.55
+          "market_val": 1528.6,
+          "weight_pct": 1.53
         },
         "118020": {
           "ticker": "118020",
@@ -13397,10 +13397,10 @@
           "rating": "BBB",
           "qty": 10,
           "avg_cost": 90.745,
-          "last_price": 90.02,
+          "last_price": 88.69,
           "entry_date": "2026-11-26",
-          "market_val": 900.2,
-          "weight_pct": 0.9
+          "market_val": 886.9,
+          "weight_pct": 0.89
         },
         "127061": {
           "ticker": "127061",
@@ -13408,9 +13408,9 @@
           "rating": "A",
           "qty": 10,
           "avg_cost": 83.822,
-          "last_price": 88.84,
+          "last_price": 87.5,
           "entry_date": "2026-11-26",
-          "market_val": 888.4,
+          "market_val": 875.0,
           "weight_pct": 0.88
         },
         "123175": {
@@ -13419,10 +13419,10 @@
           "rating": "BBB+",
           "qty": 10,
           "avg_cost": 93.897,
-          "last_price": 96.12,
+          "last_price": 94.75,
           "entry_date": "2026-11-26",
-          "market_val": 961.2,
-          "weight_pct": 0.96
+          "market_val": 947.5,
+          "weight_pct": 0.95
         },
         "127089": {
           "ticker": "127089",
@@ -13430,10 +13430,10 @@
           "rating": "AA+",
           "qty": 10,
           "avg_cost": 93.046,
-          "last_price": 84.39,
+          "last_price": 81.86,
           "entry_date": "2026-11-26",
-          "market_val": 843.9,
-          "weight_pct": 0.84
+          "market_val": 818.6,
+          "weight_pct": 0.82
         },
         "110095": {
           "ticker": "110095",
@@ -13441,9 +13441,9 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 99.549,
-          "last_price": 96.89,
+          "last_price": 95.98,
           "entry_date": "2026-11-26",
-          "market_val": 968.9,
+          "market_val": 959.8,
           "weight_pct": 0.96
         },
         "118031": {
@@ -13452,9 +13452,9 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 97.949,
-          "last_price": 94.21,
+          "last_price": 93.5,
           "entry_date": "2026-11-26",
-          "market_val": 942.1,
+          "market_val": 935.0,
           "weight_pct": 0.94
         },
         "123264": {
@@ -13463,10 +13463,10 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 111.055,
-          "last_price": 112.2,
+          "last_price": 110.43,
           "entry_date": "2026-11-26",
-          "market_val": 1122.0,
-          "weight_pct": 1.12
+          "market_val": 1104.3,
+          "weight_pct": 1.11
         },
         "110100": {
           "ticker": "110100",
@@ -13474,10 +13474,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 113.328,
-          "last_price": 112.83,
+          "last_price": 110.56,
           "entry_date": "2026-11-26",
-          "market_val": 1128.3,
-          "weight_pct": 1.12
+          "market_val": 1105.6,
+          "weight_pct": 1.11
         },
         "118066": {
           "ticker": "118066",
@@ -13485,10 +13485,10 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 114.557,
-          "last_price": 115.9,
+          "last_price": 115.38,
           "entry_date": "2026-11-26",
-          "market_val": 1159.0,
-          "weight_pct": 1.15
+          "market_val": 1153.8,
+          "weight_pct": 1.16
         },
         "123142": {
           "ticker": "123142",
@@ -13496,9 +13496,9 @@
           "rating": "BBB+",
           "qty": 10,
           "avg_cost": 110.655,
-          "last_price": 114.45,
+          "last_price": 114.03,
           "entry_date": "2026-11-26",
-          "market_val": 1144.5,
+          "market_val": 1140.3,
           "weight_pct": 1.14
         },
         "123250": {
@@ -13507,9 +13507,9 @@
           "rating": "A+",
           "qty": 10,
           "avg_cost": 114.708,
-          "last_price": 117.28,
+          "last_price": 116.36,
           "entry_date": "2026-11-26",
-          "market_val": 1172.8,
+          "market_val": 1163.6,
           "weight_pct": 1.17
         },
         "111015": {
@@ -13518,10 +13518,10 @@
           "rating": "A+",
           "qty": 10,
           "avg_cost": 113.436,
-          "last_price": 113.76,
+          "last_price": 112.06,
           "entry_date": "2026-11-26",
-          "market_val": 1137.6,
-          "weight_pct": 1.13
+          "market_val": 1120.6,
+          "weight_pct": 1.12
         },
         "123216": {
           "ticker": "123216",
@@ -13529,10 +13529,10 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 106.553,
-          "last_price": 105.8,
+          "last_price": 103.2,
           "entry_date": "2026-11-26",
-          "market_val": 1058.0,
-          "weight_pct": 1.05
+          "market_val": 1032.0,
+          "weight_pct": 1.03
         },
         "118042": {
           "ticker": "118042",
@@ -13540,9 +13540,9 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 115.186,
-          "last_price": 115.8,
+          "last_price": 114.55,
           "entry_date": "2026-11-26",
-          "market_val": 1158.0,
+          "market_val": 1145.5,
           "weight_pct": 1.15
         },
         "123262": {
@@ -13551,9 +13551,9 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 117.556,
-          "last_price": 121.0,
+          "last_price": 119.94,
           "entry_date": "2026-11-26",
-          "market_val": 1210.0,
+          "market_val": 1199.4,
           "weight_pct": 1.2
         },
         "110085": {
@@ -13565,7 +13565,7 @@
           "last_price": 95.91,
           "entry_date": "2026-11-26",
           "market_val": 959.1,
-          "weight_pct": 0.95
+          "weight_pct": 0.96
         },
         "127103": {
           "ticker": "127103",
@@ -13573,10 +13573,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 108.844,
-          "last_price": 91.09,
+          "last_price": 89.87,
           "entry_date": "2026-11-26",
-          "market_val": 910.9,
-          "weight_pct": 0.91
+          "market_val": 898.7,
+          "weight_pct": 0.9
         },
         "113700": {
           "ticker": "113700",
@@ -13584,10 +13584,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 113.36,
-          "last_price": 114.52,
+          "last_price": 113.03,
           "entry_date": "2026-11-26",
-          "market_val": 1145.2,
-          "weight_pct": 1.14
+          "market_val": 1130.3,
+          "weight_pct": 1.13
         },
         "113679": {
           "ticker": "113679",
@@ -13595,10 +13595,10 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 116.36,
-          "last_price": 123.38,
+          "last_price": 121.44,
           "entry_date": "2026-11-26",
-          "market_val": 1233.8,
-          "weight_pct": 1.23
+          "market_val": 1214.4,
+          "weight_pct": 1.22
         },
         "118010": {
           "ticker": "118010",
@@ -13606,10 +13606,10 @@
           "rating": "A+",
           "qty": 10,
           "avg_cost": 115.057,
-          "last_price": 118.1,
+          "last_price": 116.01,
           "entry_date": "2026-11-26",
-          "market_val": 1181.0,
-          "weight_pct": 1.18
+          "market_val": 1160.1,
+          "weight_pct": 1.16
         },
         "113648": {
           "ticker": "113648",
@@ -13617,10 +13617,10 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 104.652,
-          "last_price": 107.94,
+          "last_price": 106.25,
           "entry_date": "2026-11-26",
-          "market_val": 1079.4,
-          "weight_pct": 1.07
+          "market_val": 1062.5,
+          "weight_pct": 1.06
         },
         "118068": {
           "ticker": "118068",
@@ -13628,10 +13628,10 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 112.656,
-          "last_price": 116.42,
+          "last_price": 114.46,
           "entry_date": "2026-11-26",
-          "market_val": 1164.2,
-          "weight_pct": 1.16
+          "market_val": 1144.6,
+          "weight_pct": 1.15
         },
         "118034": {
           "ticker": "118034",
@@ -13639,10 +13639,10 @@
           "rating": "AA+",
           "qty": 10,
           "avg_cost": 104.914,
-          "last_price": 99.2,
+          "last_price": 99.45,
           "entry_date": "2026-11-26",
-          "market_val": 992.0,
-          "weight_pct": 0.99
+          "market_val": 994.5,
+          "weight_pct": 1.0
         },
         "118039": {
           "ticker": "118039",
@@ -13650,9 +13650,9 @@
           "rating": "A",
           "qty": 10,
           "avg_cost": 114.197,
-          "last_price": 114.85,
+          "last_price": 113.85,
           "entry_date": "2026-11-26",
-          "market_val": 1148.5,
+          "market_val": 1138.5,
           "weight_pct": 1.14
         },
         "127098": {
@@ -13661,9 +13661,9 @@
           "rating": "A+",
           "qty": 10,
           "avg_cost": 111.814,
-          "last_price": 110.85,
+          "last_price": 109.83,
           "entry_date": "2026-11-26",
-          "market_val": 1108.5,
+          "market_val": 1098.3,
           "weight_pct": 1.1
         },
         "123172": {
@@ -13672,10 +13672,10 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 115.558,
-          "last_price": 121.49,
+          "last_price": 120.24,
           "entry_date": "2026-11-26",
-          "market_val": 1214.9,
-          "weight_pct": 1.21
+          "market_val": 1202.4,
+          "weight_pct": 1.2
         },
         "123288": {
           "ticker": "123288",
@@ -13683,10 +13683,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 118.642,
-          "last_price": 122.8,
+          "last_price": 120.75,
           "entry_date": "2026-11-26",
-          "market_val": 1228.0,
-          "weight_pct": 1.22
+          "market_val": 1207.5,
+          "weight_pct": 1.21
         },
         "123144": {
           "ticker": "123144",
@@ -13694,10 +13694,10 @@
           "rating": "A",
           "qty": 10,
           "avg_cost": 108.638,
-          "last_price": 110.47,
+          "last_price": 107.7,
           "entry_date": "2026-11-26",
-          "market_val": 1104.7,
-          "weight_pct": 1.1
+          "market_val": 1077.0,
+          "weight_pct": 1.08
         },
         "113692": {
           "ticker": "113692",
@@ -13705,9 +13705,9 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 118.259,
-          "last_price": 121.63,
+          "last_price": 120.26,
           "entry_date": "2026-11-26",
-          "market_val": 1216.3,
+          "market_val": 1202.6,
           "weight_pct": 1.21
         },
         "118024": {
@@ -13716,9 +13716,9 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 114.477,
-          "last_price": 115.62,
+          "last_price": 114.48,
           "entry_date": "2026-11-26",
-          "market_val": 1156.2,
+          "market_val": 1144.8,
           "weight_pct": 1.15
         },
         "127112": {
@@ -13727,9 +13727,9 @@
           "rating": "AA+",
           "qty": 10,
           "avg_cost": 120.74,
-          "last_price": 126.5,
+          "last_price": 125.91,
           "entry_date": "2026-11-26",
-          "market_val": 1265.0,
+          "market_val": 1259.1,
           "weight_pct": 1.26
         },
         "118073": {
@@ -13738,10 +13738,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 120.41,
-          "last_price": 125.21,
+          "last_price": 123.41,
           "entry_date": "2026-11-26",
-          "market_val": 1252.1,
-          "weight_pct": 1.25
+          "market_val": 1234.1,
+          "weight_pct": 1.24
         },
         "110093": {
           "ticker": "110093",
@@ -13749,10 +13749,10 @@
           "rating": "AAA",
           "qty": 10,
           "avg_cost": 106.986,
-          "last_price": 108.48,
+          "last_price": 108.92,
           "entry_date": "2026-11-26",
-          "market_val": 1084.8,
-          "weight_pct": 1.08
+          "market_val": 1089.2,
+          "weight_pct": 1.09
         },
         "113694": {
           "ticker": "113694",
@@ -13760,10 +13760,10 @@
           "rating": "A+",
           "qty": 10,
           "avg_cost": 117.849,
-          "last_price": 118.47,
+          "last_price": 117.08,
           "entry_date": "2026-11-26",
-          "market_val": 1184.7,
-          "weight_pct": 1.18
+          "market_val": 1170.8,
+          "weight_pct": 1.17
         },
         "113693": {
           "ticker": "113693",
@@ -13771,10 +13771,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 110.159,
-          "last_price": 114.08,
+          "last_price": 110.8,
           "entry_date": "2026-11-26",
-          "market_val": 1140.8,
-          "weight_pct": 1.14
+          "market_val": 1108.0,
+          "weight_pct": 1.11
         },
         "127049": {
           "ticker": "127049",
@@ -13782,10 +13782,10 @@
           "rating": "AAA",
           "qty": 10,
           "avg_cost": 103.117,
-          "last_price": 100.93,
+          "last_price": 100.46,
           "entry_date": "2026-11-26",
-          "market_val": 1009.3,
-          "weight_pct": 1.0
+          "market_val": 1004.6,
+          "weight_pct": 1.01
         },
         "118015": {
           "ticker": "118015",
@@ -13793,9 +13793,9 @@
           "rating": "A+",
           "qty": 10,
           "avg_cost": 117.679,
-          "last_price": 119.5,
+          "last_price": 118.27,
           "entry_date": "2026-11-26",
-          "market_val": 1195.0,
+          "market_val": 1182.7,
           "weight_pct": 1.19
         },
         "111018": {
@@ -13804,10 +13804,10 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 116.558,
-          "last_price": 116.57,
+          "last_price": 114.83,
           "entry_date": "2026-11-26",
-          "market_val": 1165.7,
-          "weight_pct": 1.16
+          "market_val": 1148.3,
+          "weight_pct": 1.15
         },
         "123252": {
           "ticker": "123252",
@@ -13815,9 +13815,9 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 115.9,
-          "last_price": 116.9,
+          "last_price": 115.81,
           "entry_date": "2026-11-26",
-          "market_val": 1169.0,
+          "market_val": 1158.1,
           "weight_pct": 1.16
         },
         "127068": {
@@ -13826,9 +13826,9 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 103.541,
-          "last_price": 101.1,
+          "last_price": 100.61,
           "entry_date": "2026-11-26",
-          "market_val": 1011.0,
+          "market_val": 1006.1,
           "weight_pct": 1.01
         },
         "110087": {
@@ -13837,9 +13837,9 @@
           "rating": "AA+",
           "qty": 10,
           "avg_cost": 108.236,
-          "last_price": 106.7,
+          "last_price": 105.47,
           "entry_date": "2026-11-26",
-          "market_val": 1067.0,
+          "market_val": 1054.7,
           "weight_pct": 1.06
         },
         "111009": {
@@ -13848,10 +13848,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 108.543,
-          "last_price": 108.39,
+          "last_price": 108.49,
           "entry_date": "2026-11-26",
-          "market_val": 1083.9,
-          "weight_pct": 1.08
+          "market_val": 1084.9,
+          "weight_pct": 1.09
         },
         "118022": {
           "ticker": "118022",
@@ -13859,10 +13859,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 109.359,
-          "last_price": 108.93,
+          "last_price": 108.38,
           "entry_date": "2026-11-26",
-          "market_val": 1089.3,
-          "weight_pct": 1.08
+          "market_val": 1083.8,
+          "weight_pct": 1.09
         },
         "123155": {
           "ticker": "123155",
@@ -13870,9 +13870,9 @@
           "rating": "A+",
           "qty": 10,
           "avg_cost": 115.958,
-          "last_price": 116.7,
+          "last_price": 115.34,
           "entry_date": "2026-11-26",
-          "market_val": 1167.0,
+          "market_val": 1153.4,
           "weight_pct": 1.16
         },
         "127044": {
@@ -13881,9 +13881,9 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 110.713,
-          "last_price": 110.6,
+          "last_price": 110.23,
           "entry_date": "2026-11-26",
-          "market_val": 1106.0,
+          "market_val": 1102.3,
           "weight_pct": 1.1
         },
         "113575": {
@@ -13895,7 +13895,7 @@
           "last_price": 81.44,
           "entry_date": "2026-12-03",
           "market_val": 1628.8,
-          "weight_pct": 1.62
+          "weight_pct": 1.63
         },
         "113633": {
           "ticker": "113633",
@@ -13903,9 +13903,9 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 110.105,
-          "last_price": 109.1,
+          "last_price": 108.82,
           "entry_date": "2026-12-03",
-          "market_val": 1091.0,
+          "market_val": 1088.2,
           "weight_pct": 1.09
         },
         "127114": {
@@ -13914,9 +13914,9 @@
           "rating": "AA+",
           "qty": 10,
           "avg_cost": 120.66,
-          "last_price": 116.5,
+          "last_price": 115.37,
           "entry_date": "2026-12-03",
-          "market_val": 1165.0,
+          "market_val": 1153.7,
           "weight_pct": 1.16
         },
         "113059": {
@@ -13925,9 +13925,9 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 110.354,
-          "last_price": 107.44,
+          "last_price": 106.64,
           "entry_date": "2026-12-03",
-          "market_val": 1074.4,
+          "market_val": 1066.4,
           "weight_pct": 1.07
         },
         "123265": {
@@ -13936,10 +13936,10 @@
           "rating": "A+",
           "qty": 10,
           "avg_cost": 124.584,
-          "last_price": 122.38,
+          "last_price": 121.18,
           "entry_date": "2026-12-03",
-          "market_val": 1223.8,
-          "weight_pct": 1.22
+          "market_val": 1211.8,
+          "weight_pct": 1.21
         },
         "113048": {
           "ticker": "113048",
@@ -13947,10 +13947,10 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 109.967,
-          "last_price": 108.23,
+          "last_price": 108.54,
           "entry_date": "2026-12-03",
-          "market_val": 1082.3,
-          "weight_pct": 1.08
+          "market_val": 1085.4,
+          "weight_pct": 1.09
         },
         "118067": {
           "ticker": "118067",
@@ -13958,9 +13958,9 @@
           "rating": "A+",
           "qty": 10,
           "avg_cost": 125.308,
-          "last_price": 123.81,
+          "last_price": 122.74,
           "entry_date": "2026-12-03",
-          "market_val": 1238.1,
+          "market_val": 1227.4,
           "weight_pct": 1.23
         },
         "123157": {
@@ -13969,10 +13969,10 @@
           "rating": "A-",
           "qty": 10,
           "avg_cost": 120.91,
-          "last_price": 112.5,
+          "last_price": 110.84,
           "entry_date": "2026-12-10",
-          "market_val": 1125.0,
-          "weight_pct": 1.12
+          "market_val": 1108.4,
+          "weight_pct": 1.11
         },
         "123171": {
           "ticker": "123171",
@@ -13980,10 +13980,10 @@
           "rating": "A-",
           "qty": 10,
           "avg_cost": 117.654,
-          "last_price": 116.2,
+          "last_price": 115.1,
           "entry_date": "2026-12-10",
-          "market_val": 1162.0,
-          "weight_pct": 1.16
+          "market_val": 1151.0,
+          "weight_pct": 1.15
         },
         "123215": {
           "ticker": "123215",
@@ -13991,10 +13991,10 @@
           "rating": "A+",
           "qty": 10,
           "avg_cost": 117.74,
-          "last_price": 116.45,
+          "last_price": 114.58,
           "entry_date": "2026-12-10",
-          "market_val": 1164.5,
-          "weight_pct": 1.16
+          "market_val": 1145.8,
+          "weight_pct": 1.15
         },
         "123281": {
           "ticker": "123281",
@@ -14002,10 +14002,10 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 127.363,
-          "last_price": 128.27,
+          "last_price": 126.52,
           "entry_date": "2026-12-10",
-          "market_val": 1282.7,
-          "weight_pct": 1.28
+          "market_val": 1265.2,
+          "weight_pct": 1.27
         },
         "113671": {
           "ticker": "113671",
@@ -14013,9 +14013,9 @@
           "rating": "AA",
           "qty": 10,
           "avg_cost": 113.956,
-          "last_price": 112.98,
+          "last_price": 111.53,
           "entry_date": "2026-12-10",
-          "market_val": 1129.8,
+          "market_val": 1115.3,
           "weight_pct": 1.12
         },
         "111020": {
@@ -14024,10 +14024,10 @@
           "rating": "AA-",
           "qty": 10,
           "avg_cost": 122.44,
-          "last_price": 121.76,
+          "last_price": 119.67,
           "entry_date": "2026-12-10",
-          "market_val": 1217.6,
-          "weight_pct": 1.21
+          "market_val": 1196.7,
+          "weight_pct": 1.2
         },
         "118072": {
           "ticker": "118072",
@@ -14035,9 +14035,9 @@
           "rating": "A+",
           "qty": 10,
           "avg_cost": 130.366,
-          "last_price": 128.44,
+          "last_price": 127.49,
           "entry_date": "2026-12-10",
-          "market_val": 1284.4,
+          "market_val": 1274.9,
           "weight_pct": 1.28
         }
       },
