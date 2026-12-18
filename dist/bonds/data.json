@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18 23:00:30 CST",
+  "updated_at": "2026-12-19 00:28:49 CST",
   "date": "2026-12-18",
   "session": {
     "market_date": "2026-12-18",
-    "today_cst": "2026-12-18",
-    "updated_at": "2026-12-18 23:00:30 CST",
+    "today_cst": "2026-12-19",
+    "updated_at": "2026-12-19 00:28:49 CST",
     "phase": "EOD_CONFIRMED",
     "trade_dates_tail": [
       "2026-12-14",
@@ -121426,8 +121426,8 @@
     "data_status": "OK",
     "session": {
       "market_date": "2026-12-18",
-      "today_cst": "2026-12-18",
-      "updated_at": "2026-12-18 23:00:30 CST",
+      "today_cst": "2026-12-19",
+      "updated_at": "2026-12-19 00:28:49 CST",
       "phase": "EOD_CONFIRMED",
       "trade_dates_tail": [
         "2026-12-14",
@@ -149958,7 +149958,7 @@
       "bond_price": 114.73,
       "open_price": 114.748,
       "volume": 831222.0,
-      "rem_scale": 3.4,
+      "rem_scale": null,
       "model_price": 109.18,
       "undervaluation": -4.84,
       "pure_debt_val": 107.2,
