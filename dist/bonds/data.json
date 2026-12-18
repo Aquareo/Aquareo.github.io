@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18 22:05:17 CST",
+  "updated_at": "2026-12-18 23:00:30 CST",
   "date": "2026-12-18",
   "session": {
     "market_date": "2026-12-18",
     "today_cst": "2026-12-18",
-    "updated_at": "2026-12-18 22:05:17 CST",
+    "updated_at": "2026-12-18 23:00:30 CST",
     "phase": "EOD_CONFIRMED",
     "trade_dates_tail": [
       "2026-12-14",
@@ -121427,7 +121427,7 @@
     "session": {
       "market_date": "2026-12-18",
       "today_cst": "2026-12-18",
-      "updated_at": "2026-12-18 22:05:17 CST",
+      "updated_at": "2026-12-18 23:00:30 CST",
       "phase": "EOD_CONFIRMED",
       "trade_dates_tail": [
         "2026-12-14",
@@ -137894,7 +137894,7 @@
     "portfolio": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 0.9867,
+      "nav_net": 0.992,
       "last_rebal_date": "2026-12-16",
       "holdings": [
         {
@@ -138562,7 +138562,7 @@
         },
         {
           "date": "2026-12-18",
-          "nav_net": 0.9867,
+          "nav_net": 0.992,
           "holdings_count": 61,
           "delisted_exits": 0,
           "rebalanced": 0
@@ -138574,7 +138574,7 @@
       "all": {
         "rebalance_freq_days": 5,
         "one_way_cost": 0.001,
-        "nav_net": 0.9867,
+        "nav_net": 0.992,
         "last_rebal_date": "2026-12-16",
         "holdings": [
           {
@@ -139242,7 +139242,7 @@
           },
           {
             "date": "2026-12-18",
-            "nav_net": 0.9867,
+            "nav_net": 0.992,
             "holdings_count": 61,
             "delisted_exits": 0,
             "rebalanced": 0
@@ -139253,7 +139253,7 @@
       "aa_minus": {
         "rebalance_freq_days": 5,
         "one_way_cost": 0.001,
-        "nav_net": 0.9839,
+        "nav_net": 0.9906,
         "last_rebal_date": "2026-12-18",
         "holdings": [
           {
@@ -139777,10 +139777,10 @@
           },
           {
             "date": "2026-12-18",
-            "nav_net": 0.9839,
+            "nav_net": 0.9906,
             "holdings_count": 45,
             "delisted_exits": 0,
-            "rebalanced": 1
+            "rebalanced": 0
           }
         ],
         "frozen_since": "2026-11-26"
@@ -139788,7 +139788,7 @@
       "aa": {
         "rebalance_freq_days": 5,
         "one_way_cost": 0.001,
-        "nav_net": 0.9836,
+        "nav_net": 0.9901,
         "last_rebal_date": "2026-12-18",
         "holdings": [
           {
@@ -140150,10 +140150,10 @@
           },
           {
             "date": "2026-12-18",
-            "nav_net": 0.9836,
+            "nav_net": 0.9901,
             "holdings_count": 27,
             "delisted_exits": 0,
-            "rebalanced": 1
+            "rebalanced": 0
           }
         ],
         "frozen_since": "2026-11-26"
@@ -140161,7 +140161,7 @@
       "aa_plus": {
         "rebalance_freq_days": 5,
         "one_way_cost": 0.001,
-        "nav_net": 0.9746,
+        "nav_net": 0.9834,
         "last_rebal_date": "2026-12-18",
         "holdings": [
           {
@@ -140379,10 +140379,10 @@
           },
           {
             "date": "2026-12-18",
-            "nav_net": 0.9746,
+            "nav_net": 0.9834,
             "holdings_count": 11,
             "delisted_exits": 0,
-            "rebalanced": 1
+            "rebalanced": 0
           }
         ],
         "frozen_since": "2026-11-26"
@@ -140390,7 +140390,7 @@
       "aaa": {
         "rebalance_freq_days": 5,
         "one_way_cost": 0.001,
-        "nav_net": 0.9865,
+        "nav_net": 0.9907,
         "last_rebal_date": "2026-12-18",
         "holdings": [
           {
@@ -140554,10 +140554,10 @@
           },
           {
             "date": "2026-12-18",
-            "nav_net": 0.9865,
+            "nav_net": 0.9907,
             "holdings_count": 5,
             "delisted_exits": 0,
-            "rebalanced": 1
+            "rebalanced": 0
           }
         ],
         "frozen_since": "2026-11-26"
@@ -146507,37 +146507,6 @@
       "dl_rank": 163
     },
     {
-      "ticker": "123133",
-      "name": "佩蒂转债",
-      "rating": "AA-",
-      "stock_code": "300673",
-      "stock_name": "佩蒂股份",
-      "stock_price": 10.42,
-      "conv_price": 15.0,
-      "bond_price": 115.5,
-      "open_price": 115.8,
-      "volume": 230700.0,
-      "rem_scale": 7.2,
-      "model_price": 120.67,
-      "undervaluation": 4.48,
-      "pure_debt_val": 105.1,
-      "double_low": 181.75,
-      "conv_val": 69.47,
-      "premium_rate": 66.25,
-      "sigma": 39.8,
-      "amt_wan": 2666.8,
-      "is_st": 0,
-      "has_spec_rat": 0,
-      "is_low_liq": 0,
-      "is_risk_excluded": 0,
-      "region_name": "下修博弈区",
-      "region_code": "R4",
-      "region_desc": "低于 70% 回售线，博弈下修",
-      "maturity_years": 1.09,
-      "lsm_rank": 138,
-      "dl_rank": 143
-    },
-    {
       "ticker": "127056",
       "name": "中特转债",
       "rating": "AAA",
@@ -146565,7 +146534,7 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 1.32,
-      "lsm_rank": 139,
+      "lsm_rank": 138,
       "dl_rank": 23
     },
     {
@@ -146596,7 +146565,7 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 4.61,
-      "lsm_rank": 140,
+      "lsm_rank": 139,
       "dl_rank": 141
     },
     {
@@ -146627,7 +146596,7 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 0.68,
-      "lsm_rank": 141,
+      "lsm_rank": 140,
       "dl_rank": 98
     },
     {
@@ -146658,7 +146627,7 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 2.26,
-      "lsm_rank": 142,
+      "lsm_rank": 141,
       "dl_rank": 96
     },
     {
@@ -146689,7 +146658,7 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 5.27,
-      "lsm_rank": 143,
+      "lsm_rank": 142,
       "dl_rank": 156
     },
     {
@@ -146720,7 +146689,7 @@
       "region_code": "R2",
       "region_desc": "正股高于转股价，股性凸显",
       "maturity_years": 1.82,
-      "lsm_rank": 144,
+      "lsm_rank": 143,
       "dl_rank": 36
     },
     {
@@ -146751,7 +146720,7 @@
       "region_code": "R4",
       "region_desc": "低于 70% 回售线，博弈下修",
       "maturity_years": 1.61,
-      "lsm_rank": 145,
+      "lsm_rank": 144,
       "dl_rank": 187
     },
     {
@@ -146782,7 +146751,7 @@
       "region_code": "R3",
       "region_desc": "兼顾纯债底与转股期权",
       "maturity_years": 1.68,
-      "lsm_rank": 146,
+      "lsm_rank": 145,
       "dl_rank": 66
     },
     {
@@ -146813,8 +146782,39 @@
       "region_code": "R2",
       "region_desc": "正股高于转股价，股性凸显",
       "maturity_years": 1.35,
-      "lsm_rank": 147,
+      "lsm_rank": 146,
       "dl_rank": 45
+    },
+    {
+      "ticker": "123133",
+      "name": "佩蒂转债",
+      "rating": "AA-",
+      "stock_code": "300673",
+      "stock_name": "佩蒂股份",
+      "stock_price": 10.42,
+      "conv_price": 15.0,
+      "bond_price": 115.5,
+      "open_price": 115.8,
+      "volume": 230700.0,
+      "rem_scale": 7.2,
+      "model_price": 119.71,
+      "undervaluation": 3.65,
+      "pure_debt_val": 105.1,
+      "double_low": 181.75,
+      "conv_val": 69.47,
+      "premium_rate": 66.25,
+      "sigma": 37.6,
+      "amt_wan": 2666.8,
+      "is_st": 0,
+      "has_spec_rat": 0,
+      "is_low_liq": 0,
+      "is_risk_excluded": 0,
+      "region_name": "下修博弈区",
+      "region_code": "R4",
+      "region_desc": "低于 70% 回售线，博弈下修",
+      "maturity_years": 1.09,
+      "lsm_rank": 147,
+      "dl_rank": 143
     },
     {
       "ticker": "123192",
