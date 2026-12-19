@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-18T21:51:37.711014+08:00",
+  "checkedAt": "2026-12-19T13:10:29.976284+08:00",
   "sources": [
     {
       "id": "csrc",
       "name": "证监会",
       "status": "ok",
       "matched": 7,
-      "dated": 6,
-      "checkedAt": "2026-12-18T21:51:37.711014+08:00"
+      "dated": 5,
+      "checkedAt": "2026-12-19T13:10:29.976284+08:00"
     },
     {
       "id": "sse",
@@ -16,7 +16,7 @@
       "status": "ok",
       "matched": 1,
       "dated": 1,
-      "checkedAt": "2026-12-18T21:51:37.711014+08:00"
+      "checkedAt": "2026-12-19T13:10:29.976284+08:00"
     },
     {
       "id": "mof",
@@ -24,7 +24,7 @@
       "status": "no_matches",
       "matched": 0,
       "dated": 0,
-      "checkedAt": "2026-12-18T21:51:37.711014+08:00"
+      "checkedAt": "2026-12-19T13:10:29.976284+08:00"
     },
     {
       "id": "pbc",
@@ -32,7 +32,7 @@
       "status": "ok",
       "matched": 10,
       "dated": 4,
-      "checkedAt": "2026-12-18T21:51:37.711014+08:00"
+      "checkedAt": "2026-12-19T13:10:29.976284+08:00"
     },
     {
       "id": "gov",
@@ -40,7 +40,7 @@
       "status": "ok",
       "matched": 3,
       "dated": 0,
-      "checkedAt": "2026-12-18T21:51:37.711014+08:00"
+      "checkedAt": "2026-12-19T13:10:29.976284+08:00"
     }
   ],
   "items": [
@@ -270,16 +270,6 @@
       "date": "2026-10-20",
       "source": "人民银行",
       "category": "货币政策",
-      "stage": "unreviewed",
-      "direction": "unknown",
-      "detectedAt": "2026-12-03T00:47:10.636357+08:00"
-    },
-    {
-      "title": "统筹发展和安全 坚持开放与合作 奋力谱写资本市场“十五五”高质量发展新篇章——吴清主席在2026金融街论坛年会上的主题演讲",
-      "url": "https://www.csrc.gov.cn/csrc/c106311/c7665578/content.shtml",
-      "date": "2026-10-19",
-      "source": "证监会",
-      "category": "资本市场",
       "stage": "unreviewed",
       "direction": "unknown",
       "detectedAt": "2026-12-03T00:47:10.636357+08:00"
