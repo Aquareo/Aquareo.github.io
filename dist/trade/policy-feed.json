@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-19T21:14:57.169534+08:00",
+  "checkedAt": "2026-12-20T12:58:19.062283+08:00",
   "sources": [
     {
       "id": "csrc",
@@ -8,15 +8,15 @@
       "status": "ok",
       "matched": 7,
       "dated": 5,
-      "checkedAt": "2026-12-19T21:14:57.169534+08:00"
+      "checkedAt": "2026-12-20T12:58:19.062283+08:00"
     },
     {
       "id": "sse",
       "name": "上交所",
       "status": "ok",
       "matched": 1,
-      "dated": 0,
-      "checkedAt": "2026-12-19T21:14:57.169534+08:00"
+      "dated": 1,
+      "checkedAt": "2026-12-20T12:58:19.062283+08:00"
     },
     {
       "id": "mof",
@@ -24,15 +24,15 @@
       "status": "no_matches",
       "matched": 0,
       "dated": 0,
-      "checkedAt": "2026-12-19T21:14:57.169534+08:00"
+      "checkedAt": "2026-12-20T12:58:19.062283+08:00"
     },
     {
       "id": "pbc",
       "name": "人民银行",
       "status": "ok",
       "matched": 10,
-      "dated": 4,
-      "checkedAt": "2026-12-19T21:14:57.169534+08:00"
+      "dated": 3,
+      "checkedAt": "2026-12-20T12:58:19.062283+08:00"
     },
     {
       "id": "gov",
@@ -40,7 +40,7 @@
       "status": "ok",
       "matched": 3,
       "dated": 0,
-      "checkedAt": "2026-12-19T21:14:57.169534+08:00"
+      "checkedAt": "2026-12-20T12:58:19.062283+08:00"
     }
   ],
   "items": [
@@ -260,16 +260,6 @@
       "date": "2026-11-04",
       "source": "人民银行",
       "category": "资本市场",
-      "stage": "unreviewed",
-      "direction": "unknown",
-      "detectedAt": "2026-12-03T00:47:10.636357+08:00"
-    },
-    {
-      "title": "2026年10月20日全国银行间同业拆借中心受权公布贷款市场报价利率（LPR）公告",
-      "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125440/3876551/2026102008303870640/index.html",
-      "date": "2026-10-20",
-      "source": "人民银行",
-      "category": "货币政策",
       "stage": "unreviewed",
       "direction": "unknown",
       "detectedAt": "2026-12-03T00:47:10.636357+08:00"
