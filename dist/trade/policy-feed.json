@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-20T12:58:19.062283+08:00",
+  "checkedAt": "2026-12-20T21:18:04.283618+08:00",
   "sources": [
     {
       "id": "csrc",
@@ -8,15 +8,14 @@
       "status": "ok",
       "matched": 7,
       "dated": 5,
-      "checkedAt": "2026-12-20T12:58:19.062283+08:00"
+      "checkedAt": "2026-12-20T21:18:04.283618+08:00"
     },
     {
       "id": "sse",
       "name": "上交所",
-      "status": "ok",
-      "matched": 1,
-      "dated": 1,
-      "checkedAt": "2026-12-20T12:58:19.062283+08:00"
+      "status": "error",
+      "message": "403 Client Error: Forbidden for url: https://www.sse.com.cn/home/webupdate/",
+      "checkedAt": "2026-12-20T21:18:04.283618+08:00"
     },
     {
       "id": "mof",
@@ -24,7 +23,7 @@
       "status": "no_matches",
       "matched": 0,
       "dated": 0,
-      "checkedAt": "2026-12-20T12:58:19.062283+08:00"
+      "checkedAt": "2026-12-20T21:18:04.283618+08:00"
     },
     {
       "id": "pbc",
@@ -32,7 +31,7 @@
       "status": "ok",
       "matched": 10,
       "dated": 3,
-      "checkedAt": "2026-12-20T12:58:19.062283+08:00"
+      "checkedAt": "2026-12-20T21:18:04.283618+08:00"
     },
     {
       "id": "gov",
@@ -40,7 +39,7 @@
       "status": "ok",
       "matched": 3,
       "dated": 0,
-      "checkedAt": "2026-12-20T12:58:19.062283+08:00"
+      "checkedAt": "2026-12-20T21:18:04.283618+08:00"
     }
   ],
   "items": [
