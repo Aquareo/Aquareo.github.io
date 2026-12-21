@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-20T21:18:04.283618+08:00",
+  "checkedAt": "2026-12-21T13:39:00.729763+08:00",
   "sources": [
     {
       "id": "csrc",
@@ -8,14 +8,15 @@
       "status": "ok",
       "matched": 7,
       "dated": 5,
-      "checkedAt": "2026-12-20T21:18:04.283618+08:00"
+      "checkedAt": "2026-12-21T13:39:00.729763+08:00"
     },
     {
       "id": "sse",
       "name": "上交所",
-      "status": "error",
-      "message": "403 Client Error: Forbidden for url: https://www.sse.com.cn/home/webupdate/",
-      "checkedAt": "2026-12-20T21:18:04.283618+08:00"
+      "status": "ok",
+      "matched": 1,
+      "dated": 1,
+      "checkedAt": "2026-12-21T13:39:00.729763+08:00"
     },
     {
       "id": "mof",
@@ -23,15 +24,15 @@
       "status": "no_matches",
       "matched": 0,
       "dated": 0,
-      "checkedAt": "2026-12-20T21:18:04.283618+08:00"
+      "checkedAt": "2026-12-21T13:39:00.729763+08:00"
     },
     {
       "id": "pbc",
       "name": "人民银行",
       "status": "ok",
       "matched": 10,
-      "dated": 3,
-      "checkedAt": "2026-12-20T21:18:04.283618+08:00"
+      "dated": 4,
+      "checkedAt": "2026-12-21T13:39:00.729763+08:00"
     },
     {
       "id": "gov",
@@ -39,10 +40,20 @@
       "status": "ok",
       "matched": 3,
       "dated": 0,
-      "checkedAt": "2026-12-20T21:18:04.283618+08:00"
+      "checkedAt": "2026-12-21T13:39:00.729763+08:00"
     }
   ],
   "items": [
+    {
+      "title": "2026年12月21日全国银行间同业拆借中心受权公布贷款市场报价利率（LPR）公告",
+      "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125440/3876551/2026122108221324472/index.html",
+      "date": "2026-12-21",
+      "source": "人民银行",
+      "category": "货币政策",
+      "stage": "unreviewed",
+      "direction": "unknown",
+      "detectedAt": "2026-12-21T13:39:00.729763+08:00"
+    },
     {
       "title": "中国证监会贯彻中央经济工作会议精神 召开专家企业家座谈会",
       "url": "https://www.csrc.gov.cn/csrc/c100028/c7678684/content.shtml",
