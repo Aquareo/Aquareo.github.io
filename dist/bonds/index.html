@@ -217,120 +217,17 @@
       .temp-metrics { gap: 10px 14px; }
       .global-filters { width: 100%; justify-content: flex-start; }
     }
-    .status-banner { padding: 10px 14px; gap: 8px 16px; }
-    .status-details { font-size: 12px; color: var(--muted); }
-    .status-details summary { cursor: pointer; color: var(--blue); text-align: right; }
+    /* Styles only for newly introduced controls and narrow-screen overflow. */
+    .status-details summary { cursor: pointer; color: var(--blue); }
     .status-details[open] { width: 100%; }
-    .status-details[open] summary { text-align: left; margin-bottom: 5px; }
-    #sessionBannerRight { line-height: 1.7; overflow-wrap: anywhere; }
-    .status-chip a { color: var(--muted); }
-    .kpi-card { min-width: 0; }
-    .grid-overview > .card, .grid-2 > .card { min-width: 0; }
-    #view-overview .grid-overview { align-items: start; }
-    #ovMiniBody td:first-child { min-width: 130px; }
-    #view-overview .legend { gap: 5px 8px; margin-bottom: 7px; }
-    .card-title { line-height: 1.45; }
-    .card-sub { display: block; margin-top: 2px; }
-    .chart-tip { max-width: calc(100% - 12px); }
-    @media (max-width: 600px) {
-      .kpi-grid { gap: 8px; }
-      .kpi-card { padding: 10px 11px; }
-      .kpi-val { font-size: 20px; }
-      .card-head, .card-body { padding: 10px 12px; }
-      .time-bar, .toolbar, .param-strip { padding: 8px 12px; }
-      .inp { min-width: 0; width: 100%; }
-      .chart-tip { right: 6px; }
-      .status-details[open] { width: 100%; }
-      .tabs { max-width: 100%; }
-      .tab-btn { padding: 10px 9px; }
-    }
-
-    /* GitHub-inspired surface, typography and interactive states. */
-    .header-inner, .shell { max-width: 1280px; }
-    .header-inner { padding-top: 18px; }
-    .header-top { margin-bottom: 12px; }
-    .brand-title { font-size: 21px; line-height: 1.35; letter-spacing: -.35px; font-weight: 650; }
-    .brand-block { gap: 12px; }
-    .status-chip { background: var(--surface); border-color: var(--border); padding: 3px 9px; border-radius: 6px; }
+    #sessionBannerRight { font-size: 11px; line-height: 1.7; overflow-wrap: anywhere; }
     .status-chip a { color: var(--blue); }
-    .tabs { gap: 4px; }
-    .tab-btn { position: relative; padding: 10px 14px 11px; border-radius: 6px 6px 0 0; }
-    .tab-btn:hover { background: var(--subtle); }
-    .tab-btn.active { color: var(--ink); font-weight: 650; border-bottom-color: #fd8c73; }
-    .tab-num { font-weight: 500; }
-    .shell { padding-top: 20px; }
-    .card, .kpi-card, .temp-card, .status-banner, .sub-tabs {
-      border: 1px solid var(--border); border-radius: 8px;
-      box-shadow: 0 1px 0 rgba(31,35,40,.035);
-    }
-    .status-banner { background: var(--surface); padding: 9px 14px; margin-bottom: 16px; }
-    .kpi-grid, .grid-2, .grid-overview { gap: 16px; margin-bottom: 16px; }
-    .kpi-card { display: flex; flex-direction: column; padding: 14px 16px 13px; }
-    .kpi-label { font-size: 12px; font-weight: 500; margin-bottom: 6px; }
-    .kpi-val { font-size: 25px; letter-spacing: -.55px; font-weight: 650; }
-    .kpi-sub { margin-top: 6px; font-size: 11.5px; }
-    .temp-card { margin-bottom: 16px; padding: 12px 16px; }
-    .temp-metrics { gap: 10px 20px; }
-    .card { margin-bottom: 16px; }
-    .card-head { padding: 13px 16px; background: var(--bg); gap: 8px 14px; }
-    .card-title { font-size: 15px; font-weight: 650; letter-spacing: -.12px; }
-    .card-sub, .note-box { line-height: 1.6; }
-    .card-body { padding: 15px 16px; }
-    #view-overview .grid-overview { align-items: stretch; }
-    .grid-overview { grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr); }
-    .time-bar, .toolbar, .param-strip { background: var(--surface); }
-    .time-bar { padding: 9px 16px; }
-    .pill, .sel, .sel-hdr, .inp, .dt-inp {
-      border-radius: 6px; box-shadow: 0 1px 0 rgba(31,35,40,.04);
-      transition: background-color .12s, border-color .12s;
-    }
-    .pill { background: var(--bg); color: var(--ink); padding: 5px 10px; }
-    .pill:hover, .sel:hover, .sel-hdr:hover { background: #eef1f4; border-color: var(--light); }
-    .pill.active, .sub-tab-btn.active { background: var(--blue-soft); color: var(--blue); border-color: #80b6f0; }
-    .sub-tabs { gap: 8px; padding: 10px 12px; }
-    .sub-tab-btn { padding: 6px 12px; }
-    .btn-link { font-weight: 600; }
-    button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible, summary:focus-visible {
-      outline: 2px solid var(--blue); outline-offset: 2px;
-    }
-    table { font-size: 13px; }
-    th { background: var(--bg); color: var(--muted); padding: 9px 13px; font-weight: 600; }
-    td { padding: 9px 13px; }
-    td strong { font-weight: 600; }
-    tr:hover td { background: #f6f8fa; }
-    .hl-row td, .hl-row:hover td { background: #eaf3ff; }
-    .badge { font-size: 11px; padding: 2px 8px; font-weight: 600; }
-    .legend { gap: 8px 12px; }
-    .legend-btn { padding: 3px 6px; }
-    #view-overview .legend { gap: 5px 9px; }
-    .chart-tip { box-shadow: 0 3px 10px rgba(31,35,40,.10); }
-    details.fold-card > summary { background: var(--bg); padding: 12px 16px; }
-    details.fold-card > summary:hover { background: #eef1f4; }
-    footer { margin-top: 24px; }
-    @media (max-width: 920px) {
-      .grid-overview { grid-template-columns: minmax(0,1fr); }
-      .shell, .header-inner { padding-left: 14px; padding-right: 14px; }
-      .kpi-grid, .grid-2, .grid-overview { gap: 12px; }
-    }
+    .grid-overview > .card, .grid-2 > .card, .kpi-card { min-width: 0; }
     @media (max-width: 600px) {
-      .header-inner { padding-top: 12px; }
-      .brand-title { font-size: 19px; }
-      .brand-block { gap: 7px; }
-      .shell { padding-top: 12px; }
-      .kpi-grid { gap: 8px; }
-      .kpi-card { padding: 11px 10px; }
-      .kpi-val { font-size: 20px; }
-      .kpi-label, .kpi-sub { font-size: 11px; }
-      .card-title { font-size: 14px; }
-      .card-head, .card-body { padding: 11px 12px; }
-      .time-bar, .toolbar, .param-strip { padding: 8px 12px; }
-      td, th { padding: 8px 10px; }
-      .tabs { width: 100%; justify-content: space-between; gap: 0; }
+      .tabs { max-width: 100%; width: 100%; justify-content: space-between; gap: 0; }
       .tab-btn { padding: 9px 5px 10px; gap: 0; }
       .tab-num { display: none; }
-      .global-filters { gap: 6px; }
-      .sel-hdr { max-width: 100%; }
-      .temp-metrics { gap: 8px 14px; }
+      .chart-tip { right: 6px; max-width: calc(100% - 12px); }
     }
   </style>
 </head>
