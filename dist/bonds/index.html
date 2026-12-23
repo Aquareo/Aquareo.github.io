@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Convertible Bonds · 可转债量化研究 · Four-Region LSM</title>
-  <meta name="description" content="中国可转债 Four-Region LSM 量化研究平台：五档点时信用池、风险过滤、因子混合与缓冲回测及样本外防过拟合检验">
+  <meta name="description" content="中国可转债估值、历史回测与模拟交易。Four-Region LSM 模型及因子研究。">
   <style>
     :root {
       --bg: #f6f8fa;
@@ -217,6 +217,33 @@
       .temp-metrics { gap: 10px 14px; }
       .global-filters { width: 100%; justify-content: flex-start; }
     }
+    .status-banner { padding: 10px 14px; gap: 8px 16px; }
+    .status-details { font-size: 12px; color: var(--muted); }
+    .status-details summary { cursor: pointer; color: var(--blue); text-align: right; }
+    .status-details[open] { width: 100%; }
+    .status-details[open] summary { text-align: left; margin-bottom: 5px; }
+    #sessionBannerRight { line-height: 1.7; overflow-wrap: anywhere; }
+    .status-chip a { color: var(--muted); }
+    .kpi-card { min-width: 0; }
+    .grid-overview > .card, .grid-2 > .card { min-width: 0; }
+    #view-overview .grid-overview { align-items: start; }
+    #ovMiniBody td:first-child { min-width: 130px; }
+    #view-overview .legend { gap: 5px 8px; margin-bottom: 7px; }
+    .card-title { line-height: 1.45; }
+    .card-sub { display: block; margin-top: 2px; }
+    .chart-tip { max-width: calc(100% - 12px); }
+    @media (max-width: 600px) {
+      .kpi-grid { gap: 8px; }
+      .kpi-card { padding: 10px 11px; }
+      .kpi-val { font-size: 20px; }
+      .card-head, .card-body { padding: 10px 12px; }
+      .time-bar, .toolbar, .param-strip { padding: 8px 12px; }
+      .inp { min-width: 0; width: 100%; }
+      .chart-tip { right: 6px; }
+      .status-details[open] { width: 100%; }
+      .tabs { max-width: 100%; }
+      .tab-btn { padding: 10px 9px; }
+    }
   </style>
 </head>
 <body>
@@ -226,7 +253,7 @@
       <div class="brand-block">
         <span class="brand-title">Convertible Bonds</span>
         <span class="brand-sub">可转债量化研究 · Four-Region LSM</span>
-        <span class="status-chip mono">参数已冻结 · arXiv:2409.06496v7</span>
+        <span class="status-chip mono"><a href="https://arxiv.org/abs/2409.06496v7" target="_blank" rel="noopener">模型论文 v7</a></span>
       </div>
     </div>
     <div class="control-bar">
@@ -246,7 +273,7 @@
           <option value="aaa">评级池：仅AAA</option>
         </select>
         <select class="sel-hdr" id="riskSel" title="因果剔除：历史ST正股 + 违约预警/<=BBB+ + 20日中位成交<500万">
-          <option value="filtered" selected>风控：剔除 ST·违约·低流</option>
+          <option value="filtered" selected>风控：剔除风险</option>
           <option value="raw">风控：不剔除风险标的</option>
         </select>
       </div>
@@ -257,7 +284,7 @@
 <main class="shell">
   <div class="status-banner">
     <div id="researchStatusText">研究数据加载中...</div>
-    <div class="mono" style="font-size:11px;" id="sessionBannerRight">p_reset=0.80 · B=¥108 · r=2.5% · 更新 2026-12-23 23:47:51 CST</div>
+    <details class="status-details"><summary>数据时间</summary><div class="mono" id="sessionBannerRight">更新 2026-12-23 23:47:51 CST</div></details>
   </div>
   <div class="warn-banner" id="poolWarnBanner"></div>
 
@@ -270,9 +297,9 @@
         <div class="kpi-sub" id="ovAnnSub">—</div>
       </div>
       <div class="kpi-card">
-        <span class="kpi-label">风险调整指标 (Calmar / Sharpe)</span>
+        <span class="kpi-label">Calmar / Sharpe</span>
         <div class="kpi-val mono" id="ovCalmar">—</div>
-        <div class="kpi-sub" id="ovCalmarSub">—</div>
+        <div class="kpi-sub" id="ovCalmarSub" hidden></div>
       </div>
       <div class="kpi-card">
         <span class="kpi-label">最大回撤</span>
@@ -302,9 +329,9 @@
         <div class="card-head">
           <div>
             <h2 class="card-title" id="ovChartTitle">核心策略净值对比（0.10% 单边成本）</h2>
-            <span class="card-sub">默认展示 2023 年至今（完整保留 2020–2026）；点击下方策略行可切换上方 KPI</span>
+            <span class="card-sub">点击策略行切换上方指标</span>
           </div>
-          <button class="btn-link" data-jump="backtest">参数回测工作台 →</button>
+          <button class="btn-link" data-jump="backtest">历史回测 →</button>
         </div>
         <div class="time-bar">
           <div class="pills" data-tbar="ov">
@@ -327,7 +354,7 @@
           </div>
           <div class="table-wrap" style="margin-top:10px;border-top:1px solid var(--border-soft);">
             <table>
-              <thead><tr><th>核心对照 (当前区间 · 0.10% 成本)</th><th class="num">区间年化</th><th class="num">最大回撤</th><th class="num">Sharpe</th><th class="num">Calmar</th><th class="num">超额基准</th></tr></thead>
+              <thead><tr><th>策略</th><th class="num">区间年化</th><th class="num">最大回撤</th><th class="num">Sharpe</th><th class="num">Calmar</th><th class="num">超额基准</th></tr></thead>
               <tbody id="ovMiniBody"></tbody>
             </table>
           </div>
@@ -338,9 +365,9 @@
         <div class="card-head">
           <div>
             <h2 class="card-title" id="ovTopTitle">当前低估转债 Top 10</h2>
-            <span class="card-sub">严格匹配当前评级池与风险过滤，按 LSM 低估率排序</span>
+            <span class="card-sub">按模型低估率排序</span>
           </div>
-          <button class="btn-link" data-jump="screener">全部转债选券 →</button>
+          <button class="btn-link" data-jump="screener">全部转债 →</button>
         </div>
         <div class="table-wrap">
           <table>
@@ -353,14 +380,14 @@
 
     <div class="card">
       <details class="fold-card">
-        <summary>研究验证结论速览（Growth淘汰 · Balanced/Defensive在¥10万实盘运行 · 完整实证见「05 因子研究」）</summary>
+        <summary>研究摘要</summary>
         <div class="card-body">
           <ul class="takeaway-list">
-            <li><strong>三套候选实测筛选结果：</strong><code>Enhanced Growth (N=20, AA-)</code> 年化 +12.61% / 回撤 -25.39% 未能超越同池原始 LSM（+14.71% / -22.16%），<strong>未通过验证已淘汰</strong>；<strong>Enhanced Balanced</strong>（AA- 剔除风险 · 50/50 · 10D · 20/30 缓冲 · 固定 20 只等权）与 <strong>Enhanced Defensive</strong>（AA 以上 50/50 · 10D · 20/30 · 20 只逆波）在 ¥10 万 10 张整手实盘分别录得 91.1%–91.7% 资金利用率与 +12.32% / +12.73% 年化（回撤 -18.47% / -15.05%），但二者近 1 年受双低风格拖累录得 -7.97% / -9.82%，均在 ¥10 万模拟账户长期前瞻验证。</li>
-            <li><strong>专业对照与因子来源：</strong>LSM 与传统双低截面相关性仅 <code>+0.12</code>，形成显著互补；但在同时控制 BS 偏离、30 步 CRR 二叉树与 YTM 的多元 Fama-MacBeth 回归中，LSM 独立斜率因定价共线性（vs 二叉树相关 +0.63）衰减至 t=+0.49，证明其优势在于单期排序 Sharpe（0.97 vs BS 0.90 / 二叉树 0.81）与更低换手，而非完全正交的新因子。</li>
-            <li><strong>估值择时与过拟合防线：</strong>滚动估值分位分档在全市场 LSM 上将回撤从 -21.05% 降至 -14.91%（Sharpe 1.01→1.05），但 450 组试验 CSCV 过拟合概率 <code>PBO=11.4%</code>、滚动 2 年短窗样本外夏普仅 <code>0.03</code>，需以实盘前瞻为准。</li>
+            <li><strong>候选策略：</strong>Growth 未超过同池原始 LSM（年化 12.61% vs 14.71%，回撤 −25.39% vs −22.16%），停止跟踪。Balanced / Defensive 的 10 万元模拟年化为 12.32% / 12.73%，回撤 −18.47% / −15.05%，资金利用率 91.1%–91.7%；近一年收益 −7.97% / −9.82%。</li>
+            <li><strong>因子对比：</strong>LSM 与双低截面相关性 +0.12，与二叉树 +0.63。控制其他定价因子后 LSM 斜率 t=+0.49；单期排序 Sharpe 0.97（BS 0.90、二叉树 0.81），换手较低。</li>
+            <li><strong>仓位与样本外：</strong>估值分档历史回撤 −21.05% → −14.91%，Sharpe 1.01 → 1.05。450 组实验 PBO 11.4%，滚动两年样本外 Sharpe 0.03。</li>
           </ul>
-          <div style="margin-top:10px;"><button class="btn-link" data-jump="research">前往 05 因子研究查看全部检验、450组消融与代码审计 →</button></div>
+          <div style="margin-top:10px;"><button class="btn-link" data-jump="research">查看因子研究及完整实验 →</button></div>
         </div>
       </details>
     </div>
@@ -372,7 +399,7 @@
       <div class="card-head">
         <div>
           <h2 class="card-title" id="scrTitle">实时转债估值选券池</h2>
-          <span class="card-sub">随顶部「评级池」与「风险过滤」联动，覆盖全池实时成交额（新浪实时）与剩余规模（集思录）</span>
+          <span class="card-sub">行情：新浪 · 剩余规模：集思录</span>
         </div>
         <span class="mono" style="font-size:12px;color:var(--muted);" id="scrCountNote">—</span>
       </div>
@@ -394,7 +421,7 @@
           </select>
         </div>
         <label style="font-size:12px;color:var(--muted);display:flex;align-items:center;gap:5px;cursor:pointer;">
-          <input type="checkbox" id="scrSafeOnly"> 过滤高价(&gt;¥150)或高溢价(&gt;80%)警示券
+          <input type="checkbox" id="scrSafeOnly"> 排除现价 &gt; ¥150 或溢价 &gt; 80%
         </label>
       </div>
       <div class="table-wrap">
@@ -417,8 +444,8 @@
     <div class="card">
       <div class="card-head">
         <div>
-          <h2 class="card-title">历史回测工作台（统一 T+1 开盘成交 · 日频净值重建）</h2>
-          <span class="card-sub">切换时间范围时从起始日净值重新归一化，与「起始空仓重新建仓」明确区分；支持悬浮查净值与图例开关</span>
+          <h2 class="card-title">历史回测</h2>
+          <span class="card-sub">T+1 开盘成交 · 单边成本 · 连续账户净值</span>
         </div>
         <span class="mono" style="font-size:12px;color:var(--muted);" id="btComboId">—</span>
       </div>
@@ -426,7 +453,7 @@
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
           <span class="param-lbl">时间范围</span>
           <div class="pills" data-tbar="bt">
-            <button class="pill" data-tr="all">全部 (2020–2026)</button>
+            <button class="pill" data-tr="all">全部</button>
             <button class="pill active" data-tr="since2023">2023年至今</button>
             <button class="pill" data-tr="3y">近3年</button>
             <button class="pill" data-tr="1y">近1年</button>
@@ -438,9 +465,9 @@
           </div>
         </div>
         <select class="sel" id="btOverlaySel" title="叠加额外对照或增强策略曲线">
-          <option value="none">+ 叠加对照：不额外叠加</option>
-          <option value="cand|enhanced_balanced">+ 叠加 Enhanced Balanced (AA-·20只)</option>
-          <option value="cand|enhanced_defensive">+ 叠加 Enhanced Defensive (AA·20只逆波)</option>
+          <option value="none">额外对照：无</option>
+          <option value="cand|enhanced_balanced">+ 叠加 Balanced（AA-·20只）</option>
+          <option value="cand|enhanced_defensive">+ 叠加 Defensive（AA·20只逆波）</option>
           <option value="peer|aam_filt|f_bs_pure">+ 叠加 Black-Scholes 偏离 (AA-)</option>
           <option value="peer|aam_filt|f_binom">+ 叠加 30步 CRR 二叉树 (AA-)</option>
           <option value="peer|aam_filt|tri_low">+ 叠加 券商三低多因子 (AA-)</option>
@@ -474,25 +501,25 @@
       </div>
       <div class="card-body">
         <div class="kpi-grid" style="margin-bottom:14px;">
-          <div class="kpi-card"><span class="kpi-label">区间年化净收益 / 累计收益</span><div class="kpi-val mono" id="btAnnRet">—</div><div class="kpi-sub" id="btTotRet">—</div></div>
-          <div class="kpi-card"><span class="kpi-label">区间最大回撤</span><div class="kpi-val mono neg" id="btMdd">—</div><div class="kpi-sub" id="btCostNote">单边成本 0.10%</div></div>
-          <div class="kpi-card"><span class="kpi-label">区间 Sharpe / Calmar</span><div class="kpi-val mono" id="btSharpe">—</div><div class="kpi-sub" id="btCalmar">—</div></div>
-          <div class="kpi-card"><span class="kpi-label">相对同池基准超额</span><div class="kpi-val mono" id="btExcess">—</div><div class="kpi-sub" id="btPoolStats">—</div></div>
+          <div class="kpi-card"><span class="kpi-label">年化净收益</span><div class="kpi-val mono" id="btAnnRet">—</div><div class="kpi-sub" id="btTotRet">—</div></div>
+          <div class="kpi-card"><span class="kpi-label">最大回撤</span><div class="kpi-val mono neg" id="btMdd">—</div><div class="kpi-sub" id="btCostNote">单边成本 0.10%</div></div>
+          <div class="kpi-card"><span class="kpi-label">Sharpe / Calmar</span><div class="kpi-val mono" id="btSharpe">—</div><div class="kpi-sub" id="btCalmar" hidden></div></div>
+          <div class="kpi-card"><span class="kpi-label">年化超额收益</span><div class="kpi-val mono" id="btExcess">—</div><div class="kpi-sub" id="btPoolStats">—</div></div>
         </div>
         <div class="legend" id="btLegend"></div>
         <div class="chart-wrap" id="btNavWrap">
           <div id="btNavSvg"></div>
           <div class="chart-tip mono" id="btTip"></div>
         </div>
-        <div style="font-size:11px;color:var(--muted);margin-top:8px;" id="btScopeNote">口径说明：当前净值为 2020 年起连续运行账户在所选起止日截取并归一化（含既定持仓与缓冲延续状态）。</div>
+        <div style="font-size:11px;color:var(--muted);margin-top:8px;" id="btScopeNote">净值按所选起日归一化，保留此前持仓及缓冲状态，并非从空仓重新建仓。</div>
       </div>
     </div>
 
     <div class="card">
       <div class="card-head">
         <div>
-          <h2 class="card-title">回测分解对比（全历史口径）</h2>
-          <span class="card-sub">切换查看逐年收益、跨 5 档信用池对照或 12 个月滚动超额曲线</span>
+          <h2 class="card-title">回测明细</h2>
+          <span class="card-sub">年度与评级池对比为全期数据</span>
         </div>
         <div class="pills" id="btSubTabs">
           <button class="pill active" data-bts="annual">分年度表现</button>
@@ -531,14 +558,14 @@
     <div class="card">
       <div class="card-head">
         <div>
-          <h2 class="card-title">10 万元虚拟资金前瞻实盘模拟账户（T 日生成信号 → T+1 开盘 10 张整手真实成交）</h2>
-          <span class="card-sub" id="ppSessionLine">严禁回填或使用未来数据 · 仅限虚拟资金研究，不连接真实证券账户</span>
+          <h2 class="card-title">10 万元模拟账户</h2>
+          <span class="card-sub" id="ppSessionLine">T 日信号 · T+1 开盘模拟成交 · 不连接证券账户</span>
         </div>
         <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
           <select class="sel" id="ppCohortSel">
-            <option value="aa_minus">可比对照组 1：AA-及以上 (因果风控)</option>
-            <option value="aa">可比对照组 2：AA及以上 (防御组)</option>
-            <option value="all">基准对照：全市场原始 LSM</option>
+            <option value="aa_minus">对照组：AA-及以上</option>
+            <option value="aa">防御组：AA及以上</option>
+            <option value="all">全市场 LSM 基准</option>
           </select>
           <span class="badge b-warn" id="ppStatusBadge">前瞻运行中</span>
         </div>
@@ -561,8 +588,8 @@
     <div class="card">
       <div class="card-head">
         <div>
-          <h2 class="card-title" id="ppHoldTitle">账户实盘明细</h2>
-          <span class="card-sub">严格按 1 手 = 10 张整数成交；切换标签查看持仓、待执行信号、成交、资金或组内各账户横向对比</span>
+          <h2 class="card-title" id="ppHoldTitle">模拟账户明细</h2>
+          <span class="card-sub">交易单位：1 手 = 10 张</span>
         </div>
         <div class="pills" id="ppDetailTabs">
           <button class="pill active" data-ppd="holdings">当前持仓</button>
@@ -602,7 +629,7 @@
 
     <div class="card">
       <details class="fold-card">
-        <summary>原 Top20% 前瞻组合跟踪（2026-11-25 起连续归档保留）与账户执行规则</summary>
+        <summary>Top20% 历史模拟账本与执行规则</summary>
         <div class="table-wrap">
           <table>
             <thead><tr><th>#</th><th>原账本标的</th><th>评级</th><th class="num">权重</th><th>建仓日</th><th class="num">入场价</th><th class="num">最新价</th><th class="num">区间盈亏</th></tr></thead>
@@ -618,10 +645,10 @@
   <!-- 05 FACTOR RESEARCH -->
   <section class="view-pane" id="view-research">
     <div class="sub-tabs" id="resSubTabs">
-      <button class="sub-tab-btn active" data-rs="factors">① 因子 IC·五分组·FMB</button>
-      <button class="sub-tab-btn" data-rs="peers">② 专业策略横向对照</button>
-      <button class="sub-tab-btn" data-rs="timing">③ 市场估值与动态仓位</button>
-      <button class="sub-tab-btn" data-rs="audit">④ 消融·样本外·450组·审计</button>
+      <button class="sub-tab-btn active" data-rs="factors">因子检验</button>
+      <button class="sub-tab-btn" data-rs="peers">策略对比</button>
+      <button class="sub-tab-btn" data-rs="timing">估值与仓位</button>
+      <button class="sub-tab-btn" data-rs="audit">稳健性检验</button>
     </div>
 
     <div class="sub-pane" id="resPanePeers">
@@ -629,8 +656,8 @@
     <div class="card">
       <div class="card-head">
         <div>
-          <h2 class="card-title">专业定价与券商因子策略公平对照（5D · Top20% · T+1 开盘 · 0.10% 成本）</h2>
-          <span class="card-sub">Black-Scholes、30步 CRR 二叉树、IV/HV-IV、YTM、纯债溢价、因果小规模及三低/四因子 vs LSM 消融与基准</span>
+          <h2 class="card-title">策略对比（5D · Top20% · T+1 开盘 · 0.10% 成本）</h2>
+          <span class="card-sub">LSM 与其他定价模型、多因子及等权基准</span>
         </div>
         <div class="pills" id="resPeerScopePills">
           <button class="pill active" data-ps="aa_minus_filtered">AA-及以上 (因果剔除)</button>
@@ -661,7 +688,7 @@
         </div>
       </div>
       <details class="fold-card" style="border-top:1px solid var(--border-soft);">
-        <summary>对照策略数学公式、数据源、参数及近似版本声明</summary>
+        <summary>模型公式、数据源与近似</summary>
         <div class="table-wrap">
           <table>
             <thead><tr><th>策略</th><th>数学公式 / 定义</th><th>数据源与参数</th><th>近似说明与局限</th></tr></thead>
@@ -678,8 +705,8 @@
     <div class="card">
       <div class="card-head">
         <div>
-          <h2 class="card-title">市场估值区间条件收益与仓位管理实证</h2>
-          <span class="card-sub">严格区分历史条件统计与未来预测；重叠窗口经 Newey-West 调整并标注有效独立样本数 N_eff</span>
+          <h2 class="card-title">估值区间与仓位管理</h2>
+          <span class="card-sub">历史条件收益 · Newey-West 调整 · 有效样本 N_eff</span>
         </div>
         <div style="display:flex;gap:6px;flex-wrap:wrap;">
           <div class="pills" id="resRegModePills">
@@ -714,8 +741,8 @@
     <div class="card">
       <div class="card-head">
         <div>
-          <h2 class="card-title" id="resFactorTitle">冻结 LSM 因子预测检验（Rank IC 随区间同步 · 五分组 · Fama-MacBeth）</h2>
-          <span class="card-sub">切换任意时间范围后 Rank IC、ICIR 与 Newey-West 显著性同步重算</span>
+          <h2 class="card-title" id="resFactorTitle">LSM 因子检验</h2>
+          <span class="card-sub">Rank IC 随所选时间范围更新</span>
         </div>
         <div class="pills" id="resIcPills">
           <button class="pill" data-rich="5">h=5</button>
@@ -750,8 +777,8 @@
     <div class="card">
       <div class="card-head">
         <div>
-          <h2 class="card-title">独立边际贡献分解、Walk-Forward 样本外与多重检验过拟合控制</h2>
-          <span class="card-sub" id="resPboSub">检验样本外衰减、Deflated Sharpe Ratio (DSR) 与 CSCV 过拟合概率 (PBO)</span>
+          <h2 class="card-title">消融与样本外检验</h2>
+          <span class="card-sub" id="resPboSub">Walk-Forward · DSR · CSCV/PBO</span>
         </div>
         <div class="pills" id="resStepPills">
           <button class="pill active" data-st="credit">1. 信用池</button>
@@ -802,7 +829,7 @@
     <!-- Collapsible Full Experiments & Audit -->
     <div class="card">
       <details class="fold-card">
-        <summary>分阶段实盘优化（持仓只数 5/10/20/20% · 加权方式 · 10万元可执行性测试）与全部 450 组实验</summary>
+        <summary>组合构建与全部 450 组实验</summary>
         <div class="table-wrap">
           <table>
             <thead><tr><th>分阶段实盘测试项 (10D · 20/30缓冲 · 50/50混合)</th><th class="num">连续年化</th><th class="num">回撤</th><th class="num">Sharpe</th><th class="num">Calmar</th><th class="num">¥10万实盘年化 (回撤 / 利用率)</th></tr></thead>
@@ -817,7 +844,7 @@
             </select>
             <select class="sel" id="gridSortBy">
               <option value="sharpe_desc">按夏普比率降序</option>
-              <option value="sharpe_asc">按夏普比率升序 (看最差负面结果)</option>
+              <option value="sharpe_asc">夏普比率升序</option>
               <option value="calmar_desc">按 Calmar 比率降序</option>
               <option value="ann_desc">按年化收益降序</option>
             </select>
@@ -835,7 +862,7 @@
 
     <div class="card">
       <details class="fold-card">
-        <summary>最终回测真实性审计、数据源局限性披露与文献引用</summary>
+        <summary>数据口径、审计与文献</summary>
         <div class="table-wrap">
           <table>
             <thead id="resAuditHead"></thead>
@@ -843,8 +870,8 @@
           </table>
         </div>
         <div class="note-box">
-          <strong>数据局限性与审计披露：</strong>
-          (1) <strong>剩余规模局限：</strong>免费历史数据源缺少 2020–2026 退市及存续转债每日转股后剩余余额序列，严禁使用末期剩余规模回填，小规模对照采用发行日已知初始发行规模（仅实时选券展示最新集思录剩余规模）；
+          <strong>数据口径：</strong>
+          (1) <strong>剩余规模局限：</strong>免费历史数据源缺少 2020–2026 退市及存续转债每日转股后剩余余额序列，未使用末期余额回填，小规模对照采用发行日已知初始发行规模（仅实时选券展示最新集思录剩余规模）；
           (2) <strong>YTM 与条款近似：</strong>历史 YTM 基于发行公告契约票息与本金加末年票息贴现，未逐券解析个性化超额赎回补偿（东财点时纯债价值已涵盖市场债底）；30 步二叉树为马尔可夫近似，忽略连续 15/30 日窗口计数与下修；BS 隐含波动率在正时间价值区间覆盖率 82.69%；
           (3) <strong>数据防泄漏：</strong>历史信用评级 99.93% 覆盖率（<code>allow_exact_matches=False</code> 次日生效），ST 区间与违约公告次日生效，T 日收盘信号严格 T+1 开盘价成交；
           (4) 文献：<a href="https://arxiv.org/abs/2409.06496" target="_blank" rel="noopener">Liu, Yu (2026), arXiv:2409.06496v7</a>。
@@ -855,8 +882,8 @@
   </section>
 
   <footer>
-    <span>Yu Liu (刘宇) · CUHK-Shenzhen · Four-Region LSM 可转债实证与前瞻模拟研究平台</span>
-    <span>全部正负实验结果如实披露，模拟账户仅使用虚拟资金，不构成投资建议</span>
+    <span>Yu Liu (刘宇) · Four-Region LSM</span>
+    <span>历史研究与虚拟资金模拟，不构成投资建议</span>
   </footer>
 </main>
 
@@ -1087,6 +1114,21 @@ function riskTags(b) {
   return tags.length ? tags.join("") : `<span style="font-size:11px;color:var(--light);">常规</span>`;
 }
 
+function chartEndLabels(series, py, pT, H, pB, x, withReturn = false) {
+  const entries = series.map(s => {
+    const value = s.vals[s.vals.length - 1];
+    return { value, col: s.col, y: py(value), labelY: py(value) };
+  }).filter(s => Number.isFinite(s.value)).sort((a, b) => a.y - b.y);
+  const lo = pT + 3, hi = H - pB - 3;
+  const gap = Math.min(12, (hi - lo) / Math.max(1, entries.length - 1));
+  entries.forEach((e,i) => { e.labelY = Math.max(lo, e.y, i ? entries[i-1].labelY + gap : lo); });
+  for (let i = entries.length - 1; i >= 0; i--) entries[i].labelY = Math.min(entries[i].labelY, i === entries.length - 1 ? hi : entries[i+1].labelY - gap);
+  return entries.map(e => {
+    const label = withReturn ? `${e.value.toFixed(2)} (${signed((e.value - 1) * 100, 1)})` : e.value.toFixed(2);
+    return `<line x1="${x}" y1="${e.y.toFixed(1)}" x2="${x+5}" y2="${e.labelY.toFixed(1)}" stroke="${e.col}" opacity=".6"/><text x="${x+7}" y="${(e.labelY+3).toFixed(1)}" font-size="10" font-weight="600" fill="${e.col}">${label}</text>`;
+  }).join("");
+}
+
 function renderInteractiveChart(svgId, tipId, legId, dates, seriesDefs, W = 540, H = 215, rightPad = 82) {
   const svgBox = document.getElementById(svgId);
   const legBox = legId ? document.getElementById(legId) : null;
@@ -1132,10 +1174,9 @@ function renderInteractiveChart(svgId, tipId, legId, dates, seriesDefs, W = 540,
     const pts = [];
     for (let i = 0; i < s.vals.length; i += stride) pts.push(`${px(i).toFixed(1)},${py(s.vals[i]).toFixed(1)}`);
     if ((s.vals.length - 1) % stride !== 0) pts.push(`${px(s.vals.length - 1).toFixed(1)},${py(s.vals[s.vals.length - 1]).toFixed(1)}`);
-    const endV = s.vals[s.vals.length - 1];
-    grid += `<polyline fill="none" stroke="${s.col}" stroke-width="${s.w || 2}" ${s.dash ? `stroke-dasharray="${s.dash}"` : ""} points="${pts.join(" ")}"/>
-      <text x="${W - pR + 5}" y="${(py(endV) + 3).toFixed(1)}" font-size="10" font-weight="600" fill="${s.col}">${endV.toFixed(2)} (${signed((endV - 1) * 100, 1)})</text>`;
+    grid += `<polyline fill="none" stroke="${s.col}" stroke-width="${s.w || 2}" ${s.dash ? `stroke-dasharray="${s.dash}"` : ""} points="${pts.join(" ")}"/>`;
   });
+  grid += chartEndLabels(activeS, py, pT, H, pB, W-pR, true);
   grid += `<line id="${svgId}_xh" x1="0" y1="${pT}" x2="0" y2="${H - pB}" stroke="#656d76" stroke-width="1" stroke-dasharray="2 2" style="display:none;"/>`;
   svgBox.innerHTML = `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;display:block;cursor:crosshair;">${grid}</svg>`;
 
@@ -1178,9 +1219,9 @@ function drawSimpleLines(dates, seriesList, W = 520, H = 205, rightPad = 74) {
   [0, Math.floor(dates.length / 2), dates.length - 1].forEach(i => { g += `<text x="${px(i).toFixed(1)}" y="${H-6}" text-anchor="middle" font-size="10" fill="#656d76">${dates[i]}</text>`; });
   validS.forEach(s => {
     const poly = s.vals.map((v, i) => `${px(i).toFixed(1)},${py(v).toFixed(1)}`).join(" ");
-    const endV = s.vals[s.vals.length - 1];
-    g += `<polyline fill="none" stroke="${s.col}" stroke-width="${s.w||2}" ${s.dash?`stroke-dasharray="${s.dash}"`:""} points="${poly}"/><text x="${W-pR+5}" y="${(py(endV)+3).toFixed(1)}" font-size="10" font-weight="600" fill="${s.col}">${endV.toFixed(2)}</text>`;
+    g += `<polyline fill="none" stroke="${s.col}" stroke-width="${s.w||2}" ${s.dash?`stroke-dasharray="${s.dash}"`:""} points="${poly}"/>`;
   });
+  g += chartEndLabels(validS, py, pT, H, pB, W-pR);
   return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;display:block;">${g}</svg>`;
 }
 
@@ -1190,9 +1231,9 @@ function renderStatus() {
   const rTxt = curRisk === "filtered" ? "已剔除 ST·违约·低流动性" : "不剔除";
   const sess = DATA.session || {};
   document.getElementById("researchStatusText").innerHTML =
-    `当前筛选：<strong>${POOLS[curPool].label} · ${rTxt}</strong>（历史 ${cov.unique_bonds || (R().universe||{}).total_bonds || 0} 只 · 实盘 <strong>${lp.length}</strong> 只）`;
+    `行情 <strong>${sess.market_date || DATA.date}</strong> · ${sess.phase === "EOD_CONFIRMED" ? "收盘" : (sess.phase || "EOD")} · 当日 <strong>${lp.length}</strong> 只 · 历史 ${cov.unique_bonds || (R().universe||{}).total_bonds || 0} 只`;
   document.getElementById("sessionBannerRight").textContent =
-    `行情日 ${sess.market_date || DATA.date} (${sess.phase || "EOD"}) · 回测截止 ${DATA.research_as_of || ((EXP.meta || {}).nav_dates || []).slice(-1)[0] || "未知"} · 统计样本截止 ${DATA.validation_as_of || "未知"} · 系统更新 ${DATA.updated_at}`;
+    `行情 ${sess.market_date || DATA.date} (${sess.phase || "EOD"}) · 回测 ${DATA.research_as_of || ((EXP.meta || {}).nav_dates || []).slice(-1)[0] || "未知"} · 统计 ${DATA.validation_as_of || "未知"} · 更新 ${DATA.updated_at}`;
   const w = document.getElementById("poolWarnBanner");
   if (curPool === "aaa") {
     w.style.display = "block";
@@ -1228,10 +1269,10 @@ function renderOverview() {
   const [actS, actName, actId] = actMap[curOvPreset] || actMap.lsm;
   const fullRow = EXP_MAP[actId] || (PRO.candidates || []).find(c => `cand|${c.key}` === actId) || {};
 
-  document.getElementById("ovKpi1Lbl").textContent = `费后年化 (${actName} · ${trLbl})`;
+  document.getElementById("ovKpi1Lbl").textContent = `年化净收益 · ${actName}`;
   const aEl = document.getElementById("ovAnnRet");
   aEl.textContent = signed(actS.ann_ret); aEl.className = `kpi-val mono ${cls(actS.ann_ret)}`;
-  document.getElementById("ovAnnSub").textContent = `区间累计 ${signed(actS.total_ret)} · 同池基准 ${signed(sEq.ann_ret)}`;
+  document.getElementById("ovAnnSub").textContent = `累计 ${signed(actS.total_ret)} · 基准年化 ${signed(sEq.ann_ret)}`;
   document.getElementById("ovCalmar").textContent = `${fmt(actS.calmar, 2)} / ${fmt(actS.sharpe, 2)}`;
   document.getElementById("ovCalmarSub").textContent = `Calmar = ${fmt(actS.calmar, 2)} · Sharpe = ${fmt(actS.sharpe, 2)}`;
   document.getElementById("ovMdd").textContent = `${fmt(actS.mdd)}%`;
@@ -1252,7 +1293,6 @@ function renderOverview() {
   const underPct = lp.length ? (lp.filter(b => b.undervaluation > 0).length / lp.length) * 100 : 0;
   const tPool = ((TIMING.latest_by_pool || {})[curPool]) || {};
   document.getElementById("tempMetrics").innerHTML = `
-    <div><span>实盘</span><strong class="mono">${lp.length}只</strong></div>
     <div><span>中位价</span><strong class="mono">¥${fmt(med(prices))}</strong> <span class="mono">(${fmt(tPool.med_price_pct,0)}分位)</span></div>
     <div><span>百元拟合溢价</span><strong class="mono">${fmt(tPool.fitted_prem_100,1)}%</strong> <span class="mono">(${fmt(tPool.fitted_prem_100_pct,0)}分位)</span></div>
     <div><span>中位YTM</span><strong class="mono">${fmt(tPool.med_ytm,2)}%</strong></div>
@@ -1263,8 +1303,7 @@ function renderOverview() {
   const sizingTbl = (((TIMING.position_sizing || {})[curPool] || {}).on_balanced_strategy) || [];
   const tierRow = sizingTbl.find(x => x.key === "val_tier");
   document.getElementById("tempTimingLine").innerHTML =
-    `点时综合估值分位 <strong>${fmt(vPct, 1)}%（${qTag}）</strong> · 历史均值口径仅作仓位与风险提示，不构成未来预测或安全买点` +
-    (tierRow ? `（同口径全市场/分池估值分档历史回撤可收敛至 ${fmt(tierRow.mdd,1)}%）` : "");
+    `综合估值分位 <strong>${fmt(vPct, 1)}%（${qTag}）</strong> · 历史统计，非预测`;
 
   const rc = { R1: 0, R2: 0, R3: 0, R4: 0 };
   lp.forEach(b => { if (rc[b.region_code] !== undefined) rc[b.region_code] += 1; });
@@ -1273,20 +1312,20 @@ function renderOverview() {
   document.getElementById("tempRegBar").innerHTML = ["R1", "R2", "R3", "R4"].map(k => `<div style="width:${(rc[k]/tot*100).toFixed(1)}%;background:${cols[k]};"></div>`).join("");
   document.getElementById("tempRegLegend").innerHTML = ["R1", "R2", "R3", "R4"].map(k => `<span><i style="display:inline-block;width:7px;height:7px;border-radius:2px;background:${cols[k]};margin-right:3px;"></i>${k}:${rc[k]}</span>`).join("");
 
-  document.getElementById("ovChartTitle").textContent = `核心策略净值对比（${trLbl} · 0.10% 成本）`;
+  document.getElementById("ovChartTitle").textContent = `策略净值（${trLbl} · 0.10% 成本）`;
   renderInteractiveChart("ovNavSvg", "ovTip", "ovLegend", sLsm.dates, [
     { key: "ov_lsm", label: `同池原始 LSM`, short: "原始LSM", vals: sLsm.navs, col: "#0969da", w: 2.1 },
-    { key: "ov_bal", label: `Enhanced Balanced (AA-·20只)`, short: "Balanced", vals: sBal.navs, col: "#1a7f37", w: 2.0 },
-    { key: "ov_def", label: `Enhanced Defensive (AA·20只逆波)`, short: "Defensive", vals: sDef.navs, col: "#8250df", w: 1.7 },
+    { key: "ov_bal", label: `Balanced（AA-·20只）`, short: "Balanced", vals: sBal.navs, col: "#1a7f37", w: 2.0 },
+    { key: "ov_def", label: `Defensive（AA·20只逆波）`, short: "Defensive", vals: sDef.navs, col: "#8250df", w: 1.7 },
     { key: "ov_dl", label: `同池传统双低`, short: "双低", vals: sDl.navs, col: "#9a6700", w: 1.6 },
     { key: "ov_eq", label: `同池等权基准`, short: "基准", vals: sEq.navs, col: "#8c959f", w: 1.4, dash: "5 4" },
   ], 540, 215, 84);
 
   document.getElementById("ovMiniBody").innerHTML = [
-    ["lsm", "同池原始 LSM (100/0·5D)", sLsm],
-    ["balanced", "Enhanced Balanced (AA-·20只)", sBal],
-    ["defensive", "Enhanced Defensive (AA·20只逆波)", sDef],
-    ["dl", "同池传统双低 (0/100·5D)", sDl],
+    ["lsm", "原始 LSM（100/0·5D）", sLsm],
+    ["balanced", "Balanced（AA-·20只）", sBal],
+    ["defensive", "Defensive（AA·20只逆波）", sDef],
+    ["dl", "传统双低（0/100·5D）", sDl],
     ["eq", "同池等权基准", sEq],
   ].map(([k, nm, st]) => {
     const ex = typeof st.ann_ret === "number" && typeof sEq.ann_ret === "number" ? st.ann_ret - sEq.ann_ret : null;
@@ -1295,7 +1334,7 @@ function renderOverview() {
     return `<tr class="${active ? "hl-row" : ""}" ${clickAttr}><td><strong>${nm}</strong></td><td class="num mono ${cls(st.ann_ret)}">${signed(st.ann_ret)}</td><td class="num mono neg">${fmt(st.mdd)}%</td><td class="num mono">${fmt(st.sharpe, 2)}</td><td class="num mono">${fmt(st.calmar, 2)}</td><td class="num mono ${cls(ex)}">${k==="eq" ? "—" : signed(ex)}</td></tr>`;
   }).join("");
 
-  document.getElementById("ovTopTitle").textContent = `当前低估转债 Top 10（${POOLS[curPool].label}）`;
+  document.getElementById("ovTopTitle").textContent = `模型低估率 Top 10`;
   const top10 = [...lp].sort((a, b) => b.undervaluation - a.undervaluation).slice(0, 10);
   document.getElementById("ovTopBody").innerHTML = top10.map(b => `
     <tr>
@@ -1325,8 +1364,8 @@ function renderScreener() {
   else if (sortBy === "dl") items.sort((a, b) => a.double_low - b.double_low);
   else if (sortBy === "prem") items.sort((a, b) => a.premium_rate - b.premium_rate);
 
-  document.getElementById("scrTitle").textContent = `实时转债估值选券池（${POOLS[curPool].label} · ${curRisk === "filtered" ? "已剔除风险" : "不剔除"}）`;
-  document.getElementById("scrCountNote").textContent = `命中 ${items.length} / ${lpAll.length} 只`;
+  document.getElementById("scrTitle").textContent = `转债估值`;
+  document.getElementById("scrCountNote").textContent = `筛选 ${items.length} / ${lpAll.length} 只${items.length > 150 ? "（显示前150只）" : ""}`;
   document.getElementById("scrTableBody").innerHTML = items.slice(0, 150).map((b, i) => `
     <tr>
       <td class="mono" style="text-align:center;color:var(--muted);">${i + 1}</td>
@@ -1365,7 +1404,7 @@ function renderBacktest() {
   document.getElementById("btAnnRet").className = `kpi-val mono ${cls(sSel.ann_ret)}`;
   document.getElementById("btTotRet").textContent = `区间累计 ${signed(sSel.total_ret)} (全期换手 ${fmt(row?.ann_to, 1)}%)`;
   document.getElementById("btMdd").textContent = `${fmt(sSel.mdd)}%`;
-  document.getElementById("btCostNote").textContent = `单边成本 ${btCost} · ${sSel.is_daily ? "日频精准重建" : "10日降采样预览"}`;
+  document.getElementById("btCostNote").textContent = `单边成本 ${btCost} · ${sSel.is_daily ? "日频净值" : "10日采样预览"}`;
   document.getElementById("btSharpe").textContent = `${fmt(sSel.sharpe, 2)} / ${fmt(sSel.calmar, 2)}`;
   document.getElementById("btCalmar").textContent = `Calmar = ${fmt(sSel.calmar, 2)} · Sharpe = ${fmt(sSel.sharpe, 2)}`;
   const ex = typeof sSel.ann_ret === "number" && typeof sEq.ann_ret === "number" ? sSel.ann_ret - sEq.ann_ret : null;
@@ -1455,10 +1494,10 @@ function renderPaper() {
   if (PAPER.data_status === "STALE_PRESERVED") {
     badge.className = "badge b-low"; badge.textContent = "数据异常·已冻结上期";
   } else {
-    badge.className = "badge b-sig-y"; badge.textContent = `前瞻运行中 · ${sess.phase || "EOD"}`;
+    badge.className = "badge b-sig-y"; badge.textContent = `模拟运行中`;
   }
   document.getElementById("ppSessionLine").textContent =
-    `行情日 ${sess.market_date || DATA.date} · 阶段 ${sess.phase || "EOD"} · 更新时间 ${sess.updated_at || DATA.updated_at} · 初始本金 ¥100,000（严格虚拟资金）`;
+    `T 日信号 · T+1 开盘模拟成交 · 10 张/手 · 不连接证券账户`;
 
   document.getElementById("ppCohortBody").innerHTML = cohortList.map(a => {
     const ret = (a.total_nav / a.initial_cash - 1) * 100;
@@ -1506,7 +1545,7 @@ function renderPaper() {
         { vals: dNavs.map(x => x.nav / curA.initial_cash), col: "#0969da", w: 2.2 },
       ], 900, 170, 68);
     } else {
-      document.getElementById("ppNavSvg").innerHTML = `<div class="note-box">当前为前瞻模拟账本起始日（${curA.genesis_date} 收盘后已生成初始 T 日调仓信号，将在下一交易日开盘按实际 10 张整数手成交并开始累计日频净值曲线，绝不倒填历史）。</div>`;
+      document.getElementById("ppNavSvg").innerHTML = `<div class="note-box">建账日 ${curA.genesis_date}，初始信号将在下一交易日开盘模拟成交。</div>`;
     }
 
     const hList = Object.values(curA.holdings || {}).sort((a, b) => (b.market_val || 0) - (a.market_val || 0));
@@ -1530,7 +1569,7 @@ function renderPaper() {
       lHead.innerHTML = `<tr><th>成交日 (信号日)</th><th>标的</th><th>方向</th><th class="num">数量</th><th class="num">开盘价</th><th class="num">手续费</th></tr>`;
       lBody.innerHTML = (curA.trades || []).slice(0, 60).map(t =>
         `<tr><td class="mono">${t.date} <span class="sub">sig:${t.signal_date}</span></td><td><strong>${t.name}</strong> <span class="sub mono">${t.ticker}</span></td><td><span class="badge ${t.side.includes("BUY")?"b-aaa":"b-warn"}">${t.side}</span></td><td class="num mono">${t.qty}张</td><td class="num mono">¥${fmt(t.price,3)}</td><td class="num mono">¥${fmt(t.fee)}</td></tr>`
-      ).join("") || `<tr><td colspan="6" style="text-align:center;color:var(--muted);">待下一交易日开盘执行首次信号后生成真实成交流水</td></tr>`;
+      ).join("") || `<tr><td colspan="6" style="text-align:center;color:var(--muted);">暂无模拟成交</td></tr>`;
     } else if (ppDetailTab === "cash") {
       lHead.innerHTML = `<tr><th>日期</th><th>类型</th><th class="num">现金变动</th><th class="num">账户现金余额</th><th>摘要</th></tr>`;
       lBody.innerHTML = (curA.cash_log || []).slice(0, 60).map(c =>
@@ -1541,7 +1580,7 @@ function renderPaper() {
 
   const rules = PAPER.execution_rules || {};
   document.getElementById("ppRulesNote").innerHTML =
-    `<strong>模拟账户规则与版本声明：</strong>初始资金 ¥100,000；交易单位 ${rules.min_trade_unit || "10张"}；手续费 ${rules.commission || "0.05% (最低¥5)"} + 滑点 ${rules.slippage || "0.05%"}；现金享 ${rules.cash_yield_ann || "2.0%"} 年化；${rules.execution_timing || "T日生成信号，T+1开盘成交"}。策略版本迭代时新设账户编号，绝不覆盖修改既有前瞻账本。`;
+    `<strong>模拟执行规则：</strong>初始资金 ¥100,000；交易单位 ${rules.min_trade_unit || "10张"}；手续费 ${rules.commission || "0.05% (最低¥5)"} + 滑点 ${rules.slippage || "0.05%"}；现金享 ${rules.cash_yield_ann || "2.0%"} 年化；${rules.execution_timing || "T日生成信号，T+1开盘成交"}。策略更新使用独立账户，历史账本保留。`;
 
   // Legacy Top-20% ledger continuity
   const ll = DATA.live_ledger || {};
@@ -1629,7 +1668,7 @@ function renderResearch() {
   const r = R();
   const qMap = r.quintiles || {};
   const [, , trLbl] = getDateBounds();
-  document.getElementById("resFactorTitle").textContent = `冻结 LSM 因子预测检验（${POOLS[curPool].label} · ${trLbl}）`;
+  document.getElementById("resFactorTitle").textContent = `LSM 因子检验（${POOLS[curPool].label} · ${trLbl}）`;
   document.getElementById("resIcBody").innerHTML = ["5", "10", "20"].map(h => {
     const x = computePeriodIc(curPool, h), q = qMap[h];
     return `<tr><td class="mono"><strong>${h}D</strong></td><td class="num mono">${x.days || "—"}</td><td class="num mono">${fmt(x.avg_n,1)}</td><td class="num mono ${cls(x.mean_ic)}">${x.mean_ic>0?"+":""}${fmt(x.mean_ic,4)}</td><td class="num mono">${fmt(x.icir,3)}</td><td class="num mono">${fmt(x.pos_pct,1)}%</td><td class="num mono"><strong>${fmt(x.t_nw,2)}</strong> <span class="badge ${x.p_val<0.05?"b-sig-y":"b-sig-n"}">p=${fmtP(x.p_val)}</span></td><td class="num mono ${cls(q?.g5_minus_g1)}">${signed(q?.g5_minus_g1,3)} (t=${fmt(q?.t_nw,2)})</td></tr>`;
