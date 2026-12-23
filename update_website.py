@@ -895,6 +895,44 @@ def build_clean_html(data: dict) -> str:
       .tab-num { display: none; }
       .chart-tip { right: 6px; max-width: calc(100% - 12px); }
     }
+
+    /* Compact dashboard layout: original GitHub colors, borders and radii. */
+    .header-inner, .shell { max-width: 1440px; }
+    .header-inner { padding-top: 11px; }
+    .header-top { margin-bottom: 7px; }
+    .tab-btn { padding-top: 8px; padding-bottom: 8px; }
+    .global-filters { padding-bottom: 6px; }
+    .shell { padding-top: 13px; padding-bottom: 28px; }
+    .status-banner, .temp-card, .kpi-grid, .grid-2, .grid-overview, .card, .sub-tabs { margin-bottom: 11px; }
+    .grid-2, .grid-overview, .kpi-grid { gap: 11px; }
+    .status-banner { padding: 7px 12px; }
+    .kpi-card { padding: 10px 13px; }
+    .kpi-label { margin-bottom: 2px; }
+    .kpi-sub { margin-top: 3px; }
+    .temp-card { padding: 9px 13px; gap: 8px 12px; }
+    .temp-metrics { gap: 8px 14px; }
+    .card-head { padding: 9px 13px; gap: 8px; }
+    .card-body { padding: 10px 13px; }
+    .time-bar, .toolbar, .param-strip { padding: 7px 13px; gap: 8px; }
+    th { padding: 7px 11px; }
+    td { padding: 6px 11px; }
+    #ovLegend, #btLegend { gap: 4px 8px; margin-bottom: 4px; }
+    #ovLegend .legend-btn, #btLegend .legend-btn { padding: 1px 4px; }
+    #view-overview .grid-overview { grid-template-columns: minmax(0,1.18fr) minmax(0,1fr); align-items: stretch; }
+    #ovMiniBody td:first-child { min-width: 0; }
+    #ovTopBody .sub { margin-top: 0; }
+    details.fold-card > summary { padding: 9px 13px; }
+    footer { margin-top: 16px; padding-top: 10px; }
+    @media (min-width: 1200px) {
+      #ovNavSvg svg { max-height: 252px; }
+      #btNavSvg svg { max-height: 310px; }
+    }
+    @media (max-width: 920px) {
+      #view-overview .grid-overview { grid-template-columns: minmax(0,1fr); }
+      .header-inner, .shell { padding-left: 12px; padding-right: 12px; }
+      .kpi-card { padding: 10px 11px; }
+      .kpi-grid, .grid-2, .grid-overview { gap: 9px; }
+    }
   </style>
 </head>
 <body>
