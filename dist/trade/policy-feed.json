@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-24T22:50:50.803017+08:00",
+  "checkedAt": "2026-12-25T13:58:35.512784+08:00",
   "sources": [
     {
       "id": "csrc",
@@ -8,7 +8,7 @@
       "status": "ok",
       "matched": 7,
       "dated": 5,
-      "checkedAt": "2026-12-24T22:50:50.803017+08:00"
+      "checkedAt": "2026-12-25T13:58:35.512784+08:00"
     },
     {
       "id": "sse",
@@ -16,7 +16,7 @@
       "status": "no_matches",
       "matched": 0,
       "dated": 0,
-      "checkedAt": "2026-12-24T22:50:50.803017+08:00"
+      "checkedAt": "2026-12-25T13:58:35.512784+08:00"
     },
     {
       "id": "mof",
@@ -24,14 +24,15 @@
       "status": "no_matches",
       "matched": 0,
       "dated": 0,
-      "checkedAt": "2026-12-24T22:50:50.803017+08:00"
+      "checkedAt": "2026-12-25T13:58:35.512784+08:00"
     },
     {
       "id": "pbc",
       "name": "人民银行",
-      "status": "error",
-      "message": "HTTPSConnectionPool(host='www.pbc.gov.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.pbc.gov.cn', port=443): Failed to es",
-      "checkedAt": "2026-12-24T22:50:50.803017+08:00"
+      "status": "ok",
+      "matched": 9,
+      "dated": 3,
+      "checkedAt": "2026-12-25T13:58:35.512784+08:00"
     },
     {
       "id": "gov",
@@ -39,7 +40,7 @@
       "status": "ok",
       "matched": 3,
       "dated": 0,
-      "checkedAt": "2026-12-24T22:50:50.803017+08:00"
+      "checkedAt": "2026-12-25T13:58:35.512784+08:00"
     }
   ],
   "items": [
