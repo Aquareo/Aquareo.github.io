@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-25T13:58:35.512784+08:00",
+  "checkedAt": "2026-12-25T22:46:44.833503+08:00",
   "sources": [
     {
       "id": "csrc",
@@ -8,7 +8,7 @@
       "status": "ok",
       "matched": 7,
       "dated": 5,
-      "checkedAt": "2026-12-25T13:58:35.512784+08:00"
+      "checkedAt": "2026-12-25T22:46:44.833503+08:00"
     },
     {
       "id": "sse",
@@ -16,7 +16,7 @@
       "status": "no_matches",
       "matched": 0,
       "dated": 0,
-      "checkedAt": "2026-12-25T13:58:35.512784+08:00"
+      "checkedAt": "2026-12-25T22:46:44.833503+08:00"
     },
     {
       "id": "mof",
@@ -24,26 +24,56 @@
       "status": "no_matches",
       "matched": 0,
       "dated": 0,
-      "checkedAt": "2026-12-25T13:58:35.512784+08:00"
+      "checkedAt": "2026-12-25T22:46:44.833503+08:00"
     },
     {
       "id": "pbc",
       "name": "人民银行",
       "status": "ok",
       "matched": 9,
-      "dated": 3,
-      "checkedAt": "2026-12-25T13:58:35.512784+08:00"
+      "dated": 5,
+      "checkedAt": "2026-12-25T22:46:44.833503+08:00"
     },
     {
       "id": "gov",
       "name": "中国政府网",
       "status": "ok",
-      "matched": 3,
+      "matched": 4,
       "dated": 0,
-      "checkedAt": "2026-12-25T13:58:35.512784+08:00"
+      "checkedAt": "2026-12-25T22:46:44.833503+08:00"
     }
   ],
   "items": [
+    {
+      "title": "中国证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7680206/content.shtml",
+      "date": "2026-12-25",
+      "source": "证监会",
+      "category": "资本市场",
+      "stage": "unreviewed",
+      "direction": "unknown",
+      "detectedAt": "2026-12-25T22:46:44.833503+08:00"
+    },
+    {
+      "title": "中国人民银行货币政策委员会召开2026年第四季度例会",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html",
+      "date": "2026-12-25",
+      "source": "人民银行",
+      "category": "货币政策",
+      "stage": "unreviewed",
+      "direction": "unknown",
+      "detectedAt": "2026-12-25T22:46:44.833503+08:00"
+    },
+    {
+      "title": "中国人民银行货币政策委员会召开2026年第四季度例会",
+      "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/3870933/3870936/2026122518142667578/index.html",
+      "date": "2026-12-25",
+      "source": "人民银行",
+      "category": "货币政策",
+      "stage": "unreviewed",
+      "direction": "unknown",
+      "detectedAt": "2026-12-25T22:46:44.833503+08:00"
+    },
     {
       "title": "关于谨防冒用中央汇金投资有限公司名义进行诈骗的通报",
       "url": "https://www.csrc.gov.cn/jilin/c106433/c7679571/content.shtml",
