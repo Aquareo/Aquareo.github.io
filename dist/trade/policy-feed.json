@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-27T22:34:25.542288+08:00",
+  "checkedAt": "2026-12-28T14:29:32.746960+08:00",
   "sources": [
     {
       "id": "csrc",
       "name": "证监会",
       "status": "ok",
-      "matched": 7,
-      "dated": 5,
-      "checkedAt": "2026-12-27T22:34:25.542288+08:00"
+      "matched": 8,
+      "dated": 6,
+      "checkedAt": "2026-12-28T14:29:32.746960+08:00"
     },
     {
       "id": "sse",
@@ -16,7 +16,7 @@
       "status": "no_matches",
       "matched": 0,
       "dated": 0,
-      "checkedAt": "2026-12-27T22:34:25.542288+08:00"
+      "checkedAt": "2026-12-28T14:29:32.746960+08:00"
     },
     {
       "id": "mof",
@@ -24,7 +24,7 @@
       "status": "no_matches",
       "matched": 0,
       "dated": 0,
-      "checkedAt": "2026-12-27T22:34:25.542288+08:00"
+      "checkedAt": "2026-12-28T14:29:32.746960+08:00"
     },
     {
       "id": "pbc",
@@ -32,7 +32,7 @@
       "status": "ok",
       "matched": 9,
       "dated": 5,
-      "checkedAt": "2026-12-27T22:34:25.542288+08:00"
+      "checkedAt": "2026-12-28T14:29:32.746960+08:00"
     },
     {
       "id": "gov",
@@ -40,10 +40,20 @@
       "status": "ok",
       "matched": 4,
       "dated": 0,
-      "checkedAt": "2026-12-27T22:34:25.542288+08:00"
+      "checkedAt": "2026-12-28T14:29:32.746960+08:00"
     }
   ],
   "items": [
+    {
+      "title": "关于对正源房地产开发有限公司、杨军采取出具警示函措施的决定",
+      "url": "https://www.csrc.gov.cn/dalian/c104244/c7680400/content.shtml",
+      "date": "2026-12-28",
+      "source": "证监会",
+      "category": "房地产",
+      "stage": "unreviewed",
+      "direction": "unknown",
+      "detectedAt": "2026-12-28T14:29:32.746960+08:00"
+    },
     {
       "title": "中国证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流",
       "url": "https://www.csrc.gov.cn/csrc/c100028/c7680206/content.shtml",
