@@ -1,14 +1,13 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-28T14:29:32.746960+08:00",
+  "checkedAt": "2026-12-29T01:48:03.362710+08:00",
   "sources": [
     {
       "id": "csrc",
       "name": "证监会",
-      "status": "ok",
-      "matched": 8,
-      "dated": 6,
-      "checkedAt": "2026-12-28T14:29:32.746960+08:00"
+      "status": "error",
+      "message": "HTTPSConnectionPool(host='www.csrc.gov.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.csrc.gov.cn', port=443) at 0x7fa37",
+      "checkedAt": "2026-12-29T01:48:03.362710+08:00"
     },
     {
       "id": "sse",
@@ -16,7 +15,7 @@
       "status": "no_matches",
       "matched": 0,
       "dated": 0,
-      "checkedAt": "2026-12-28T14:29:32.746960+08:00"
+      "checkedAt": "2026-12-29T01:48:03.362710+08:00"
     },
     {
       "id": "mof",
@@ -24,26 +23,36 @@
       "status": "no_matches",
       "matched": 0,
       "dated": 0,
-      "checkedAt": "2026-12-28T14:29:32.746960+08:00"
+      "checkedAt": "2026-12-29T01:48:03.362710+08:00"
     },
     {
       "id": "pbc",
       "name": "人民银行",
       "status": "ok",
-      "matched": 9,
-      "dated": 5,
-      "checkedAt": "2026-12-28T14:29:32.746960+08:00"
+      "matched": 10,
+      "dated": 6,
+      "checkedAt": "2026-12-29T01:48:03.362710+08:00"
     },
     {
       "id": "gov",
       "name": "中国政府网",
       "status": "ok",
-      "matched": 4,
+      "matched": 2,
       "dated": 0,
-      "checkedAt": "2026-12-28T14:29:32.746960+08:00"
+      "checkedAt": "2026-12-29T01:48:03.362710+08:00"
     }
   ],
   "items": [
+    {
+      "title": "公开市场逆回购招标公告 [2026]第27号",
+      "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/5492845/2026122816513783882/index.html",
+      "date": "2026-12-28",
+      "source": "人民银行",
+      "category": "货币政策",
+      "stage": "unreviewed",
+      "direction": "unknown",
+      "detectedAt": "2026-12-29T01:48:03.362710+08:00"
+    },
     {
       "title": "关于对正源房地产开发有限公司、杨军采取出具警示函措施的决定",
       "url": "https://www.csrc.gov.cn/dalian/c104244/c7680400/content.shtml",
