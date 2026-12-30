@@ -65909,7 +65909,7 @@
         },
         "110081": {
           "name": "闻泰转债",
-          "rating": "BBB-",
+          "rating": "BB",
           "bond_price": 69.92,
           "model_price": 127.99,
           "undervaluation": 83.07,
@@ -68323,8 +68323,8 @@
           "name": "平煤转债",
           "rating": "AAA",
           "bond_price": 123.91,
-          "model_price": 118.82,
-          "undervaluation": -4.11,
+          "model_price": 118.8,
+          "undervaluation": -4.12,
           "double_low": 146.84,
           "region_code": "R2"
         },
@@ -68604,7 +68604,7 @@
   "portfolio_ledger": {
     "rebalance_freq_days": 5,
     "one_way_cost": 0.001,
-    "nav_net": 1.0016,
+    "nav_net": 0.992,
     "last_rebal_date": "2026-12-30",
     "holdings": [
       {
@@ -68619,7 +68619,7 @@
       {
         "ticker": "110081",
         "name": "闻泰转债",
-        "rating": "BBB-",
+        "rating": "BB",
         "weight": 0.016667,
         "entry_date": "2026-12-30",
         "entry_price": 69.92,
@@ -69319,10 +69319,10 @@
       },
       {
         "date": "2026-12-30",
-        "nav_net": 1.0016,
+        "nav_net": 0.992,
         "holdings_count": 60,
         "delisted_exits": 0,
-        "rebalanced": 1
+        "rebalanced": 0
       }
     ],
     "frozen_since": "2026-11-25"
@@ -69905,7 +69905,7 @@
     "aa_plus": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 0.9997,
+      "nav_net": 0.9834,
       "last_rebal_date": "2026-12-25",
       "holdings": [
         {
@@ -70179,7 +70179,7 @@
         },
         {
           "date": "2026-12-30",
-          "nav_net": 0.9997,
+          "nav_net": 0.9834,
           "holdings_count": 11,
           "delisted_exits": 0,
           "rebalanced": 0
@@ -70190,7 +70190,7 @@
     "aaa": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 0.9999,
+      "nav_net": 0.9907,
       "last_rebal_date": "2026-12-25",
       "holdings": [
         {
@@ -70410,7 +70410,7 @@
         },
         {
           "date": "2026-12-30",
-          "nav_net": 0.9999,
+          "nav_net": 0.9907,
           "holdings_count": 5,
           "delisted_exits": 0,
           "rebalanced": 0
@@ -70421,7 +70421,7 @@
     "all": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 1.0016,
+      "nav_net": 0.992,
       "last_rebal_date": "2026-12-30",
       "holdings": [
         {
@@ -70436,7 +70436,7 @@
         {
           "ticker": "110081",
           "name": "闻泰转债",
-          "rating": "BBB-",
+          "rating": "BB",
           "weight": 0.016667,
           "entry_date": "2026-12-30",
           "entry_price": 69.92,
@@ -71136,10 +71136,10 @@
         },
         {
           "date": "2026-12-30",
-          "nav_net": 1.0016,
+          "nav_net": 0.992,
           "holdings_count": 60,
           "delisted_exits": 0,
-          "rebalanced": 1
+          "rebalanced": 0
         }
       ],
       "frozen_since": "2026-11-25"
@@ -71147,7 +71147,7 @@
     "aa_minus": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 1.0026,
+      "nav_net": 0.9906,
       "last_rebal_date": "2026-12-25",
       "holdings": [
         {
@@ -71727,7 +71727,7 @@
         },
         {
           "date": "2026-12-30",
-          "nav_net": 1.0026,
+          "nav_net": 0.9906,
           "holdings_count": 45,
           "delisted_exits": 0,
           "rebalanced": 0
@@ -71738,7 +71738,7 @@
     "aa": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 1.0038,
+      "nav_net": 0.9901,
       "last_rebal_date": "2026-12-25",
       "holdings": [
         {
@@ -72156,7 +72156,7 @@
         },
         {
           "date": "2026-12-30",
-          "nav_net": 1.0038,
+          "nav_net": 0.9901,
           "holdings_count": 27,
           "delisted_exits": 0,
           "rebalanced": 0
