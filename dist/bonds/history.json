@@ -70741,8 +70741,8 @@
           "name": "柳工转2",
           "rating": "AAA",
           "bond_price": 131.12,
-          "model_price": 129.43,
-          "undervaluation": -1.29,
+          "model_price": 129.45,
+          "undervaluation": -1.28,
           "double_low": 141.26,
           "region_code": "R2"
         },
@@ -71310,7 +71310,7 @@
   "portfolio_ledger": {
     "rebalance_freq_days": 5,
     "one_way_cost": 0.001,
-    "nav_net": 1.0069,
+    "nav_net": 0.992,
     "last_rebal_date": "2026-12-30",
     "holdings": [
       {
@@ -72032,7 +72032,7 @@
       },
       {
         "date": "2026-12-31",
-        "nav_net": 1.0069,
+        "nav_net": 0.992,
         "holdings_count": 60,
         "delisted_exits": 0,
         "rebalanced": 0
@@ -72618,7 +72618,7 @@
     "aa_plus": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 0.9948,
+      "nav_net": 0.9834,
       "last_rebal_date": "2026-12-25",
       "holdings": [
         {
@@ -72899,7 +72899,7 @@
         },
         {
           "date": "2026-12-31",
-          "nav_net": 0.9948,
+          "nav_net": 0.9834,
           "holdings_count": 11,
           "delisted_exits": 0,
           "rebalanced": 0
@@ -72910,7 +72910,7 @@
     "aaa": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 0.9981,
+      "nav_net": 0.9907,
       "last_rebal_date": "2026-12-25",
       "holdings": [
         {
@@ -73137,7 +73137,7 @@
         },
         {
           "date": "2026-12-31",
-          "nav_net": 0.9981,
+          "nav_net": 0.9907,
           "holdings_count": 5,
           "delisted_exits": 0,
           "rebalanced": 0
@@ -73148,7 +73148,7 @@
     "all": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 1.0069,
+      "nav_net": 0.992,
       "last_rebal_date": "2026-12-30",
       "holdings": [
         {
@@ -73870,7 +73870,7 @@
         },
         {
           "date": "2026-12-31",
-          "nav_net": 1.0069,
+          "nav_net": 0.992,
           "holdings_count": 60,
           "delisted_exits": 0,
           "rebalanced": 0
@@ -73881,7 +73881,7 @@
     "aa_minus": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 1.0045,
+      "nav_net": 0.9906,
       "last_rebal_date": "2026-12-25",
       "holdings": [
         {
@@ -74468,7 +74468,7 @@
         },
         {
           "date": "2026-12-31",
-          "nav_net": 1.0045,
+          "nav_net": 0.9906,
           "holdings_count": 45,
           "delisted_exits": 0,
           "rebalanced": 0
@@ -74479,7 +74479,7 @@
     "aa": {
       "rebalance_freq_days": 5,
       "one_way_cost": 0.001,
-      "nav_net": 1.0057,
+      "nav_net": 0.9901,
       "last_rebal_date": "2026-12-25",
       "holdings": [
         {
@@ -74904,7 +74904,7 @@
         },
         {
           "date": "2026-12-31",
-          "nav_net": 1.0057,
+          "nav_net": 0.9901,
           "holdings_count": 27,
           "delisted_exits": 0,
           "rebalanced": 0
