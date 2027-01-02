@@ -37,7 +37,7 @@ details{margin-top:9px;color:var(--muted);font-size:13px}summary{color:var(--blu
   <p class="bio">意向城市：成都</p>
   <div class="contact"><a href="mailto:yu130dfb4@gmail.com">yu130dfb4@gmail.com</a></div>
 </header>
-<nav aria-label="项目目录"><a href="#p1">01 可转债定价</a><a href="#p2">02 深度森林</a><a href="#p3">03 可微物理 Transformer</a></nav>
+<nav aria-label="项目目录"><a href="#p1">01 可转债定价</a><a href="#hysteresis-background">02 深度森林</a><a href="#p3">03 可微物理 Transformer</a></nav>
 <section id="p1">
 <div class="sectionhead"><h2><span class="number">01</span>中国可转债定价与量化交易策略</h2><time class="year">2023–2024</time></div>
 <p class="category">金融数学 / Monte Carlo / 回归</p>
@@ -76,7 +76,7 @@ details{margin-top:9px;color:var(--muted);font-size:13px}summary{color:var(--blu
 <h2>什么是滞回曲线？</h2>
 <div class="grid"><div>
 <p>模拟地震时，实验人员会对钢筋混凝土柱施加反复的水平推拉位移，并记录每一步对应的恢复力。以<strong>位移为横轴、恢复力为纵轴</strong>，就得到滞回曲线。</p>
-<p>柱子经历开裂、屈服与损伤后，即使回到同一个位移，恢复力也可能不同。右图中，同样是 10 mm，加载时为 55 kN，卸载时却为 25 kN。曲线可反映结构的刚度、承载力和耗能能力。</p>
+<p>柱子经历开裂、屈服与损伤后，即使回到同一个位移，恢复力也可能不同。图中，同样是 10 mm，加载时为 55 kN，卸载时却为 25 kN。曲线可反映结构的刚度、承载力和耗能能力。</p>
 <p class="bg-goal"><strong>两个项目的共同目标：</strong>给定新柱的设计参数和完整的预设位移历史，不做目标柱的试验，直接预测其恢复力序列。</p>
 </div><figure class="hysteresis-chart">
 <svg viewBox="0 0 420 184" role="img" aria-labelledby="hyst-title"><title id="hyst-title">滞回曲线示意：相同的位移十毫米，加载时恢复力五十五千牛，卸载时二十五千牛</title>
@@ -89,9 +89,9 @@ details{margin-top:9px;color:var(--muted);font-size:13px}summary{color:var(--blu
 <path d="M57 151C90 141 113 130 131 119S180 96 205 79S253 56 279 47S329 33 353 31" fill="none" stroke="#245a96" stroke-width="2.2"/>
 <path d="M353 31C332 49 303 63 279 71S232 91 205 103S158 127 131 135S80 149 57 151" fill="none" stroke="#84909d" stroke-width="2.2"/>
 <path d="M174 98L199 83" stroke="#245a96" stroke-width="2" marker-end="url(#arrow-load)"/><path d="M238 89L213 100" stroke="#84909d" stroke-width="2" marker-end="url(#arrow-unload)"/>
-<text x="141" y="84" fill="#245a96">加载</text><text x="172" y="123" fill="#687584">卸载</text>
+<text x="141" y="84" fill="#245a96">加载</text><text x="170" y="134" fill="#687584">卸载</text>
 <path d="M279 40V158" stroke="#245a96" stroke-opacity=".55" stroke-dasharray="4 3"/><circle cx="279" cy="47" r="3.3" fill="#245a96"/><circle cx="279" cy="71" r="3.3" fill="#84909d"/>
-<text x="289" y="45" fill="#245a96">55 kN</text><text x="290" y="83" fill="#687584">25 kN</text></g></svg><figcaption>示意图：两次到达 10 mm，恢复力不同；环的面积反映一周期耗散的能量。</figcaption></figure></div>
+<text x="289" y="34" fill="#245a96">55 kN</text><text x="290" y="83" fill="#687584">25 kN</text></g></svg><figcaption>示意图：两次到达 10 mm，恢复力不同；环的面积反映一周期耗散的能量。</figcaption></figure></div>
 </div>
 <section id="p2">
 <div class="sectionhead"><h2><span class="number">02</span>基于深度森林的钢筋混凝土滞回曲线预测</h2><time class="year">2026</time></div>
