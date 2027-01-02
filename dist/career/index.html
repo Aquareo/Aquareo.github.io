@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>刘宇 | 项目作品集</title>
+<meta name="description" content="刘宇的机器学习、科学计算与金融数学项目：可转债定价、深度森林、可微物理 Transformer。">
+<style>
+  :root{color-scheme:light;--ink:#24292f;--muted:#59636e;--line:#d8dee4;--link:#245a96}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:#fff;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:15.5px;line-height:1.75;margin:0}
+  main{width:min(calc(100% - 48px),840px);margin:36px auto 66px}
+  header{padding-bottom:18px;border-bottom:1px solid var(--line)}
+  h1,h2,h3,p{margin:0}
+  h1{font-size:27px;line-height:1.3;font-weight:650;letter-spacing:-.025em}
+  h1 span{font-size:16px;font-weight:400;margin-left:10px;color:var(--muted);letter-spacing:0}
+  .role{font-size:15px;margin-top:8px}
+  .bio,.contact{font-size:14px;color:var(--muted);margin-top:3px}
+  a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}
+  a:hover{text-decoration:none}
+  .contact{margin-top:8px}
+  nav{margin:15px 0 0;padding:0 0 14px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:5px 26px;font-size:14px}
+  nav a{white-space:nowrap}
+  section{padding:26px 0 28px;border-bottom:1px solid var(--line);scroll-margin-top:18px}
+  .sectionhead{display:flex;align-items:baseline;justify-content:space-between;gap:18px;margin-bottom:4px}
+  h2{font-size:21px;font-weight:650;line-height:1.4;letter-spacing:-.015em}
+  .year{color:#46505b;white-space:nowrap;font-size:14.5px;font-weight:550;font-variant-numeric:tabular-nums}
+  .category{font-size:13.5px;color:var(--muted);margin:0 0 12px}
+  p{margin-bottom:10px}
+  .lead{font-size:15.5px;line-height:1.8}
+  h3{font-size:15px;margin:15px 0 5px;font-weight:650}
+  ol{padding-left:1.4em;margin:5px 0 12px}
+  li{padding-left:3px;margin-bottom:6px}
+  .eq{font-family:"Times New Roman","STIX Two Text",serif;font-size:18px;line-height:1.7;text-align:center;overflow-wrap:anywhere;margin:10px 0}
+  .eq i,.eq sub,.eq sup{font-family:inherit}
+  table{width:100%;border-collapse:collapse;table-layout:auto;font-size:14px;margin:10px 0 8px;font-variant-numeric:tabular-nums}
+  th,td{text-align:left;vertical-align:top;padding:8px 8px;border-bottom:1px solid #e8ebee}
+  th{border-bottom:1px solid #b9c1c9;color:#4b545e;font-weight:600}
+  th:first-child,td:first-child{padding-left:0}
+  th:last-child,td:last-child{text-align:right;padding-right:0}
+  .note,figcaption{font-size:13px;line-height:1.65;color:var(--muted)}
+  figure{max-width:620px;margin:18px auto 16px}
+  figure a{display:block;text-decoration:none}
+  figure img{width:100%;height:auto;display:block}
+  figcaption{margin-top:6px;text-align:center}
+  .result{margin:12px 0 0}
+  footer{margin-top:18px;color:var(--muted);font-size:13px}
+  @media(max-width:600px){
+    main{width:calc(100% - 32px);margin:25px auto 38px}
+    h1{font-size:25px}h2{font-size:18.5px}h3{font-size:15px}
+    .sectionhead{gap:9px;align-items:flex-start;flex-wrap:wrap}
+    .year{font-size:13px}
+    section{padding:22px 0}
+    .lead{font-size:15.5px}
+    nav{gap:7px 16px}
+    table{font-size:13px;overflow-wrap:anywhere}
+    th,td{padding:7px 5px}
+    .eq{font-size:17px}
+    figure{margin:14px auto}
+  }
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>刘宇 <span>Yu Liu</span></h1>
+  <p class="role">数据科学 · 机器学习 · AI 应用研发</p>
+  <p class="bio">香港中文大学（深圳）数学 MPhil · 同济大学应用数学本科</p>
+  <p class="bio">意向城市：成都</p>
+  <div class="contact"><a href="mailto:yu130dfb4@gmail.com">yu130dfb4@gmail.com</a></div>
+</header>
+<nav aria-label="项目目录">
+  <a href="#p1">01 可转债定价</a>
+  <a href="#p2">02 深度森林</a>
+  <a href="#p3">03 可微物理 Transformer</a>
+</nav>
+
+<section id="p1">
+  <div class="sectionhead"><h2>01 中国可转债定价与量化交易策略</h2><time class="year">2023–2024</time></div>
+  <p class="category">金融数学 / 数据分析</p>
+  <p class="lead">可转债既有债券价值，也有转股选择权。强赎、回售和转股价下修等条款还取决于过去一段时间的股价，单靠当天股价无法确定合理价格。</p>
+  <h3>最小二乘蒙特卡洛（LSMC）</h3>
+  <ol>
+    <li>模拟股价与条款历史，保留滚动窗口中的观测顺序，并计算强赎、回售触发比例等回归特征。</li>
+    <li>从到期日向前递推，每个交易日用回归估计继续持有的价值，再根据行权资格和给定发行人策略作决策。</li>
+    <li>按回售触发价、转股价和强赎触发价划分四个区间，分别回归，减少不同条款机制之间的拟合干扰。</li>
+  </ol>
+  <p class="eq"><i>H</i><sub>t</sub> = 𝔼<sup>ℚ</sup>[<i>βV</i><sub>t+1</sub> | ℱ<sub>t</sub>]，&nbsp; <i>V</i><sub>t</sub> = <i>D</i><sub>t</sub>(<i>H</i><sub>t</sub>)</p>
+  <p class="note"><i>H</i><sub>t</sub> 是继续持有价值，<i>D</i><sub>t</sub> 按当日强赎结算与持有人合约行权资格决定价值。</p>
+  <h3>实验结果</h3>
+  <table aria-label="可转债历史定价误差及回测结果">
+    <thead><tr><th scope="col">方案</th><th scope="col">相对 RMSE</th><th scope="col">累计收益 / 最大回撤</th></tr></thead>
+    <tbody>
+      <tr><td>未加回售特征</td><td>3.42%</td><td>—</td></tr>
+      <tr><td>全局回归</td><td>3.14%</td><td>21.94% / 7.76%</td></tr>
+      <tr><td>四区间分段回归</td><td><strong>2.96%</strong></td><td>29.17% / 20.00%</td></tr>
+    </tbody>
+  </table>
+  <p class="note">arXiv v7 原始历史数据：10 只 AAA 可转债定价；2023 年 2–7 月回测。收益提高的同时回撤也增大。另用同一九期 CRR 合约的精确动态规划值验证数值误差。</p>
+  <figure>
+    <a href="assets/bond-rmse.webp"><img src="assets/bond-rmse.webp" width="1123" height="586" loading="lazy" alt="四区间与全局回归在四个路径数下相对精确 CRR 模型价格的 RMSE"></a>
+    <figcaption>独立数值基准：相同的九期 CRR 合约，每个路径数重复 60 次。该实验的 RMSE 使用模型价格单位，与历史市场相对 RMSE 不同。</figcaption>
+  </figure>
+  <p class="result"><a href="https://arxiv.org/abs/2409.06496v7">预印本 arXiv:2409.06496v7</a> · <a href="/bonds/">可转债研究与模拟交易页面</a></p>
+</section>
+
+<section id="p2">
+  <div class="sectionhead"><h2>02 基于深度森林的钢筋混凝土滞回曲线预测</h2><time class="year">2026</time></div>
+  <p class="category">机器学习</p>
+  <p class="lead">给定柱子的尺寸、配筋、材料和预先设定的往复位移，预测每个加载步柱子产生的恢复力。不同柱子的加载次数不同，因此不能直接用固定长度的表格模型预测整条曲线。</p>
+  <figure>
+    <a href="assets/df-cn-branches.webp"><img src="assets/df-cn-branches.webp" width="1792" height="690" alt="真实滞回曲线与单个加载分支的八个控制点"></a>
+    <figcaption>将完整滞回曲线按位移换向点切分，每段只预测 8 个力值，再还原整条曲线。图源：中文方法讲义。</figcaption>
+  </figure>
+  <h3>改进残差深度森林（HC-ResDF）</h3>
+  <ol>
+    <li>每段以 29 项设计属性和 16 项加载、尺度特征作为输入。按柱子名义承载力归一化力值，训练时使每根柱子总权重相等。</li>
+    <li>ExtraTrees、LightGBM、CatBoost 分别预测 8 个控制点，通过按试验来源分组的折外预测训练第二层。</li>
+    <li>旧残差模型重新使用静态属性，容易拟合特定试验来源的误差。改进版只根据三个模型的预测、预测分歧及相邻分支衔接信息预测残差；最后拼接端点。</li>
+  </ol>
+  <p class="eq" aria-label="最终预测等于第一层平均预测加上残差模型修正量"><i>ŷ</i> = <i>p</i> + α <i>h</i>(<i>P</i>, <i>s</i>, <i>c</i><sup>HC</sup>)</p>
+  <p class="note"><i>p</i> 为第一层平均预测；<i>P</i> 为各模型预测；<i>s</i> 为逐点分歧；<i>c</i><sup>HC</sup> 为仅根据预测曲线构造的 18 维连续性特征。</p>
+  <h3>实验结果</h3>
+  <p>96 个试验来源、484 根柱子，按来源划分训练 / 验证 / 测试集为 322 / 84 / 78。简历所列交付模型的加权平均 R² 为 <strong>0.9188</strong>，分段均权为 0.9152。</p>
+  <table aria-label="V5 研究稿模型对照">
+    <thead><tr><th scope="col">V5 对照实验</th><th scope="col">测试平均 R²</th><th scope="col">RMSE (kN)</th></tr></thead>
+    <tbody>
+      <tr><td>原始残差模型（分支等权）</td><td>0.9051</td><td>38.28</td></tr>
+      <tr><td>CatBoost（柱子等权）</td><td>0.9142</td><td>35.65</td></tr>
+      <tr><td>普通深度森林（柱子等权）</td><td>0.9175</td><td>35.21</td></tr>
+      <tr><td><strong>HC-ResDF（柱子等权）</strong></td><td><strong>0.9200</strong></td><td><strong>34.35</strong></td></tr>
+    </tbody>
+  </table>
+  <p class="note">0.9200 为 V5 研究稿中的对照实验记录，非简历交付指标；均为同一固定划分上的比较。</p>
+  <figure>
+    <a href="assets/forest-predictions.webp"><img src="assets/forest-predictions.webp" width="1361" height="849" loading="lazy" alt="测试柱中最佳、中位、较差及最差试件的实测与两种模型预测曲线"></a>
+    <figcaption>V5 研究稿的完整曲线对比，包含不同拟合质量的测试试件。数据来源：ACI 369 柱试验数据库。</figcaption>
+  </figure>
+</section>
+
+<section id="p3">
+  <div class="sectionhead"><h2>03 基于 Transformer 与物理模型的结构响应预测</h2><time class="year">2026</time></div>
+  <p class="category">深度学习 / 数值分析</p>
+  <p class="lead">同样预测柱子的恢复力，但采取另一条路线：不让神经网络直接拟合每个力值，而是先预测 14 个物理参数，再用微分方程生成整条曲线。这样能将刚度、退化与捏缩等物理机制纳入模型。</p>
+  <h3>模型与计算方法</h3>
+  <ol>
+    <li>MLP 编码柱子设计属性，Transformer 编码位移历史，网络输出有界的 14 维参数；物理层采用 nBWBN 微分方程和自适应 RK4 积分。</li>
+    <li>训练需要力曲线对这 14 个参数的导数。将 14 维前向自动微分直接嵌入 C++17 求解器，在积分过程中同步计算导数，避免 PyTorch 保存数千步求解图；再由 PyTorch 更新神经网络参数。</li>
+    <li>只用训练柱反演参考物理参数，短暂预训练 5 轮，再以恢复力误差端到端优化。</li>
+  </ol>
+  <p class="eq">Θ = <i>f</i><sub>w</sub>(<i>P</i>, <i>X</i>) ∈ ℝ<sup>14</sup>，&nbsp; <i>F̂</i> = <i>G</i>(Θ, <i>X</i>)</p>
+  <p class="note"><i>P</i> 是设计参数，<i>X</i> 是位移历史；Θ 表示经过有界变换的物理参数，<i>G</i> 是可微数值求解器。</p>
+  <h3>实验结果</h3>
+  <table aria-label="直接预测与物理编码模型的结果">
+    <thead><tr><th scope="col">指标</th><th scope="col">原方案</th><th scope="col">改进后</th></tr></thead>
+    <tbody>
+      <tr><td>CPU 全量单轮训练耗时</td><td>681.92 s</td><td><strong>18.89 s</strong></td></tr>
+      <tr><td>测试平均 R²</td><td>直接 Transformer 0.7222</td><td><strong>T18-W 0.8532</strong></td></tr>
+      <tr><td>梯度相对误差（双精度）</td><td>PyTorch 参考</td><td>5.94 × 10<sup>−15</sup></td></tr>
+    </tbody>
+  </table>
+  <p class="note">V3 研究稿：该 CPU 基准批大小 64，约 36 倍提速；多核配置最高约 55 倍。78 根测试柱、3 个随机种子；T18-W 为 18 维静态输入的热启动模型。</p>
+  <figure>
+    <a href="assets/transformer-predictions.webp"><img src="assets/transformer-predictions.webp" width="1360" height="880" loading="lazy" alt="六根测试柱的实测曲线与两种物理编码 Transformer 曲线"></a>
+    <figcaption>两种物理编码 Transformer 的预测与实测力–位移曲线，覆盖不同测试试件排名。</figcaption>
+  </figure>
+</section>
+<footer>刘宇 · 项目作品集</footer>
+</main>
+</body>
+</html>
